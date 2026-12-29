@@ -1,0 +1,558 @@
+{
+ "slug": "panchkarma",
+ "section": "Treatment",
+ "category": "Panchakarma",
+ "title": "Panchakarma at Ukroots",
+ "tagline": "",
+ "heroImage": "/images/treatment/ukroots_Vamana-Therapeutic-Emesis-1.webp",
+ "blocks": [
+  {
+   "t": "h5",
+   "x": "The Most Powerful Ayurvedic Detox Program Ever Designed"
+  },
+  {
+   "t": "h5",
+   "x": "Cleanse • Heal • Rejuvenate • Transform"
+  },
+  {
+   "t": "h2",
+   "x": "What is Panchakarma?"
+  },
+  {
+   "t": "p",
+   "x": "Panchakarma is an ancient Ayurvedic detoxification process that includes a combination of therapeutic treatments designed to purify the body from toxins, support organ function, and balance the doshas (Vata, Pitta, and Kapha). It is an essential part of holistic wellness and is offered in four stages:"
+  },
+  {
+   "t": "h3",
+   "x": "Purvakarma"
+  },
+  {
+   "t": "p",
+   "x": "Pre-treatment preparation"
+  },
+  {
+   "t": "h3",
+   "x": "Panchakarma"
+  },
+  {
+   "t": "p",
+   "x": "Main purification phase"
+  },
+  {
+   "t": "h3",
+   "x": "Paschatkarma"
+  },
+  {
+   "t": "p",
+   "x": "Post-treatment care"
+  },
+  {
+   "t": "h2",
+   "x": "The 5 Main Treatments of Panchakarma"
+  },
+  {
+   "t": "h3",
+   "x": "1. Vamana (Therapeutic Emesis)"
+  },
+  {
+   "t": "p",
+   "x": "A detox treatment that removes excess Kapha from the chest and stomach, helping to eliminate toxins that cause respiratory issues and skin conditions."
+  },
+  {
+   "t": "h4",
+   "x": "Benefits:"
+  },
+  {
+   "t": "p",
+   "x": "• Asthma, chronic cold, sinus issues"
+  },
+  {
+   "t": "p",
+   "x": "• Skin disorders (psoriasis, eczema)"
+  },
+  {
+   "t": "p",
+   "x": "• Weight reduction"
+  },
+  {
+   "t": "p",
+   "x": "• Improved digestion and breathing"
+  },
+  {
+   "t": "h4",
+   "x": "Includes:"
+  },
+  {
+   "t": "p",
+   "x": "• Pre-preparation (Snehana + Swedana)"
+  },
+  {
+   "t": "p",
+   "x": "• Herbal emesis therapy"
+  },
+  {
+   "t": "p",
+   "x": "• Post-diet plan"
+  },
+  {
+   "t": "h3",
+   "x": "2. Virechana (Therapeutic Purgation)"
+  },
+  {
+   "t": "p",
+   "x": "This deep cleansing treatment focuses on eliminating excess Pitta from the liver, gallbladder, and intestines. It cleanses the digestive system and improves metabolic function."
+  },
+  {
+   "t": "h4",
+   "x": "Benefits:"
+  },
+  {
+   "t": "p",
+   "x": "• Gastric issues, acidity, IBS"
+  },
+  {
+   "t": "p",
+   "x": "• Skin brightness, acne, pigmentation"
+  },
+  {
+   "t": "p",
+   "x": "• Hormonal balance"
+  },
+  {
+   "t": "p",
+   "x": "• Detoxifies blood & improves metabolism"
+  },
+  {
+   "t": "h4",
+   "x": "Includes:"
+  },
+  {
+   "t": "p",
+   "x": "• Oil intake (internal Snehapana)"
+  },
+  {
+   "t": "p",
+   "x": "• Herbal purgation"
+  },
+  {
+   "t": "p",
+   "x": "• Controlled post-purification diet"
+  },
+  {
+   "t": "h3",
+   "x": "3. Basti (Medicated Enema Therapy)"
+  },
+  {
+   "t": "p",
+   "x": "One of the most important Panchakarma therapies for Vata healing, Basti uses herbal oils and decoctions to cleanse the colon and rejuvenate the nervous system."
+  },
+  {
+   "t": "h4",
+   "x": "Types of Basti:"
+  },
+  {
+   "t": "p",
+   "x": "• Niruha Basti (herbal decoction)"
+  },
+  {
+   "t": "p",
+   "x": "• Anuvasana Basti (medicated oil)"
+  },
+  {
+   "t": "p",
+   "x": "• Yoga Basti (8-day protocol)"
+  },
+  {
+   "t": "h4",
+   "x": "Benefits:"
+  },
+  {
+   "t": "p",
+   "x": "• Back, knee, and joint pains"
+  },
+  {
+   "t": "p",
+   "x": "• Neurological disorders"
+  },
+  {
+   "t": "p",
+   "x": "• Constipation & gut issues"
+  },
+  {
+   "t": "p",
+   "x": "• Anti-aging & full-body rejuvenation"
+  },
+  {
+   "t": "h3",
+   "x": "4. Nasya (Nasal Detox Therapy)"
+  },
+  {
+   "t": "p",
+   "x": "This therapy uses herbal oils or medicated drops administered through the nostrils to cleanse the sinuses and promote mental clarity."
+  },
+  {
+   "t": "h4",
+   "x": "Benefits:"
+  },
+  {
+   "t": "p",
+   "x": "• Migraine, sinusitis, allergies"
+  },
+  {
+   "t": "p",
+   "x": "• Hair fall, greying, scalp issues"
+  },
+  {
+   "t": "p",
+   "x": "• Mental clarity & improved memory"
+  },
+  {
+   "t": "p",
+   "x": "• Eye/ear/nose strengthening"
+  },
+  {
+   "t": "h4",
+   "x": "Types:"
+  },
+  {
+   "t": "p",
+   "x": "• Pratimarsha Nasya (mild)"
+  },
+  {
+   "t": "p",
+   "x": "• Marsha Nasya (intensive)"
+  },
+  {
+   "t": "h3",
+   "x": "5. Raktamokshana (Blood Detox Therapy)"
+  },
+  {
+   "t": "p",
+   "x": "A powerful therapy that purifies deep-rooted toxins in the blood and tissues."
+  },
+  {
+   "t": "h4",
+   "x": "Techniques:"
+  },
+  {
+   "t": "p",
+   "x": "• Leech Therapy (Jalauka)"
+  },
+  {
+   "t": "p",
+   "x": "• Needle-based bloodletting (if required)"
+  },
+  {
+   "t": "h4",
+   "x": "Benefits:"
+  },
+  {
+   "t": "p",
+   "x": "• Eczema, psoriasis, acne"
+  },
+  {
+   "t": "p",
+   "x": "• Varicose veins"
+  },
+  {
+   "t": "p",
+   "x": "• Chronic inflammation"
+  },
+  {
+   "t": "p",
+   "x": "• Joint & muscle disorders"
+  },
+  {
+   "t": "h2",
+   "x": "Purvakarma (Pre-Panchakarma Therapies)"
+  },
+  {
+   "t": "p",
+   "x": "Before beginning the main Panchakarma treatments, Purvakarma therapies are essential to prepare the body for detoxification."
+  },
+  {
+   "t": "h3",
+   "x": "Snehana"
+  },
+  {
+   "t": "p",
+   "x": "Oleation Therapy"
+  },
+  {
+   "t": "p",
+   "x": "The internal and external application of medicated oils or ghee helps lubricate the tissues and loosen deep toxins."
+  },
+  {
+   "t": "h3",
+   "x": "Swedana"
+  },
+  {
+   "t": "p",
+   "x": "Herbal Steam Therapy"
+  },
+  {
+   "t": "p",
+   "x": "Herbal steam therapy induces sweating to open the pores and remove toxins from the body"
+  },
+  {
+   "t": "h3",
+   "x": "Abhyangam"
+  },
+  {
+   "t": "p",
+   "x": "Full Body Ayurvedic Oil Massage"
+  },
+  {
+   "t": "p",
+   "x": "A synchronized full-body massage using medicated oils."
+  },
+  {
+   "t": "h3",
+   "x": "Udvartanam"
+  },
+  {
+   "t": "p",
+   "x": "Herbal Powder Massage"
+  },
+  {
+   "t": "p",
+   "x": "A dry herbal massage using medicinal powders."
+  },
+  {
+   "t": "h3",
+   "x": "Pinda Sweda"
+  },
+  {
+   "t": "p",
+   "x": "Kizhi / Potli Massage"
+  },
+  {
+   "t": "p",
+   "x": "Warm herbal bolus therapy for pain relief."
+  },
+  {
+   "t": "h2",
+   "x": "Paschatkarma (Post-Panchakarma Care)"
+  },
+  {
+   "t": "p",
+   "x": "The Paschatkarma phase is crucial for restoring balance and supporting the body’s recovery after Panchakarma. It includes a gentle diet and lifestyle recommendations to ensure the detoxification process continues smoothly."
+  },
+  {
+   "t": "h5",
+   "x": "Samsarjana Krama Diet"
+  },
+  {
+   "t": "h5",
+   "x": "Probiotic-based recovery foods"
+  },
+  {
+   "t": "h5",
+   "x": "Herbal tonics for recovery"
+  },
+  {
+   "t": "h5",
+   "x": "Meditation & breathwork"
+  },
+  {
+   "t": "h5",
+   "x": "Daily oil application"
+  },
+  {
+   "t": "h5",
+   "x": "Anti-inflammatory herbal tea"
+  },
+  {
+   "t": "h2",
+   "x": "Panchakarma Programs at Ukroots"
+  },
+  {
+   "t": "h3",
+   "x": "7-Day"
+  },
+  {
+   "t": "p",
+   "x": "Basic Detox Panchakarma"
+  },
+  {
+   "t": "p",
+   "x": "A perfect choice for those looking to reset the body and detoxify with gentle therapies."
+  },
+  {
+   "t": "p",
+   "x": "Abhyangam"
+  },
+  {
+   "t": "p",
+   "x": "Swedana"
+  },
+  {
+   "t": "p",
+   "x": "Nasya"
+  },
+  {
+   "t": "p",
+   "x": "Light Virechan"
+  },
+  {
+   "t": "h3",
+   "x": "14-Day"
+  },
+  {
+   "t": "p",
+   "x": "Advanced Panchakarma"
+  },
+  {
+   "t": "p",
+   "x": "A thorough cleanse for rejuvenation."
+  },
+  {
+   "t": "p",
+   "x": "Full Snehapana Abhyangam Swedana Virechana Basti"
+  },
+  {
+   "t": "h3",
+   "x": "21-Day"
+  },
+  {
+   "t": "p",
+   "x": "Complete Panchakarma"
+  },
+  {
+   "t": "p",
+   "x": "A comprehensive healing program."
+  },
+  {
+   "t": "p",
+   "x": "All 5 Karmas Personalized treatments Diet rese"
+  },
+  {
+   "t": "h3",
+   "x": "28-Day"
+  },
+  {
+   "t": "p",
+   "x": "Deep Rejuvenation Panchakarma"
+  },
+  {
+   "t": "p",
+   "x": "An intensive restoration program."
+  },
+  {
+   "t": "p",
+   "x": "All 5 Karmas Personalized treatments Organ-focused care Skin, joints & mind healing"
+  },
+  {
+   "t": "h2",
+   "x": "Ukroots Signature Panchakarma Rituals"
+  },
+  {
+   "t": "p",
+   "x": "Our Signature Panchakarma Rituals are unique, personalized treatments combining therapies for a specific focus or area of wellness."
+  },
+  {
+   "t": "h3",
+   "x": "Himalayan Detox Ritual"
+  },
+  {
+   "t": "p",
+   "x": "A blend of Udvartanam (herbal powder massage), herbal steam, and detoxifying herbal baths to cleanse and refresh your body"
+  },
+  {
+   "t": "h3",
+   "x": "Nervous System Rejuvenation Ritual"
+  },
+  {
+   "t": "p",
+   "x": "Includes Shirodhara, Abhyangam, and Nasya to soothe the nervous system, calm the mind, and promote mental clarity."
+  },
+  {
+   "t": "h3",
+   "x": "Full Body Anti-Inflammatory Cleanse"
+  },
+  {
+   "t": "p",
+   "x": "Combines Virechana, Basti, and Potli Massage for deep cleansing and to alleviate chronic inflammation, joint pain, and muscle stiffness."
+  },
+  {
+   "t": "h3",
+   "x": "Skin Purification & Glow Panchakarma"
+  },
+  {
+   "t": "p",
+   "x": "Raktamokshana, herbal facials, and Pizhichil to purify and rejuvenate the skin, giving it a healthy glow"
+  },
+  {
+   "t": "h2",
+   "x": "Why Choose Panchakarma at Ukroots?"
+  },
+  {
+   "t": "h3",
+   "x": "Personalized Approach"
+  },
+  {
+   "t": "p",
+   "x": "Every Panchakarma program is tailored to your body type (dosha), health conditions, and goals."
+  },
+  {
+   "t": "h3",
+   "x": "Expert Practitioners"
+  },
+  {
+   "t": "p",
+   "x": "Our experienced Ayurvedic doctors and therapists ensure the highest standards of care throughout your treatment."
+  },
+  {
+   "t": "h3",
+   "x": "Holistic Healing"
+  },
+  {
+   "t": "p",
+   "x": "Focus on deep purification, rejuvenation, and restoring balance at all levels: physical, emotional, and spiritual."
+  },
+  {
+   "t": "h3",
+   "x": "Tranquil Environment"
+  },
+  {
+   "t": "p",
+   "x": "Set in the peaceful Himalayan foothills, Ukroots offers the perfect environment for rest and healing."
+  },
+  {
+   "t": "h2",
+   "x": "FAQs – Panchakarma at Ukroots"
+  },
+  {
+   "t": "h3",
+   "x": "How long does Panchakarma take?"
+  },
+  {
+   "t": "p",
+   "x": "The duration of your Panchakarma program depends on your health goals and condition. We offer programs ranging from 7 days for basic detox to 28 days for deep rejuvenation."
+  },
+  {
+   "t": "h3",
+   "x": "Can I practice yoga or exercise during Panchakarma?"
+  },
+  {
+   "t": "p",
+   "x": "We recommend gentle yoga and restorative exercises during Panchakarma. The goal is to let your body focus on detox and healing, so intense workouts or strenuous activities are generally avoided."
+  },
+  {
+   "t": "h3",
+   "x": "Do I need to follow a specific diet during Panchakarma?"
+  },
+  {
+   "t": "p",
+   "x": "Yes, a special detox diet is provided as part of your Panchakarma program. This helps support the purification process and includes light, easy-to-digest foods like rice gruels, soups, and herbal teas."
+  },
+  {
+   "t": "h3",
+   "x": "Will I feel weak during Panchakarma?"
+  },
+  {
+   "t": "p",
+   "x": "As Panchakarma involves deep detoxification, some guests may feel fatigued or experience mild discomfort as the body releases toxins. This is a natural part of the process and will pass as you progress through the treatments."
+  }
+ ]
+}

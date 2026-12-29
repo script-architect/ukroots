@@ -1,0 +1,414 @@
+{
+ "slug": "discover",
+ "section": "Page",
+ "category": "Ukroots",
+ "title": "Discover Ukroots",
+ "tagline": "More Than Just a Stay — A Living Himalayan Ecosystem",
+ "heroImage": "/images/pages/Birdsong.webp",
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Welcome to Wellness Through Food"
+  },
+  {
+   "t": "p",
+   "x": "Ukroots is not just a pretty place in the hills. It's a living, breathing Himalayan ecosystem where wellness, wilderness, village life, and culture all come together. Set in the forested hills of Motidhar, near Mussoorie and Dhanaulti, Ukroots is an organic village retreat that blends slow living, Ayurveda-inspired routines and eco-conscious design."
+  },
+  {
+   "t": "h2",
+   "x": "Where Wellness Meets Wilderness"
+  },
+  {
+   "t": "p",
+   "x": "Ukroots sits in a quiet corner of Garhwal, surrounded by forests, terraced farms, and big skies. Here, \"wellness\" is not a checklist of spa services; it's an everyday rhythm."
+  },
+  {
+   "t": "h3",
+   "x": "Waking to Birdsong"
+  },
+  {
+   "t": "p",
+   "x": "Experience cool mountain air and the natural symphony of the forest."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/Walking_Through_Nature.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Walking Through Nature"
+  },
+  {
+   "t": "p",
+   "x": "Explore organic fields and village paths at your own peaceful pace."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/Ukroots_Sattvic_Food-1.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Eating Sattvic Food"
+  },
+  {
+   "t": "p",
+   "x": "Warm, seasonal, and nourishing meals that heal from within."
+  },
+  {
+   "t": "h2",
+   "x": "Experiences Around Ukroots"
+  },
+  {
+   "t": "p",
+   "x": "Ukroots is your launchpad for adventure, culture, and discovery. Explore hard one day and rest deeply the next."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/tehridam.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Tehri Dam & Tehri Lake"
+  },
+  {
+   "t": "li",
+   "x": "Jet skiing and speed boating"
+  },
+  {
+   "t": "li",
+   "x": "Lake-side walks"
+  },
+  {
+   "t": "li",
+   "x": "Turquoise waters and mountain views"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/dobrachant.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Dobra-Chanti Bridge"
+  },
+  {
+   "t": "li",
+   "x": "India's longest motorable bridge"
+  },
+  {
+   "t": "li",
+   "x": "Panoramic reservoir views"
+  },
+  {
+   "t": "li",
+   "x": "Perfect for photographers"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/kantal.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Kanatal Adventures"
+  },
+  {
+   "t": "li",
+   "x": "Zip-lining and forest camping"
+  },
+  {
+   "t": "li",
+   "x": "Sunrise points"
+  },
+  {
+   "t": "li",
+   "x": "Quiet trails and raw beauty"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/Sacred-Temples.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Sacred Temples & Treks"
+  },
+  {
+   "t": "li",
+   "x": "Surkanda Devi Temple"
+  },
+  {
+   "t": "li",
+   "x": "Chandrabadni Temple"
+  },
+  {
+   "t": "li",
+   "x": "Powerful spiritual energy"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/mussoorie.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Mussoorie – Queen of Hills"
+  },
+  {
+   "t": "li",
+   "x": "Charming cafés"
+  },
+  {
+   "t": "li",
+   "x": "Colonial architecture"
+  },
+  {
+   "t": "li",
+   "x": "Quick day trips from Ukroots"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/buddhatemple.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Dehradun Heritage"
+  },
+  {
+   "t": "li",
+   "x": "Military Academy & FRI"
+  },
+  {
+   "t": "li",
+   "x": "Buddha Temple (Mindrolling)"
+  },
+  {
+   "t": "li",
+   "x": "History and spiritual peace"
+  },
+  {
+   "t": "h3",
+   "x": "Three Pillars of Ukroots"
+  },
+  {
+   "t": "h4",
+   "x": "Nature-First Architecture"
+  },
+  {
+   "t": "p",
+   "x": "Eco-built, low-impact, traditional design that honors the mountain"
+  },
+  {
+   "t": "h4",
+   "x": "Ayurveda & Natural Healing"
+  },
+  {
+   "t": "p",
+   "x": "Gentle, rooted in daily life, accessible to everyone"
+  },
+  {
+   "t": "h4",
+   "x": "Local Culture & People"
+  },
+  {
+   "t": "p",
+   "x": "Powered by village stories, food, and authentic hospitality"
+  },
+  {
+   "t": "h3",
+   "x": "Village Life & Culture – Living, Not Just Visiting"
+  },
+  {
+   "t": "p",
+   "x": "Ukroots is built around village life, handcrafted architecture, and local craft. Experience authentic Himalayan living."
+  },
+  {
+   "t": "h3",
+   "x": "Farm & Village Life"
+  },
+  {
+   "t": "p",
+   "x": "Help sow or harvest, share chai with villagers, visit cowsheds, and understand how life moves here — slowly, purposefully."
+  },
+  {
+   "t": "h3",
+   "x": "Heritage Architecture & Craft"
+  },
+  {
+   "t": "p",
+   "x": "Stone masonry, carved wooden doors, slate roofs, ringaal bamboo craft, handwoven shawls, and traditional rugs surround you with living art."
+  },
+  {
+   "t": "h3",
+   "x": "Evenings by the Fire"
+  },
+  {
+   "t": "p",
+   "x": "Bonfires or angithi evenings with stories, songs, and quiet conversations. Sometimes music, sometimes just the sound of the forest."
+  },
+  {
+   "t": "h2",
+   "x": "Your Stays: Mountain Homes, Not Just Rooms"
+  },
+  {
+   "t": "p",
+   "x": "Choose from three carefully curated stay experiences, each designed to deepen your connection with the Himalayan landscape and wellness journey."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/photo-1542314831-068cd1dbfeeb"
+  },
+  {
+   "t": "h3",
+   "x": "Village Cottages"
+  },
+  {
+   "t": "p",
+   "x": "The Heart of the Hamlet"
+  },
+  {
+   "t": "p",
+   "x": "Handcrafted stone-and-wood cottages inspired by traditional Himalayan homes. Warm interiors, local textures, handwoven fabrics, and window views that open directly to the valley. Feel like you're staying in a mountain home, not a glass box."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/photo-1571896349842-33c89424de2d"
+  },
+  {
+   "t": "h3",
+   "x": "Wellness Eco Cottages"
+  },
+  {
+   "t": "p",
+   "x": "For Yoga, Silence, and Healing"
+  },
+  {
+   "t": "p",
+   "x": "Designed around Ayurveda and yoga routines — space for your mat, cosy corners for journaling, and decks for sunrise practice. Walk directly from your room to yoga sessions, therapies, or a quiet nook with herbal tea."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/photo-1566073771259-6a8506099945"
+  },
+  {
+   "t": "h3",
+   "x": "Retreat Stays"
+  },
+  {
+   "t": "p",
+   "x": "For Longer, Slower Living"
+  },
+  {
+   "t": "p",
+   "x": "Perfect for workations and extended stays. Work-friendly nooks, Wi-Fi, and the freedom to settle into village life at your own pace. Morning yoga, focused work, evening walks, home-style meals — without city chaos."
+  },
+  {
+   "t": "h2",
+   "x": "Everyday Ayurveda & the Wellness Centre"
+  },
+  {
+   "t": "p",
+   "x": "Classical Ayurveda meets modern wellness in our dedicated centre, blending doctor-led therapies with natural healing practices."
+  },
+  {
+   "t": "h4",
+   "x": "Classical Ayurveda & Panchakarma"
+  },
+  {
+   "t": "p",
+   "x": "Doctor-led consultations, personalised therapies, and structured detox programs designed for stress, lifestyle diseases and deep rejuvenation."
+  },
+  {
+   "t": "h4",
+   "x": "Yoga & Breathwork"
+  },
+  {
+   "t": "p",
+   "x": "Sunrise yoga with valley views, evening restorative sessions, pranayama, meditation, and yoga nidra to calm the nervous system."
+  },
+  {
+   "t": "h4",
+   "x": "Naturopathy & Natural Therapies"
+  },
+  {
+   "t": "p",
+   "x": "Steam, mud therapy, hydrotherapy, and simple nature-based routines that support detox and recovery."
+  },
+  {
+   "t": "h4",
+   "x": "Everyday Touches That Matter"
+  },
+  {
+   "t": "h2",
+   "x": "Who Is Ukroots For?"
+  },
+  {
+   "t": "p",
+   "x": "Ukroots might be right for you if:"
+  },
+  {
+   "t": "li",
+   "x": "You crave a slow, grounded break rather than a ticking-off-points vacation"
+  },
+  {
+   "t": "li",
+   "x": "You want real Himalayan life, not just mall roads and crowded viewpoints"
+  },
+  {
+   "t": "li",
+   "x": "You're dealing with stress, burnout, or lifestyle issues, and want to treat the roots, not just symptoms"
+  },
+  {
+   "t": "li",
+   "x": "You love the idea of organic food, Ayurveda-inspired living, and eco-conscious stays"
+  },
+  {
+   "t": "li",
+   "x": "You want a base to explore Tehri, Kanatal, Mussoorie and Garhwal, but want silence at the end of the day"
+  },
+  {
+   "t": "h2",
+   "x": "Frequently Asked Questions"
+  },
+  {
+   "t": "h4",
+   "x": "How is Ukroots different from a typical resort?+"
+  },
+  {
+   "t": "p",
+   "x": "Ukroots is an eco-retreat built in a working village, powered by local people, organic fields and Ayurveda-inspired living. It focuses on simplicity, sustainability, and genuine human connection rather than high-noise entertainment."
+  },
+  {
+   "t": "h4",
+   "x": "Is Ukroots suitable for children and families?+"
+  },
+  {
+   "t": "p",
+   "x": "Yes, families are welcome. Children often enjoy open spaces, farms, short walks, and bonfire evenings. We simply encourage mindful supervision, as this is a natural landscape, not a theme park."
+  },
+  {
+   "t": "h4",
+   "x": "Do I have to sign up for a wellness program to stay?+"
+  },
+  {
+   "t": "p",
+   "x": "Not at all. You can come simply to rest, read, and explore. The Ayurveda & Wellness Centre is available for those who want deeper healing, check-ups or structured detox, but is never forced."
+  },
+  {
+   "t": "h4",
+   "x": "Can I work remotely from Ukroots?+"
+  },
+  {
+   "t": "p",
+   "x": "Yes. There is Wi-Fi and quiet corners for focused work. Many guests choose workation + healing: morning yoga, daytime work, evening walks, and light dinners."
+  },
+  {
+   "t": "h4",
+   "x": "How many days should I plan for?+"
+  },
+  {
+   "t": "p",
+   "x": "For a quick feel of Ukroots and nearby spots, 2–3 nights work. For meaningful rest, Ayurvedic routines, and slow exploration, consider 5–7 nights or more."
+  },
+  {
+   "t": "p",
+   "x": "Start your wellness journey with authentic Ayurvedic cuisine and transform your relationship with food. Every meal is an opportunity for healing."
+  }
+ ]
+}

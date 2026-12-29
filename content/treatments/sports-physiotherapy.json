@@ -1,0 +1,246 @@
+{
+ "slug": "sports-physiotherapy",
+ "section": "Treatment",
+ "category": "Physiotherapy",
+ "title": "Sports Physiotherapy at Ukroots",
+ "tagline": "Injury Care • Movement Restoration • Performance Support",
+ "heroImage": "/images/treatment/ukroots_sportsphysiotherapy.webp",
+ "blocks": [
+  {
+   "t": "h5",
+   "x": "Sports Physiotherapy at Ukroots focuses on restoring physical function after sports-related strain while supporting safe return to activity. This service is suitable not only for professional athletes, but also for individuals who engage in regular exercise, training, or recreational sports."
+  },
+  {
+   "t": "h5",
+   "x": "The approach emphasizes controlled recovery, strength rebuilding, and movement correction rather than rushing the body back into activity."
+  },
+  {
+   "t": "h2",
+   "x": "Understanding Sports-Related Physical Stress"
+  },
+  {
+   "t": "p",
+   "x": "Sports and fitness activities place repeated load on muscles, joints, and connective tissues. When movement patterns, strength balance, or recovery timing are affected, injuries can occur."
+  },
+  {
+   "t": "p",
+   "x": "At Ukroots, sports physiotherapy addresses both the injury itself and the movement factors that contributed to it, helping reduce the likelihood of recurrence."
+  },
+  {
+   "t": "h2",
+   "x": "Conditions Commonly Addressed"
+  },
+  {
+   "t": "p",
+   "x": "Sports physiotherapy at Ukroots may assist in managing:"
+  },
+  {
+   "t": "li",
+   "x": "Ligament injuries such as ACL and MCL strain"
+  },
+  {
+   "t": "li",
+   "x": "Hamstring and thigh muscle strain"
+  },
+  {
+   "t": "li",
+   "x": "Shoulder instability and overuse stress"
+  },
+  {
+   "t": "li",
+   "x": "Shin discomfort related to repetitive impact"
+  },
+  {
+   "t": "li",
+   "x": "Ankle sprains and joint instability"
+  },
+  {
+   "t": "li",
+   "x": "Training-related muscle fatigue"
+  },
+  {
+   "t": "p",
+   "x": "Each condition is assessed individually before therapy begins."
+  },
+  {
+   "t": "h2",
+   "x": "How Sports Physiotherapy Works at Ukroots"
+  },
+  {
+   "t": "p",
+   "x": "Treatment begins with physical evaluation, movement observation, and load tolerance assessment. Based on findings, a structured rehabilitation plan is developed."
+  },
+  {
+   "t": "p",
+   "x": "Therapy progression focuses on stability, strength, and controlled movement rather than symptom suppression."
+  },
+  {
+   "t": "h2",
+   "x": "Therapy Components Included"
+  },
+  {
+   "t": "h3",
+   "x": "Performance Rehabilitation"
+  },
+  {
+   "t": "p",
+   "x": "Gradual reintroduction of movement patterns required for sport or training activities."
+  },
+  {
+   "t": "h3",
+   "x": "Strength Conditioning"
+  },
+  {
+   "t": "p",
+   "x": "Targeted strengthening to correct muscle imbalance and support joint stability."
+  },
+  {
+   "t": "h3",
+   "x": "Taping Support (K-Tape)"
+  },
+  {
+   "t": "p",
+   "x": "Applied to assist movement control, reduce strain, and provide external feedback during activity."
+  },
+  {
+   "t": "p",
+   "x": "Each component is selected based on recovery stage and physical response."
+  },
+  {
+   "t": "h2",
+   "x": "Key Benefits of Sports Physiotherapy"
+  },
+  {
+   "t": "h3",
+   "x": "Safer Return to Activity"
+  },
+  {
+   "t": "p",
+   "x": "Supports controlled transition back to sport or training."
+  },
+  {
+   "t": "h3",
+   "x": "Improved Movement Control"
+  },
+  {
+   "t": "p",
+   "x": "Helps restore coordination and joint stability."
+  },
+  {
+   "t": "h3",
+   "x": "Reduced Re-Injury Risk"
+  },
+  {
+   "t": "p",
+   "x": "Addresses contributing movement and strength issues."
+  },
+  {
+   "t": "h3",
+   "x": "Performance Support"
+  },
+  {
+   "t": "p",
+   "x": "Improves physical readiness through structured conditioning."
+  },
+  {
+   "t": "h2",
+   "x": "Who May Benefit from Sports Physiotherapy?"
+  },
+  {
+   "t": "p",
+   "x": "This therapy may be suitable for individuals who:"
+  },
+  {
+   "t": "li",
+   "x": "Have sustained a sports or exercise-related injury"
+  },
+  {
+   "t": "li",
+   "x": "Experience recurring strain during training"
+  },
+  {
+   "t": "li",
+   "x": "Are returning to activity after rest or injury"
+  },
+  {
+   "t": "li",
+   "x": "Want structured physical conditioning support"
+  },
+  {
+   "t": "li",
+   "x": "Participate in fitness, endurance, or competitive sports"
+  },
+  {
+   "t": "h2",
+   "x": "Integrated with Physiotherapy at Ukroots"
+  },
+  {
+   "t": "p",
+   "x": "Sports physiotherapy is often combined with:"
+  },
+  {
+   "t": "li",
+   "x": "Manual physiotherapy techniques"
+  },
+  {
+   "t": "li",
+   "x": "Stretching and mobility work"
+  },
+  {
+   "t": "li",
+   "x": "Electrotherapy or temperature-based therapies"
+  },
+  {
+   "t": "li",
+   "x": "Postural and movement correction"
+  },
+  {
+   "t": "li",
+   "x": "Recovery-focused conditioning"
+  },
+  {
+   "t": "p",
+   "x": "This integrated approach helps support sustainable recovery and performance."
+  },
+  {
+   "t": "h2",
+   "x": "Why Choose Sports Physiotherapy at Ukroots?"
+  },
+  {
+   "t": "h3",
+   "x": "Movement-Focused Care"
+  },
+  {
+   "t": "p",
+   "x": "Therapy targets functional movement, not just pain areas."
+  },
+  {
+   "t": "h3",
+   "x": "Structured Progression"
+  },
+  {
+   "t": "p",
+   "x": "Recovery is advanced in stages based on physical readiness."
+  },
+  {
+   "t": "h3",
+   "x": "Professional Guidance"
+  },
+  {
+   "t": "p",
+   "x": "Supervised by trained physiotherapists."
+  },
+  {
+   "t": "h3",
+   "x": "Supportive Healing Environment"
+  },
+  {
+   "t": "p",
+   "x": "The Ukroots setting encourages focused recovery and discipline."
+  },
+  {
+   "t": "h2",
+   "x": "FAQs"
+  }
+ ]
+}

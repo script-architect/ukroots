@@ -1,0 +1,742 @@
+{
+ "slug": "ukroots-restaurant-ayurvedic-kitchen",
+ "section": "Facilities",
+ "category": "Facilities",
+ "title": "Ukroots Restaurant & Ayurvedic Kitchen",
+ "tagline": "",
+ "heroImage": "/images/pages/UKROOTS_-Fresh-organic.webp",
+ "blocks": [
+  {
+   "t": "h3",
+   "x": "Where Himalayan Flavours Meet Ayurvedic Wisdom"
+  },
+  {
+   "t": "h5",
+   "x": "At Ukroots, our kitchen is more than a place to cook — it is a healing sanctuary where Ayurveda meets farm-fresh produce to create meals that balance the body, calm the mind, and delight the senses."
+  },
+  {
+   "t": "h2",
+   "x": "A Mindful Culinary Experience"
+  },
+  {
+   "t": "p",
+   "x": "At Ukroots Restaurant & Ayurvedic Kitchen, every ingredient, every recipe, and every cooking method is guided by ancient wisdom and modern consciousness."
+  },
+  {
+   "t": "p",
+   "x": "This is not just dining.It is a mindful, therapeutic, and sensory experience crafted to restore the body, calm the mind, and delight the soul."
+  },
+  {
+   "t": "h3",
+   "x": "Ayurveda"
+  },
+  {
+   "t": "p",
+   "x": "Ancient healing science guiding every mea"
+  },
+  {
+   "t": "h3",
+   "x": "Himalayan Culture"
+  },
+  {
+   "t": "p",
+   "x": "Authentic mountain culinary traditions"
+  },
+  {
+   "t": "h3",
+   "x": "Farm-to-Table"
+  },
+  {
+   "t": "p",
+   "x": "Pure ingredients from our permaculture farm"
+  },
+  {
+   "t": "h3",
+   "x": "Seasonal Wellness"
+  },
+  {
+   "t": "p",
+   "x": "Principles aligned with nature's rhythms"
+  },
+  {
+   "t": "h2",
+   "x": "Our Culinary Philosophy"
+  },
+  {
+   "t": "h3",
+   "x": "Food as Medicine. Food as Experience. Food as Nature."
+  },
+  {
+   "t": "h5",
+   "x": "At Ukroots, we believe the right food can heal. Our kitchen follows a holistic approach that blends ancient Ayurvedic science with modern conscious nutrition."
+  },
+  {
+   "t": "h3",
+   "x": "We Cook With:"
+  },
+  {
+   "t": "li",
+   "x": "Fresh organic produce from Ukroots Permaculture Farm"
+  },
+  {
+   "t": "li",
+   "x": "No chemicals, preservatives, or refined sugar"
+  },
+  {
+   "t": "li",
+   "x": "Minimal oil, clean ingredients, and sattvic methods"
+  },
+  {
+   "t": "li",
+   "x": "Recipes aligned with Ritu (season), Desha (region), and Dosha (body type)"
+  },
+  {
+   "t": "li",
+   "x": "Himalayan flavours prepared in their most authentic form."
+  },
+  {
+   "t": "h2",
+   "x": "Our Food Supports:"
+  },
+  {
+   "t": "h4",
+   "x": "Detoxification"
+  },
+  {
+   "t": "h4",
+   "x": "Gut health & digestion"
+  },
+  {
+   "t": "h4",
+   "x": "Immunity"
+  },
+  {
+   "t": "h4",
+   "x": "Weight management"
+  },
+  {
+   "t": "h4",
+   "x": "Stress relief"
+  },
+  {
+   "t": "h4",
+   "x": "Lifestyle disease balance"
+  },
+  {
+   "t": "h5",
+   "x": "Every meal is prepared with one intention: to help you feel lighter, calmer, and healthier — naturally."
+  },
+  {
+   "t": "h2",
+   "x": "Farm • Kitchen • Wellness — A Complete Experience"
+  },
+  {
+   "t": "h5",
+   "x": "The Restaurant & Ayurvedic Kitchen is thoughtfully divided into wellness-focused culinary zones, ensuring that every guest receives food crafted exactly for their needs."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/UKROOTS_Ayurvedic-therapeuti.webp"
+  },
+  {
+   "t": "h5",
+   "x": "Ayurvedic Therapeutic Kitchen"
+  },
+  {
+   "t": "h5",
+   "x": "This kitchen caters to guests undergoing treatments, healing programs, detoxes, and wellness retreats. Meals are prepared strictly according to Ayurvedic doctor recommendations."
+  },
+  {
+   "t": "h5",
+   "x": "Therapeutic Options Include:"
+  },
+  {
+   "t": "li",
+   "x": "Panchakarma diet (light, sattvic, healing meals)"
+  },
+  {
+   "t": "li",
+   "x": "Detox broths & herbal soups"
+  },
+  {
+   "t": "li",
+   "x": "Kitchari (various healing khichdi types)"
+  },
+  {
+   "t": "li",
+   "x": "Low-spice, low-oil, low-salt meals"
+  },
+  {
+   "t": "li",
+   "x": "Gluten-free & diabetic-friendly dishes"
+  },
+  {
+   "t": "li",
+   "x": "Gut-friendly steamed/boiled meals"
+  },
+  {
+   "t": "li",
+   "x": "Herbal water & infused digestion blends"
+  },
+  {
+   "t": "h5",
+   "x": "Each plate is made to support recovery, strengthen immunity, and balance the doshas."
+  },
+  {
+   "t": "h3",
+   "x": "Restaurant Production Kitchen"
+  },
+  {
+   "t": "p",
+   "x": "A premium dining space where wellness meets gourmet Himalayan cuisine."
+  },
+  {
+   "t": "h4",
+   "x": "Our Chefs Prepare:"
+  },
+  {
+   "t": "li",
+   "x": "Himalayan staples"
+  },
+  {
+   "t": "li",
+   "x": "Satvik Indian delicacies"
+  },
+  {
+   "t": "li",
+   "x": "Continental wellness dishes"
+  },
+  {
+   "t": "li",
+   "x": "Organic farm-fresh meals"
+  },
+  {
+   "t": "li",
+   "x": "Healing herbal beverages"
+  },
+  {
+   "t": "p",
+   "x": "Expect clean flavours, wholesome ingredients, and warm Himalayan hospitality."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/UKROOTS_Premium-dining-space.webp"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/UKROOTS_Healthy-bakery.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Healthy Bakery & Dessert Studio"
+  },
+  {
+   "t": "p",
+   "x": "For guilt-free indulgence, our bakery uses no maida, no refined sugar, and no artificial flavours."
+  },
+  {
+   "t": "h4",
+   "x": "We Bake Using:"
+  },
+  {
+   "t": "li",
+   "x": "Millets"
+  },
+  {
+   "t": "li",
+   "x": "Jaggery & local honey"
+  },
+  {
+   "t": "li",
+   "x": "Raw cacao"
+  },
+  {
+   "t": "li",
+   "x": "Sourdough"
+  },
+  {
+   "t": "li",
+   "x": "Nuts, seeds & fruits"
+  },
+  {
+   "t": "h4",
+   "x": "Signature Items:"
+  },
+  {
+   "t": "li",
+   "x": "Millet breads"
+  },
+  {
+   "t": "li",
+   "x": "Jaggery sweets"
+  },
+  {
+   "t": "li",
+   "x": "Ragi halwa"
+  },
+  {
+   "t": "li",
+   "x": "Herbal cookies"
+  },
+  {
+   "t": "li",
+   "x": "Fruit-based desserts"
+  },
+  {
+   "t": "p",
+   "x": "Wholesome sweetness without compromising wellness."
+  },
+  {
+   "t": "h3",
+   "x": "☕ Herbal Tea & Beverage Bar"
+  },
+  {
+   "t": "p",
+   "x": "A refreshing counter offering pure Himalayan herb infusions and wellness drinks."
+  },
+  {
+   "t": "h4",
+   "x": "Top Picks:"
+  },
+  {
+   "t": "li",
+   "x": "Tulsi–ginger–honey"
+  },
+  {
+   "t": "li",
+   "x": "Lemongrass–mint infusion"
+  },
+  {
+   "t": "li",
+   "x": "Turmeric latte"
+  },
+  {
+   "t": "li",
+   "x": "Ashwagandha latte"
+  },
+  {
+   "t": "li",
+   "x": "Hibiscus & lavender teas"
+  },
+  {
+   "t": "li",
+   "x": "Herbal lemonade"
+  },
+  {
+   "t": "li",
+   "x": "Amla–ginger shots"
+  },
+  {
+   "t": "li",
+   "x": "Fresh juices"
+  },
+  {
+   "t": "p",
+   "x": "Every sip is crafted to boost immunity, calm the mind, and improve digestion."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/UKROOTS_Herbal-tea.webp"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/UKROOTS_Sattvic-cooking-preparation.webp"
+  },
+  {
+   "t": "h3",
+   "x": "🔥 The Sattvic Cooking Zone"
+  },
+  {
+   "t": "p",
+   "x": "A pure and spiritually uplifting section where meals are prepared without:"
+  },
+  {
+   "t": "li",
+   "x": "Onion"
+  },
+  {
+   "t": "li",
+   "x": "Garlic"
+  },
+  {
+   "t": "li",
+   "x": "Maida"
+  },
+  {
+   "t": "li",
+   "x": "Refined oil"
+  },
+  {
+   "t": "li",
+   "x": "MSG"
+  },
+  {
+   "t": "li",
+   "x": "Deep frying"
+  },
+  {
+   "t": "p",
+   "x": "Perfect for meditation practitioners, spiritual travelers, and wellness guests."
+  },
+  {
+   "t": "h2",
+   "x": "Restaurant Interiors — Himalayan Rustic Luxury"
+  },
+  {
+   "t": "p",
+   "x": "The ambience of Ukroots Restaurant reflects the charm of the mountains."
+  },
+  {
+   "t": "h3",
+   "x": "Warm Wooden Interiors"
+  },
+  {
+   "t": "p",
+   "x": "Natural materials creating cozy atmosphere"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/UKROOTS_Wooden-interiors.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Himalayan Stone Walls"
+  },
+  {
+   "t": "p",
+   "x": "Authentic mountain architecture"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/UKROOTS_Stone-walls.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Valley-View Dining"
+  },
+  {
+   "t": "p",
+   "x": "Breathtaking mountain vistas"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/UKROOTS_Valley-view.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Fireplace Café Seating"
+  },
+  {
+   "t": "p",
+   "x": "Warm and intimate corners"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/UKROOTS_Premium-dining-space.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Herbal Display Shelves"
+  },
+  {
+   "t": "p",
+   "x": "Aromatic and visual delight"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/UKROOTS_Herb-displays.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Indoor Greenery"
+  },
+  {
+   "t": "p",
+   "x": "Hanging herbs and living plants"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/UKROOTS_Greenery.webp"
+  },
+  {
+   "t": "h4",
+   "x": "You will feel:"
+  },
+  {
+   "t": "h2",
+   "x": "✨ Cozy • Calm • Mountain-connected • Boutique & Premium"
+  },
+  {
+   "t": "h4",
+   "x": "It's a place where time slows down and the senses awaken."
+  },
+  {
+   "t": "h2",
+   "x": "Our Menu"
+  },
+  {
+   "t": "h3",
+   "x": "🍃 Starters"
+  },
+  {
+   "t": "li",
+   "x": "Air-fried millet cutlets"
+  },
+  {
+   "t": "li",
+   "x": "Gahat (kulthi) Himalayan soup"
+  },
+  {
+   "t": "li",
+   "x": "Mandua (finger millet) steamed momos"
+  },
+  {
+   "t": "h3",
+   "x": "🍛 Main Course"
+  },
+  {
+   "t": "li",
+   "x": "Panchratna Khichdi"
+  },
+  {
+   "t": "li",
+   "x": "Mandua roti with ghee"
+  },
+  {
+   "t": "li",
+   "x": "Bhatt ke dubke (traditional Kumaoni dish)"
+  },
+  {
+   "t": "li",
+   "x": "Seasonal saag"
+  },
+  {
+   "t": "li",
+   "x": "Steamed vegetables with Himalayan herbs"
+  },
+  {
+   "t": "h4",
+   "x": "Beverages"
+  },
+  {
+   "t": "li",
+   "x": "Ashwagandha latte"
+  },
+  {
+   "t": "li",
+   "x": "Holistic kadha"
+  },
+  {
+   "t": "li",
+   "x": "Amla–ginger wellness shot"
+  },
+  {
+   "t": "li",
+   "x": "Farm-fresh sugarcane juice (seasonal)"
+  },
+  {
+   "t": "h3",
+   "x": "🍨 Healthy Desserts"
+  },
+  {
+   "t": "li",
+   "x": "Jaggery ragi halwa"
+  },
+  {
+   "t": "li",
+   "x": "Fruit & nut yoghurt bowl"
+  },
+  {
+   "t": "li",
+   "x": "Date–nut energy laddoo"
+  },
+  {
+   "t": "h2",
+   "x": "Daily Supply From Ukroots Organic Farm"
+  },
+  {
+   "t": "h5",
+   "x": "Straight from soil to your plate:"
+  },
+  {
+   "t": "li",
+   "x": "Leafy greens"
+  },
+  {
+   "t": "li",
+   "x": "Vegetables"
+  },
+  {
+   "t": "li",
+   "x": "Orchard fruits"
+  },
+  {
+   "t": "li",
+   "x": "Medicinal herbs"
+  },
+  {
+   "t": "li",
+   "x": "Himalayan spices"
+  },
+  {
+   "t": "li",
+   "x": "Local wild honey"
+  },
+  {
+   "t": "h4",
+   "x": "Farm → Kitchen → Plate"
+  },
+  {
+   "t": "h5",
+   "x": "This chain preserves nutrients, enhances taste, and ensures complete transparency."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/UKROOTS_-Fresh-organic.webp"
+  },
+  {
+   "t": "h2",
+   "x": "Ayurveda & Nutrition Integration"
+  },
+  {
+   "t": "h4",
+   "x": "Every meal served follows:"
+  },
+  {
+   "t": "h4",
+   "x": "🍂 Seasonal Food Rules"
+  },
+  {
+   "t": "p",
+   "x": "(Ritu-Anusar)"
+  },
+  {
+   "t": "h4",
+   "x": "⚖️ Dosha Balancing"
+  },
+  {
+   "t": "p",
+   "x": "(Vata/Pitta/Kapha)"
+  },
+  {
+   "t": "h4",
+   "x": "🔥 Digestive Fire"
+  },
+  {
+   "t": "p",
+   "x": "(Agni) boosting principles"
+  },
+  {
+   "t": "h4",
+   "x": "🧘 Mindfulness"
+  },
+  {
+   "t": "p",
+   "x": "& sattvic preparation"
+  },
+  {
+   "t": "h3",
+   "x": "Available Special Diets"
+  },
+  {
+   "t": "h4",
+   "x": "Panchakarma diet"
+  },
+  {
+   "t": "h4",
+   "x": "Diabetic-friendly meals"
+  },
+  {
+   "t": "h4",
+   "x": "Low-calorie weight management"
+  },
+  {
+   "t": "h4",
+   "x": "Gluten-free"
+  },
+  {
+   "t": "h4",
+   "x": "Lactose-free"
+  },
+  {
+   "t": "h4",
+   "x": "High-protein vegetarian"
+  },
+  {
+   "t": "p",
+   "x": "Healing begins with what you eat — and we make sure it's done right."
+  },
+  {
+   "t": "h2",
+   "x": "What Makes Ukroots Restaurant Unique?"
+  },
+  {
+   "t": "h4",
+   "x": "100% Organic Ingredients"
+  },
+  {
+   "t": "p",
+   "x": "Every ingredient sourced naturally"
+  },
+  {
+   "t": "h4",
+   "x": "Ayurveda-Designed Meals"
+  },
+  {
+   "t": "p",
+   "x": "Ancient wisdom in every bite"
+  },
+  {
+   "t": "h4",
+   "x": "Completely Chemical-Free"
+  },
+  {
+   "t": "p",
+   "x": "No preservatives or additives"
+  },
+  {
+   "t": "h4",
+   "x": "Refined-Sugar-Free"
+  },
+  {
+   "t": "p",
+   "x": "Natural sweeteners only"
+  },
+  {
+   "t": "h4",
+   "x": "Mountain-Fresh Recipes"
+  },
+  {
+   "t": "p",
+   "x": "Authentic Himalayan flavours"
+  },
+  {
+   "t": "h4",
+   "x": "Permaculture Farm Integration"
+  },
+  {
+   "t": "p",
+   "x": "Direct farm-to-table connection"
+  },
+  {
+   "t": "h4",
+   "x": "Traditional + Contemporary"
+  },
+  {
+   "t": "p",
+   "x": "Best of both worlds"
+  },
+  {
+   "t": "h4",
+   "x": "Luxury Dining with Wellness"
+  },
+  {
+   "t": "p",
+   "x": "Premium experience, healing focus"
+  },
+  {
+   "t": "h4",
+   "x": "This is the only restaurant in the region where Himalayan flavours, Ayurveda, and organic farming blend into one unforgettable experience."
+  }
+ ]
+}

@@ -1,0 +1,726 @@
+{
+ "slug": "physiotherapy",
+ "section": "Treatment",
+ "category": "Physiotherapy",
+ "title": "Physiotherapy at Ukroots",
+ "tagline": "",
+ "heroImage": "/images/treatment/Ukroots_Orthopedic-treatment.webp",
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Physiotherapy at Ukroots"
+  },
+  {
+   "t": "p",
+   "x": "Pain Relief • Strength • Mobility • Recovery"
+  },
+  {
+   "t": "p",
+   "x": "At Ukroots Ayurveda & Wellness Centre, we offer a scientific blend of modern physiotherapy, Ayurveda pain therapies, myotherapy, and naturopathy to support holistic rehabilitation."
+  },
+  {
+   "t": "h5",
+   "x": "Our physiotherapy treatments are designed to relieve pain, improve strength, restore mobility, and accelerate recovery, using a comprehensive, personalized approach."
+  },
+  {
+   "t": "h5",
+   "x": "Whether you're recovering from an injury, managing chronic pain, or seeking rehabilitation for a specific condition, our therapies help bring your body back into balance."
+  },
+  {
+   "t": "h5",
+   "x": "The tranquil environment of Ukroots enhances the healing process, supporting both physical and emotional recovery."
+  },
+  {
+   "t": "h2",
+   "x": "Our Physiotherapy Offerings"
+  },
+  {
+   "t": "h3",
+   "x": "Orthopedic Physiotherapy"
+  },
+  {
+   "t": "p",
+   "x": "Orthopedic physiotherapy focuses on the treatment of bone, joint, and muscle conditions to restore movement, reduce pain, and improve overall function. Our treatments are tailored to address various orthopedic issues."
+  },
+  {
+   "t": "h4",
+   "x": "Conditions Treated:"
+  },
+  {
+   "t": "li",
+   "x": "Back pain (L4–L5 / S1 issues)"
+  },
+  {
+   "t": "li",
+   "x": "Cervical spondylosis"
+  },
+  {
+   "t": "li",
+   "x": "Knee osteoarthritis"
+  },
+  {
+   "t": "li",
+   "x": "Frozen shoulder"
+  },
+  {
+   "t": "li",
+   "x": "Sciatica"
+  },
+  {
+   "t": "li",
+   "x": "Slip disc"
+  },
+  {
+   "t": "li",
+   "x": "Tennis elbow / Golfer's elbow"
+  },
+  {
+   "t": "li",
+   "x": "Heel pain (Plantar Fasciitis)"
+  },
+  {
+   "t": "h4",
+   "x": "Therapies Include:"
+  },
+  {
+   "t": "li",
+   "x": "Joint mobilization"
+  },
+  {
+   "t": "li",
+   "x": "Muscle release techniques"
+  },
+  {
+   "t": "li",
+   "x": "Stretching protocols"
+  },
+  {
+   "t": "li",
+   "x": "Strengthening programs"
+  },
+  {
+   "t": "h3",
+   "x": "Neurological Physiotherapy"
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/Ukroots_neurological.webp"
+  },
+  {
+   "t": "h4",
+   "x": "Conditions Treated:"
+  },
+  {
+   "t": "li",
+   "x": "Stroke recovery"
+  },
+  {
+   "t": "li",
+   "x": "Parkinson's disease"
+  },
+  {
+   "t": "li",
+   "x": "Neuropathy"
+  },
+  {
+   "t": "li",
+   "x": "Bell's palsy"
+  },
+  {
+   "t": "li",
+   "x": "Spinal cord injuries"
+  },
+  {
+   "t": "h4",
+   "x": "Therapies Include:"
+  },
+  {
+   "t": "li",
+   "x": "Neuro-muscular reeducation"
+  },
+  {
+   "t": "li",
+   "x": "Balance and gait training"
+  },
+  {
+   "t": "li",
+   "x": "Grip and coordination exercises"
+  },
+  {
+   "t": "p",
+   "x": "Myotherapy / Myodetox Therapy"
+  },
+  {
+   "t": "p",
+   "x": "Myotherapy focuses on deep muscle release through targeted pressure and movement. This therapy is particularly effective for relieving chronic stiffness, reducing pain, and improving posture."
+  },
+  {
+   "t": "h4",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Instant relief from chronic muscle stiffness"
+  },
+  {
+   "t": "li",
+   "x": "Improved posture"
+  },
+  {
+   "t": "li",
+   "x": "Reduces nerve compression"
+  },
+  {
+   "t": "li",
+   "x": "Corrects muscular imbalance"
+  },
+  {
+   "t": "h3",
+   "x": "Manual Therapy"
+  },
+  {
+   "t": "p",
+   "x": "Manual therapy involves hands-on techniques to relieve pain, restore movement, and improve mobility. It is beneficial for both acute and chronic pain conditions."
+  },
+  {
+   "t": "h4",
+   "x": "Includes:"
+  },
+  {
+   "t": "li",
+   "x": "Soft tissue mobilization"
+  },
+  {
+   "t": "li",
+   "x": "Trigger point release"
+  },
+  {
+   "t": "li",
+   "x": "Joint manipulation"
+  },
+  {
+   "t": "li",
+   "x": "Muscle energy techniques (MET)"
+  },
+  {
+   "t": "h3",
+   "x": "Chiropractic-Inspired Alignment"
+  },
+  {
+   "t": "p",
+   "x": "Gentle chiropractic-inspired techniques are used to realign the spine and joints, helping to restore posture and alleviate pain."
+  },
+  {
+   "t": "h4",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Relief from neck and back pain"
+  },
+  {
+   "t": "li",
+   "x": "Improved mobility"
+  },
+  {
+   "t": "li",
+   "x": "Nerve decompression"
+  },
+  {
+   "t": "h3",
+   "x": "Electrotherapy"
+  },
+  {
+   "t": "p",
+   "x": "Electrotherapy uses technology-based methods to manage pain, reduce inflammation, and promote healing. This therapy is especially effective for chronic pain and soft tissue injuries."
+  },
+  {
+   "t": "h4",
+   "x": "Techniques Include:"
+  },
+  {
+   "t": "li",
+   "x": "TENS therapy (Transcutaneous Electrical Nerve Stimulation)"
+  },
+  {
+   "t": "li",
+   "x": "IFT (Interferential Therapy)"
+  },
+  {
+   "t": "li",
+   "x": "Ultrasound therapy"
+  },
+  {
+   "t": "li",
+   "x": "Laser therapy"
+  },
+  {
+   "t": "li",
+   "x": "Electro-muscle stimulation"
+  },
+  {
+   "t": "h4",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Reduces inflammation"
+  },
+  {
+   "t": "li",
+   "x": "Speeds up healing"
+  },
+  {
+   "t": "li",
+   "x": "Controls chronic pain"
+  },
+  {
+   "t": "h3",
+   "x": "Heat & Cold Therapies"
+  },
+  {
+   "t": "p",
+   "x": "Heat and cold therapies are used to manage swelling, pain, and stiffness by applying controlled temperatures to the affected area."
+  },
+  {
+   "t": "h4",
+   "x": "Options Include:"
+  },
+  {
+   "t": "li",
+   "x": "Hot pack / Cold pack"
+  },
+  {
+   "t": "li",
+   "x": "Infrared therapy"
+  },
+  {
+   "t": "li",
+   "x": "Cryotherapy"
+  },
+  {
+   "t": "li",
+   "x": "Contrast therapy"
+  },
+  {
+   "t": "h3",
+   "x": "Hydrotherapy (Water-Based Physiotherapy)"
+  },
+  {
+   "t": "p",
+   "x": "Hydrotherapy combines physiotherapy with water-based techniques, helping to reduce pain, relax muscles, and enhance circulation."
+  },
+  {
+   "t": "h4",
+   "x": "Techniques Include:"
+  },
+  {
+   "t": "li",
+   "x": "Hydro jets for muscle relaxation"
+  },
+  {
+   "t": "li",
+   "x": "Whirlpool therapy"
+  },
+  {
+   "t": "li",
+   "x": "Spine spray bath"
+  },
+  {
+   "t": "li",
+   "x": "Foot & arm bath"
+  },
+  {
+   "t": "h3",
+   "x": "Cupping Therapy (Dry / Wet)"
+  },
+  {
+   "t": "p",
+   "x": "Cupping therapy involves creating suction on the skin to relieve muscle tension, enhance blood flow, and promote detoxification."
+  },
+  {
+   "t": "h4",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Improves blood flow"
+  },
+  {
+   "t": "li",
+   "x": "Eliminates muscle knots"
+  },
+  {
+   "t": "li",
+   "x": "Reduces chronic pain"
+  },
+  {
+   "t": "p",
+   "x": "10"
+  },
+  {
+   "t": "h3",
+   "x": "Posture Correction Therapy"
+  },
+  {
+   "t": "p",
+   "x": "Posture correction therapy is designed for individuals with desk jobs, mobile addiction, or spine imbalance, helping to improve posture and prevent future musculoskeletal issues."
+  },
+  {
+   "t": "h4",
+   "x": "Includes:"
+  },
+  {
+   "t": "li",
+   "x": "Postural analysis"
+  },
+  {
+   "t": "li",
+   "x": "Neck and shoulder alignment"
+  },
+  {
+   "t": "li",
+   "x": "Ergonomic coaching"
+  },
+  {
+   "t": "li",
+   "x": "Strengthening for weak muscles"
+  },
+  {
+   "t": "p",
+   "x": "11"
+  },
+  {
+   "t": "h3",
+   "x": "Sports Physiotherapy"
+  },
+  {
+   "t": "p",
+   "x": "Sports physiotherapy is designed to help athletes and fitness enthusiasts recover from injuries and optimize their performance."
+  },
+  {
+   "t": "h4",
+   "x": "Conditions Treated:"
+  },
+  {
+   "t": "li",
+   "x": "ACL/MCL injuries"
+  },
+  {
+   "t": "li",
+   "x": "Hamstring strain"
+  },
+  {
+   "t": "li",
+   "x": "Shoulder instability"
+  },
+  {
+   "t": "li",
+   "x": "Shin splints"
+  },
+  {
+   "t": "li",
+   "x": "Ankle sprain"
+  },
+  {
+   "t": "h4",
+   "x": "Therapies Include:"
+  },
+  {
+   "t": "li",
+   "x": "Taping (K-Tape)"
+  },
+  {
+   "t": "li",
+   "x": "Performance rehabilitation"
+  },
+  {
+   "t": "li",
+   "x": "Strength conditioning"
+  },
+  {
+   "t": "p",
+   "x": "12"
+  },
+  {
+   "t": "h3",
+   "x": "Women's Physiotherapy"
+  },
+  {
+   "t": "p",
+   "x": "Specialized physiotherapy for women's health, addressing conditions related to pregnancy, postnatal recovery, hormonal imbalances, and pelvic floor strength."
+  },
+  {
+   "t": "h4",
+   "x": "Includes:"
+  },
+  {
+   "t": "li",
+   "x": "Postnatal recovery"
+  },
+  {
+   "t": "li",
+   "x": "PCOD/PCOS pain management"
+  },
+  {
+   "t": "li",
+   "x": "Pelvic floor strengthening"
+  },
+  {
+   "t": "li",
+   "x": "Lower back and abdominal rehabilitation"
+  },
+  {
+   "t": "p",
+   "x": "13"
+  },
+  {
+   "t": "h3",
+   "x": "Geriatric (Senior Citizen) Physiotherapy"
+  },
+  {
+   "t": "p",
+   "x": "Geriatric physiotherapy focuses on addressing aging-related issues such as mobility limitations, joint pain, and balance problems in older adults."
+  },
+  {
+   "t": "h4",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Knee pain relief"
+  },
+  {
+   "t": "li",
+   "x": "Balance improvement"
+  },
+  {
+   "t": "li",
+   "x": "Strength building"
+  },
+  {
+   "t": "li",
+   "x": "Fall-prevention training"
+  },
+  {
+   "t": "p",
+   "x": "14"
+  },
+  {
+   "t": "h3",
+   "x": "Respiratory Physiotherapy"
+  },
+  {
+   "t": "p",
+   "x": "Respiratory physiotherapy helps strengthen lung function and manage breathing disorders, especially beneficial for individuals with asthma, COPD, or post-COVID weakness."
+  },
+  {
+   "t": "h4",
+   "x": "Techniques Include:"
+  },
+  {
+   "t": "li",
+   "x": "Chest physiotherapy"
+  },
+  {
+   "t": "li",
+   "x": "Breathing exercises"
+  },
+  {
+   "t": "li",
+   "x": "Postural drainage"
+  },
+  {
+   "t": "li",
+   "x": "Diaphragmatic strengthening"
+  },
+  {
+   "t": "h4",
+   "x": "Best for:"
+  },
+  {
+   "t": "li",
+   "x": "Asthma"
+  },
+  {
+   "t": "li",
+   "x": "COPD"
+  },
+  {
+   "t": "li",
+   "x": "Post-COVID weakness"
+  },
+  {
+   "t": "h2",
+   "x": "Ukroots Signature Physiotherapy Rituals"
+  },
+  {
+   "t": "p",
+   "x": "Our Signature Physiotherapy Rituals combine the best of modern physiotherapy techniques and holistic therapies to target specific health concerns."
+  },
+  {
+   "t": "h4",
+   "x": "Pain Relief Signature Ritual"
+  },
+  {
+   "t": "p",
+   "x": "Includes manual therapy, cupping, heat therapy, and stretching to provide immediate relief from pain and stiffness."
+  },
+  {
+   "t": "h4",
+   "x": "Spine Alignment Protocol"
+  },
+  {
+   "t": "p",
+   "x": "A combination of chiropractic-inspired techniques, traction, and muscle release to realign the spine and restore posture."
+  },
+  {
+   "t": "h4",
+   "x": "Knee Rejuvenation Program"
+  },
+  {
+   "t": "p",
+   "x": "A focused program for knee rehabilitation, combining IFT, strengthening, and Ayurveda joint therapies."
+  },
+  {
+   "t": "h4",
+   "x": "Migraine & Cervical Relief Therapy"
+  },
+  {
+   "t": "p",
+   "x": "Includes neck mobilization, trigger point release, and hot fomentation to relieve migraines and neck pain."
+  },
+  {
+   "t": "h4",
+   "x": "Athlete Performance Rehab"
+  },
+  {
+   "t": "p",
+   "x": "Targeted therapy for athletes, combining muscle conditioning, cupping, stretching, and K-taping to optimize performance and recovery."
+  },
+  {
+   "t": "h2",
+   "x": "Special Rehabilitation Packages"
+  },
+  {
+   "t": "h4",
+   "x": "Pain Relief Package"
+  },
+  {
+   "t": "p",
+   "x": "Daily physiotherapy sessions combined with heat/cold therapy and stretching to alleviate pain and discomfort."
+  },
+  {
+   "t": "h4",
+   "x": "Spine & Posture Correction Program"
+  },
+  {
+   "t": "p",
+   "x": "Includes manual therapy, traction, and core strengthening exercises to improve posture and relieve spine-related pain."
+  },
+  {
+   "t": "h4",
+   "x": "Advanced Orthopedic Rehab"
+  },
+  {
+   "t": "p",
+   "x": "A comprehensive rehabilitation program that combines strengthening, neuro-muscular rehabilitation, and Ayurveda therapies."
+  },
+  {
+   "t": "h4",
+   "x": "Complete Functional Recovery Program"
+  },
+  {
+   "t": "p",
+   "x": "A holistic program combining physiotherapy, yoga, naturopathy, and Ayurveda to achieve full functional recovery."
+  },
+  {
+   "t": "h2",
+   "x": "Why Choose Physiotherapy at Ukroots?"
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/1f331.svg"
+  },
+  {
+   "t": "h4",
+   "x": "Holistic Approach"
+  },
+  {
+   "t": "p",
+   "x": "We combine modern physiotherapy techniques with Ayurvedic pain management, myotherapy, and naturopathy for complete recovery."
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/2764.svg"
+  },
+  {
+   "t": "h4",
+   "x": "Personalized Care"
+  },
+  {
+   "t": "p",
+   "x": "Every treatment plan is customized to meet your specific needs, ensuring the most effective healing process."
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/1f468-200d-2695-fe0f.svg"
+  },
+  {
+   "t": "h4",
+   "x": "Experienced Practitioners"
+  },
+  {
+   "t": "p",
+   "x": "Our highly trained physiotherapists and Ayurveda practitioners work together to support your healing journey."
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/1f3d4.svg"
+  },
+  {
+   "t": "h4",
+   "x": "Natural Healing Environment"
+  },
+  {
+   "t": "p",
+   "x": "The serene environment of Ukroots enhances your recovery, helping you regain balance in both body and mind."
+  },
+  {
+   "t": "h2",
+   "x": "FAQs – Physiotherapy at Ukroots"
+  },
+  {
+   "t": "h4",
+   "x": "1. Do I need a referral to receive physiotherapy? &#9654;"
+  },
+  {
+   "t": "p",
+   "x": "No, you do not need a referral to book a physiotherapy session at Ukroots. However, we recommend providing any relevant medical history or reports to ensure the best treatment plan."
+  },
+  {
+   "t": "h4",
+   "x": "2. How long are the physiotherapy sessions? &#9654;"
+  },
+  {
+   "t": "p",
+   "x": "Sessions typically range from 30 to 60 minutes, depending on the type of therapy and your condition."
+  },
+  {
+   "t": "h4",
+   "x": "3. Is physiotherapy covered by insurance? &#9654;"
+  },
+  {
+   "t": "p",
+   "x": "It depends on your insurance provider. Please contact your insurance company to verify coverage for physiotherapy services."
+  },
+  {
+   "t": "h4",
+   "x": "4. Can physiotherapy help with chronic conditions? &#9654;"
+  },
+  {
+   "t": "p",
+   "x": "Yes, physiotherapy can effectively manage and improve conditions like arthritis, back pain, sciatica, and more. Our treatments focus on pain relief, mobility restoration, and strength building for long-term management."
+  }
+ ]
+}

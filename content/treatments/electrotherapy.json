@@ -1,0 +1,278 @@
+{
+ "slug": "electrotherapy",
+ "section": "Treatment",
+ "category": "Physiotherapy",
+ "title": "Electro",
+ "tagline": "Advanced Pain Relief • Faster Healing • Functional Recovery",
+ "heroImage": "/images/treatment/Ukroots_electrotheraphy.webp",
+ "blocks": [
+  {
+   "t": "h5",
+   "x": "At Ukroots Ayurveda & Wellness Centre, electrotherapy is applied as part of physiotherapy care to ease discomfort, manage inflammation, and encourage natural tissue repair through guided electrical techniques. This therapy is carefully integrated into our physiotherapy programs to assist recovery from injuries, chronic pain conditions, and movement-related disorders."
+  },
+  {
+   "t": "h5",
+   "x": "Rather than masking symptoms, electrotherapy at Ukroots is used to stimulate natural healing responses, improve circulation, and restore muscular and nerve function under professional supervision."
+  },
+  {
+   "t": "h2",
+   "x": "What Is Electrotherapy in Physiotherapy?"
+  },
+  {
+   "t": "p",
+   "x": "Electrotherapy refers to a group of technology-assisted physiotherapy techniques that apply electrical currents, sound waves, or light energy to targeted areas of the body. These modalities help manage pain, relax tight muscles, activate weakened tissues, and promote cellular repair."
+  },
+  {
+   "t": "p",
+   "x": "At Ukroots, electrotherapy is never used in isolation. It forms part of a personalized physiotherapy plan, combined with manual therapy, exercises, stretching, and holistic pain management approaches."
+  },
+  {
+   "t": "h2",
+   "x": "How Electrotherapy Works at Ukroots"
+  },
+  {
+   "t": "p",
+   "x": "Each electrotherapy session begins with a clinical assessment by our physiotherapist to understand your pain pattern, muscle response, and stage of recovery."
+  },
+  {
+   "t": "p",
+   "x": "Based on your condition, specific modalities are selected to achieve the best therapeutic outcome."
+  },
+  {
+   "t": "p",
+   "x": "The intensity, duration, and technique are adjusted to suit your comfort level, ensuring the therapy remains safe, effective, and progressive."
+  },
+  {
+   "t": "h2",
+   "x": "Electrotherapy Techniques We Use"
+  },
+  {
+   "t": "h4",
+   "x": "TENS Therapy (Transcutaneous Electrical Nerve Stimulation)"
+  },
+  {
+   "t": "p",
+   "x": "Helps manage pain by interrupting pain signals and stimulating the body's natural pain-relieving mechanisms."
+  },
+  {
+   "t": "h4",
+   "x": "Interferential Therapy (IFT)"
+  },
+  {
+   "t": "p",
+   "x": "Uses deeper electrical currents to reduce inflammation, improve circulation, and relieve muscle and joint discomfort."
+  },
+  {
+   "t": "h4",
+   "x": "Ultrasound Therapy"
+  },
+  {
+   "t": "p",
+   "x": "Delivers sound waves deep into tissues to promote healing, reduce stiffness, and improve soft-tissue flexibility."
+  },
+  {
+   "t": "h4",
+   "x": "Laser Therapy"
+  },
+  {
+   "t": "p",
+   "x": "A non-invasive modality that supports tissue repair, reduces inflammation, and accelerates recovery at a cellular level."
+  },
+  {
+   "t": "h4",
+   "x": "Electrical Muscle Stimulation (EMS)"
+  },
+  {
+   "t": "p",
+   "x": "Activates weakened or inactive muscles, improving strength, coordination, and functional recovery."
+  },
+  {
+   "t": "h2",
+   "x": "Key Benefits of Electrotherapy"
+  },
+  {
+   "t": "h4",
+   "x": "Effective Pain Control"
+  },
+  {
+   "t": "p",
+   "x": "Helps manage both acute and chronic pain without reliance on medication."
+  },
+  {
+   "t": "h4",
+   "x": "Reduced Inflammation"
+  },
+  {
+   "t": "p",
+   "x": "Supports faster resolution of swelling and tissue irritation."
+  },
+  {
+   "t": "h4",
+   "x": "Accelerated Healing"
+  },
+  {
+   "t": "p",
+   "x": "Stimulates blood flow and cellular repair in injured tissues."
+  },
+  {
+   "t": "h4",
+   "x": "Improved Muscle Function"
+  },
+  {
+   "t": "p",
+   "x": "Assists in muscle activation, relaxation, and rehabilitation."
+  },
+  {
+   "t": "h4",
+   "x": "Supports Nerve Recovery"
+  },
+  {
+   "t": "p",
+   "x": "Helps improve nerve communication and reduces discomfort related to nerve irritation."
+  },
+  {
+   "t": "h2",
+   "x": "Conditions That Benefit from Electrotherapy"
+  },
+  {
+   "t": "p",
+   "x": "Electrotherapy is commonly used for:"
+  },
+  {
+   "t": "li",
+   "x": "Chronic back, neck, and joint pain"
+  },
+  {
+   "t": "li",
+   "x": "Sports injuries and muscle strains"
+  },
+  {
+   "t": "li",
+   "x": "Post-injury and post-surgical rehabilitation"
+  },
+  {
+   "t": "li",
+   "x": "Tendinitis and ligament injuries"
+  },
+  {
+   "t": "li",
+   "x": "Frozen shoulder and soft tissue stiffness"
+  },
+  {
+   "t": "li",
+   "x": "Nerve-related pain and muscular weakness"
+  },
+  {
+   "t": "h2",
+   "x": "Integrated with Holistic Physiotherapy at Ukroots"
+  },
+  {
+   "t": "p",
+   "x": "At Ukroots, electrotherapy is combined with:"
+  },
+  {
+   "t": "li",
+   "x": "Manual physiotherapy techniques"
+  },
+  {
+   "t": "li",
+   "x": "Stretching and strengthening exercises"
+  },
+  {
+   "t": "li",
+   "x": "Myotherapy and trigger-point release"
+  },
+  {
+   "t": "li",
+   "x": "Ayurvedic pain-relief therapies"
+  },
+  {
+   "t": "li",
+   "x": "Heat and cold therapy"
+  },
+  {
+   "t": "li",
+   "x": "Corrective movement training"
+  },
+  {
+   "t": "p",
+   "x": "This integrated approach ensures long-lasting relief and functional improvement, not just temporary comfort."
+  },
+  {
+   "t": "h2",
+   "x": "Why Choose Electrotherapy at Ukroots?"
+  },
+  {
+   "t": "h4",
+   "x": "Evidence-Based & Personalized"
+  },
+  {
+   "t": "p",
+   "x": "Each treatment is selected based on your specific condition and recovery stage."
+  },
+  {
+   "t": "h4",
+   "x": "Safe & Non-Invasive"
+  },
+  {
+   "t": "p",
+   "x": "Electrotherapy techniques are applied gently and adjusted for individual tolerance."
+  },
+  {
+   "t": "h4",
+   "x": "Expert Physiotherapy Care"
+  },
+  {
+   "t": "p",
+   "x": "Delivered by trained physiotherapists with holistic rehabilitation expertise."
+  },
+  {
+   "t": "h4",
+   "x": "Healing Environment"
+  },
+  {
+   "t": "p",
+   "x": "The peaceful surroundings of Ukroots support relaxation and faster healing."
+  },
+  {
+   "t": "h4",
+   "x": "Begin Your Healing with Electrotherapy at Ukroots"
+  },
+  {
+   "t": "h4",
+   "x": "Electrotherapy plays a vital role in modern physiotherapy by supporting pain control, healing, and functional recovery. At Ukroots Ayurveda & Wellness Centre, it is delivered with care, precision, and holistic integration—helping your body recover naturally and effectively."
+  },
+  {
+   "t": "p",
+   "x": "Who Should Consider Electrotherapy?"
+  },
+  {
+   "t": "p",
+   "x": "This therapy is suitable for individuals who:"
+  },
+  {
+   "t": "li",
+   "x": "Experience persistent or recurring pain"
+  },
+  {
+   "t": "li",
+   "x": "Are recovering from injuries or surgery"
+  },
+  {
+   "t": "li",
+   "x": "Have muscle weakness or stiffness"
+  },
+  {
+   "t": "li",
+   "x": "Need support in early rehabilitation stages"
+  },
+  {
+   "t": "li",
+   "x": "Want a non-medicinal pain management option"
+  },
+  {
+   "t": "h2",
+   "x": "FAQs"
+  }
+ ]
+}

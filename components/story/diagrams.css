@@ -1,0 +1,17 @@
+/* drawings shared by the homepage and the inner pages */
+.dg { width: 100%; display: block; } .dg text { font-family: var(--sans); font-size: 15px; fill: currentColor; } .dg [fill="#fff"] text { fill: #fff; } .dg .t-big { font-family: var(--serif); font-size: 22px; }
+.dgfig { margin: 0; } .dgfig figcaption { font-size: 15px; margin-top: 14px; opacity: .85; max-width: 70ch; }
+.areamap a:hover text { text-decoration: underline; } .areamap .pin { transition: r .2s; } .areamap a:hover .pin { r: 11; }
+.areamap__list { list-style: none; margin: 26px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; } .areamap__list a { display: block; padding: 9px 17px; border: 1px solid #b9b3a3; border-radius: 50px; font-size: 15.5px; line-height: 1.4; background: #fff; } .areamap__list a:hover { background: var(--bg-dark); color: #fff; }
+.dg--tall { display: none; }
+/* phones: a taller drawing that fits the screen, with every place in reach; the names replace the list */
+@media (max-width: 700px) {
+    .areamap { overflow: visible; } .areamap .dg--wide, .areamap .areamap__list { display: none; }
+    .areamap .dg--tall { display: block; width: 100%; max-width: 440px; margin-inline: auto; } .areamap .dg--tall text { font-size: 15px; } .areamap .dg--tall .t-big { font-size: 21px; paint-order: stroke; stroke: var(--bg); stroke-width: 7px; stroke-linejoin: round; }
+}
+@media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+        .areamap .routes { animation: routes linear both; animation-timeline: view(); animation-range: entry 60% cover 50%; }
+    }
+}
+@keyframes routes { from { clip-path: circle(0 at 34% 36%); } to { clip-path: circle(110% at 34% 36%); } }

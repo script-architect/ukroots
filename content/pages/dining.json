@@ -1,0 +1,332 @@
+{
+ "slug": "dining",
+ "section": "Facilities",
+ "category": "Facilities",
+ "title": "Dining at UK Roots",
+ "tagline": "Where Every Bite Tells a Himalayan Story",
+ "heroImage": "/images/pages/FOOD.webp",
+ "blocks": [
+  {
+   "t": "h3",
+   "x": "Experience the Authentic Hillside Life"
+  },
+  {
+   "t": "p",
+   "x": "Step into a serene world where the mountains whisper stories, pine trees scent the breeze, and every meal carries the legacy of generations."
+  },
+  {
+   "t": "p",
+   "x": "At UK Roots Traditional Uttarakhandi Stay, we bring you closer to the soul of Himalayan living — stone-and-wood homes, hand-woven blankets, warm fires, and meals that connect you to the land itself."
+  },
+  {
+   "t": "p",
+   "x": "In Uttarakhand, food isn't just cooked — it's celebrated. Each dish is crafted from local grains, pulses, and herbs nurtured by the mountain soil."
+  },
+  {
+   "t": "h2",
+   "x": "Four Authentic Culinary Traditions"
+  },
+  {
+   "t": "h4",
+   "x": "Explore the rich and diverse flavors of Uttarakhand's regional cuisines"
+  },
+  {
+   "t": "p",
+   "x": "In Uttarakhand, food isn’t just cooked — it’s celebrated. Each dish is crafted from local grains, pulses, and herbs nurtured by the mountain soil. Discover the distinct flavours of four rich culinary traditions that define the state’s diverse identity."
+  },
+  {
+   "t": "h3",
+   "x": "Kumaoni Cuisine — Earthy, Wholesome & Flavorful"
+  },
+  {
+   "t": "h5",
+   "x": "Kumaoni food mirrors the resilience and simplicity of its people, made with locally grown millets, black soybeans, pulses, and herbs."
+  },
+  {
+   "t": "h4",
+   "x": "Signature Dishes:"
+  },
+  {
+   "t": "li",
+   "x": "Bhatt ki Churdkani – Black soybeans slow-cooked with native spices."
+  },
+  {
+   "t": "li",
+   "x": "Aloo ke Gutke – Spicy potato stir-fry with aromatic jakhiya seeds."
+  },
+  {
+   "t": "li",
+   "x": "Bhang ki Chutney – Tangy hemp-seed paste that adds magic to every plate."
+  },
+  {
+   "t": "li",
+   "x": "Singal & Jhangora Kheer – Festive desserts made from traditional grains."
+  },
+  {
+   "t": "h3",
+   "x": "Garhwali Cuisine — Simple, Hearty, and Nourishing"
+  },
+  {
+   "t": "h5",
+   "x": "Garhwali food reflects the warmth of the hills — simple, nourishing, and full of tradition."
+  },
+  {
+   "t": "h4",
+   "x": "Signature Dishes:"
+  },
+  {
+   "t": "li",
+   "x": "Chainsoo – A rich, protein-packed black gram curry."
+  },
+  {
+   "t": "li",
+   "x": "Kafuli – A velvety spinach and fenugreek gravy, cooked with ghee."
+  },
+  {
+   "t": "li",
+   "x": "Mandua ki Roti – Finger millet flatbread served with homemade white butter."
+  },
+  {
+   "t": "li",
+   "x": "Arsa – A festive sweet symbolizing joy and togetherness."
+  },
+  {
+   "t": "h3",
+   "x": "Jaunsari Cuisine — Flavors of Forest & Valley Life"
+  },
+  {
+   "t": "h5",
+   "x": "From the lush valleys of Chakrata to the highlands of Jaunsar, this cuisine celebrates forest-grown ingredients and age-old cooking wisdom."
+  },
+  {
+   "t": "h4",
+   "x": "Signature Dishes:"
+  },
+  {
+   "t": "li",
+   "x": "Meetha Bhaat – Sweet saffron rice prepared for auspicious occasions."
+  },
+  {
+   "t": "li",
+   "x": "Phannu – Slow-cooked lentil delicacy that defines comfort food."
+  },
+  {
+   "t": "li",
+   "x": "Chakki Roti – Wheat flatbread enjoyed with ghee and jaggery."
+  },
+  {
+   "t": "li",
+   "x": "Red Rice Curry – Fragrant red rice cooked with mountain herbs."
+  },
+  {
+   "t": "h3",
+   "x": "Rawain Ghati Cuisine — Preserved in Purity"
+  },
+  {
+   "t": "h5",
+   "x": "From the untouched valleys of Uttarkashi comes Rawain cuisine — simple, pure, and deeply rooted in tradition."
+  },
+  {
+   "t": "h4",
+   "x": "Signature Dishes:"
+  },
+  {
+   "t": "li",
+   "x": "Til ke Thechwani – Crushed sesame seed curry bursting with aroma."
+  },
+  {
+   "t": "li",
+   "x": "Bhatt Dal – Nutritious black soybean soup."
+  },
+  {
+   "t": "li",
+   "x": "Gahat Soup – Warming kulath (horse gram) broth for cold nights."
+  },
+  {
+   "t": "li",
+   "x": "Madwe ki Roti with Ghee & Salt – The ultimate farmer’s power meal."
+  },
+  {
+   "t": "h2",
+   "x": "The Dining Experience"
+  },
+  {
+   "t": "p",
+   "x": "Eat the way the hills do — authentic, traditional, and heartfelt"
+  },
+  {
+   "t": "h4",
+   "x": "Farm-to-Table Freshness"
+  },
+  {
+   "t": "p",
+   "x": "Ingredients sourced directly from our organic farms and neighbouring villages."
+  },
+  {
+   "t": "h4",
+   "x": "Chulha Cooking"
+  },
+  {
+   "t": "p",
+   "x": "Every meal cooked on a traditional wood-fired stove, giving it that signature smoky essence."
+  },
+  {
+   "t": "h4",
+   "x": "Thali Experience"
+  },
+  {
+   "t": "p",
+   "x": "Served on brass and copper plates, accompanied by handmade pickles and seasonal salads."
+  },
+  {
+   "t": "h4",
+   "x": "Cultural Rituals"
+  },
+  {
+   "t": "p",
+   "x": "Learn the art of dining the Himalayan way — from offering the first bite to sharing food as a blessing."
+  },
+  {
+   "t": "p",
+   "x": "Where ancient traditions meet warm hospitality, and every moment becomes a cherished memory"
+  },
+  {
+   "t": "h2",
+   "x": "Immerse Yourself in Authentic Living"
+  },
+  {
+   "t": "p",
+   "x": "Every element of your stay is crafted to connect you with the timeless spirit of the Himalayas"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_surkunda.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Heritage Architecture"
+  },
+  {
+   "t": "p",
+   "x": "Experience the artistry of traditional stone masonry, intricately carved wooden doors, and authentic slate roofs that blend seamlessly into the mountain landscape."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/craftmanship.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Local Craftsmanship"
+  },
+  {
+   "t": "p",
+   "x": "Surround yourself with the beauty of handwoven shawls, bamboo ringaal craft, and traditional mountain rugs — living traditions woven by skilled hands."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/Untitled-design-5.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Evenings by the Angithi"
+  },
+  {
+   "t": "p",
+   "x": "Gather around the glowing embers of a traditional hearth as twilight falls, sharing stories and songs that warm the heart long after the fire fades."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/heritage.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Cultural Immersion"
+  },
+  {
+   "t": "p",
+   "x": "Join village walks, experience folk dances, and celebrate vibrant festivals — living the Uttarakhandi way as part of the community."
+  },
+  {
+   "t": "h3",
+   "x": "What Makes This Experience Truly Special"
+  },
+  {
+   "t": "h4",
+   "x": "🏔️ Four Regional Cuisines"
+  },
+  {
+   "t": "p",
+   "x": "Taste Uttarakhand's culinary diversity in one immersive journey"
+  },
+  {
+   "t": "h4",
+   "x": "🏡 Heritage Eco Home"
+  },
+  {
+   "t": "p",
+   "x": "Stay surrounded by forests and farms in traditional architecture"
+  },
+  {
+   "t": "h4",
+   "x": "❤️ Support Local Communities"
+  },
+  {
+   "t": "p",
+   "x": "Your visit supports farmers, artisans, and women-led kitchens"
+  },
+  {
+   "t": "h4",
+   "x": "👩‍🍳 Learn Traditional Recipes"
+  },
+  {
+   "t": "p",
+   "x": "Discover grandma-approved recipes and mindful mountain cooking"
+  },
+  {
+   "t": "h3",
+   "x": "Want to Taste the Himalayas?"
+  },
+  {
+   "t": "h2",
+   "x": "Frequently Asked Questions"
+  },
+  {
+   "t": "p",
+   "x": "Everything you need to know about dining at UK Roots"
+  },
+  {
+   "t": "faq",
+   "q": "Is the food spicy?",
+   "a": "Mostly mild to medium with clean flavors. We adjust spice levels to your preference."
+  },
+  {
+   "t": "faq",
+   "q": "Do you cook with organic ingredients?",
+   "a": "Yes. We prioritize our garden produce and trusted local growers; everything is cooked fresh daily."
+  },
+  {
+   "t": "faq",
+   "q": "Can you serve vegan or satvik meals?",
+   "a": "Absolutely. Many dishes are naturally vegetarian/vegan. Tell us your needs while booking."
+  },
+  {
+   "t": "faq",
+   "q": "Are menus fixed or rotating?",
+   "a": "Menus are seasonal and rotating to showcase what's fresh in the hills."
+  },
+  {
+   "t": "faq",
+   "q": "Can I learn a recipe during my stay?",
+   "a": "Yes—join our kitchen demo or book a short cooking workshop (subject to availability)."
+  },
+  {
+   "t": "faq",
+   "q": "Do you serve outside guests?",
+   "a": "Priority is for in-house guests, but lunch/dinner by prior reservation may be possible."
+  },
+  {
+   "t": "p",
+   "x": "\"An authentic journey into the heart of Uttarakhandi cuisine. Every meal felt like a warm embrace from the mountains themselves.\""
+  }
+ ]
+}

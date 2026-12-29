@@ -1,0 +1,30 @@
+/* ---------- finder ---------- */
+.finder h2 { margin: 0; }
+.finder { background: var(--bg-alt); padding: clamp(80px, 9vw, 130px) 0; }
+.finder__in { display: grid; grid-template-columns: minmax(300px, .8fr) 1.5fr; gap: clamp(36px, 6vw, 90px); align-items: center; }
+.finder__tabs { border: 0; margin: 0; padding: 0; min-width: 0; }
+.finder__tabs legend { padding: 0; margin-bottom: 14px; font-size: 1.12rem; }
+.finder__tabs input { position: absolute; opacity: 0; }
+.finder__tabs label { position: relative; display: block; cursor: pointer; }
+.finder__tabs span { display: inline-block; padding: 5px 0; font-family: var(--serif); font-size: clamp(1.9rem, 3.1vw, 2.9rem); line-height: 1.2; color: #797b6b; background: linear-gradient(var(--gold), var(--gold)) 0 94% / 0 2px no-repeat; transition: color .3s, transform .5s var(--ease), background-size .6s var(--ease); }
+.finder__tabs label:hover span { color: var(--ink); }
+.finder__tabs input:checked + span { color: var(--ink); transform: translateX(18px); background-size: 100% 2px; }
+.finder__tabs input:focus-visible + span { outline: 3px solid var(--gold); outline-offset: 3px; }
+.finder__panel { display: none; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: start; }
+.finder:has(input[value="0"]:checked) [data-panel="0"],
+.finder:has(input[value="1"]:checked) [data-panel="1"],
+.finder:has(input[value="2"]:checked) [data-panel="2"],
+.finder:has(input[value="3"]:checked) [data-panel="3"],
+.finder:has(input[value="4"]:checked) [data-panel="4"],
+.finder:has(input[value="5"]:checked) [data-panel="5"] { display: grid; }
+.finder__card:nth-child(2) { margin-top: 54px; }
+.finder__pic { position: relative; display: block; height: clamp(280px, 28vw, 400px); overflow: hidden; border-radius: 200px 200px 0 0; animation: windowUp .8s var(--ease) both; }
+.finder__card:nth-child(2) .finder__pic { animation-delay: .09s; } .finder__card:nth-child(3) .finder__pic { animation-delay: .18s; }
+.finder__pic img { transition: transform 1s var(--ease); } .finder__card:hover img { transform: scale(1.06); }
+.finder__text { display: block; padding-top: 16px; } .finder__text b { display: block; font-family: var(--serif); font-weight: 400; font-size: 1.35rem; line-height: 1.2; margin-bottom: 6px; } .finder__text span { display: block; font-size: 15px; line-height: 1.5; color: #55594f; }
+@keyframes windowUp { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0); } }
+
+@media (max-width: 1099px) { .finder__in { grid-template-columns: 1fr; } }
+@media (max-width: 700px) {
+    .finder__panel { grid-template-columns: 1fr; gap: 24px; } .finder__card, .finder__card:nth-child(2) { margin: 0; display: grid; grid-template-columns: 116px 1fr; gap: 20px; align-items: center; } .finder__pic { height: 138px; border-radius: 60px 60px 0 0; } .finder__text { padding: 0; }
+}

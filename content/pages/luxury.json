@@ -1,0 +1,678 @@
+{
+ "slug": "luxury",
+ "section": "Accommodation",
+ "category": "Accommodation",
+ "title": "Where Himalayan Tranquility Meets Boutique Luxury",
+ "tagline": "",
+ "heroImage": "/images/pages/ukroots_homepicture.webp",
+ "blocks": [
+  {
+   "t": "h5",
+   "x": "Welcome to Ukroots Luxury Wellness Stay — a serene Himalayan sanctuary of just 25 rooms. Nestled in the forested hills near Mussoorie, this intimate retreat has been thoughtfully crafted for deep rest, authentic healing, and genuine rejuvenation."
+  },
+  {
+   "t": "h3",
+   "x": "Here, you’ll discover a rare fusion of:"
+  },
+  {
+   "t": "li",
+   "x": "Elegant hospitality ✨ Ancient Ayurvedic wisdom ✨ Sustainable Himalayan architecture ✨ Immersive nature-nested living"
+  },
+  {
+   "t": "h4",
+   "x": "Each sunrise becomes a gentle blessing, each breath filled with the purity of mountain air, and every corner beckons you to slow down, heal, and reconnect with yourself."
+  },
+  {
+   "t": "h2",
+   "x": "A Boutique Retreat Designed for Healing"
+  },
+  {
+   "t": "h6",
+   "x": "Unlike large commercial resorts, Ukroots emphasizes personalized care, privacy, and mindful luxury. Every room, villa, or cottage has been hand-crafted to blend raw Himalayan textures with contemporary comfort. Thoughtful details — from herbal tea bars to meditation cushions — are designed to nurture your body, mind, and spirit."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_Boutique-Retreat.webp"
+  },
+  {
+   "t": "h2",
+   "x": "Accommodation Collection"
+  },
+  {
+   "t": "p",
+   "x": "A curated blend of 25 thoughtful units designed for couples, wellness travelers, families, and long-stay guests."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_Luxury-Villas.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Luxury Villas"
+  },
+  {
+   "t": "p",
+   "x": "01 Unit • 16 Rooms"
+  },
+  {
+   "t": "p",
+   "x": "The crown jewel of Ukroots — spacious, private, indulgent. These villas offer an immersive wellness living experience, perfect for guests seeking ultimate comfort and quietude."
+  },
+  {
+   "t": "h4",
+   "x": "Features"
+  },
+  {
+   "t": "li",
+   "x": "Exclusive private garden"
+  },
+  {
+   "t": "li",
+   "x": "Panoramic valley-view deck"
+  },
+  {
+   "t": "li",
+   "x": "Optional private herbal jacuzzi"
+  },
+  {
+   "t": "li",
+   "x": "Fireplace living room for warm Himalayan evenings"
+  },
+  {
+   "t": "li",
+   "x": "Oversized bedroom suites"
+  },
+  {
+   "t": "li",
+   "x": "Natural light-filled interiors with forest + valley views"
+  },
+  {
+   "t": "li",
+   "x": "Private butler (optional)"
+  },
+  {
+   "t": "h4",
+   "x": "Ideal For"
+  },
+  {
+   "t": "li",
+   "x": "VIP and celebrity guests"
+  },
+  {
+   "t": "li",
+   "x": "Couples seeking privacy"
+  },
+  {
+   "t": "li",
+   "x": "Extended Panchakarma programs"
+  },
+  {
+   "t": "li",
+   "x": "Writers, thinkers, and long-stay guest"
+  },
+  {
+   "t": "li",
+   "x": "High-end spiritual retreats"
+  },
+  {
+   "t": "li",
+   "x": "The Luxury Villa experience balances intimacy, indulgence, and deep stillness."
+  },
+  {
+   "t": "h3",
+   "x": "Luxury Suites"
+  },
+  {
+   "t": "p",
+   "x": "04 Units"
+  },
+  {
+   "t": "p",
+   "x": "Designed for comfort and elegance — perfect for families, couples, and premium wellness seekers."
+  },
+  {
+   "t": "h4",
+   "x": "Features"
+  },
+  {
+   "t": "li",
+   "x": "Spacious bedroom + cozy lounge"
+  },
+  {
+   "t": "li",
+   "x": "Private balcony with valley views"
+  },
+  {
+   "t": "li",
+   "x": "Classic fireplace setup"
+  },
+  {
+   "t": "li",
+   "x": "Warm wooden interiors"
+  },
+  {
+   "t": "li",
+   "x": "Ayurveda desk & herbal tea bar"
+  },
+  {
+   "t": "li",
+   "x": "Plush bedding & mellow lighting"
+  },
+  {
+   "t": "h4",
+   "x": "Ideal For"
+  },
+  {
+   "t": "li",
+   "x": "Corporate retreat hosts"
+  },
+  {
+   "t": "li",
+   "x": "Family wellness trips"
+  },
+  {
+   "t": "li",
+   "x": "Long weekend detox breaks"
+  },
+  {
+   "t": "li",
+   "x": "Premium Ayurveda guests"
+  },
+  {
+   "t": "p",
+   "x": "Luxury Suites embody:Warmth, serenity, and boutique sophistication"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_Luxury-Suites.webp"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_Boutique-Cottages.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Boutique Cottages"
+  },
+  {
+   "t": "p",
+   "x": "02 Units"
+  },
+  {
+   "t": "p",
+   "x": "Inspired by Himalayan village homes, these cottages are full of character and earth energy."
+  },
+  {
+   "t": "h4",
+   "x": "Features"
+  },
+  {
+   "t": "li",
+   "x": "Traditional stone masonry"
+  },
+  {
+   "t": "li",
+   "x": "Mud-plaster interiors for natural cooling"
+  },
+  {
+   "t": "li",
+   "x": "Wooden beams & ceilings"
+  },
+  {
+   "t": "li",
+   "x": "Personal fireplace"
+  },
+  {
+   "t": "li",
+   "x": "Verandah overlooking forests & valleys"
+  },
+  {
+   "t": "li",
+   "x": "Earthy textures & local design elements"
+  },
+  {
+   "t": "h4",
+   "x": "Best For"
+  },
+  {
+   "t": "li",
+   "x": "Nature lovers"
+  },
+  {
+   "t": "li",
+   "x": "Wellness vacationers"
+  },
+  {
+   "t": "li",
+   "x": "Couples seeking a peaceful hideaway"
+  },
+  {
+   "t": "li",
+   "x": "Guest who enjoy culture-rich architecture"
+  },
+  {
+   "t": "li",
+   "x": "These cottages offer a sense of nostalgia, coaziness and grounding"
+  },
+  {
+   "t": "h3",
+   "x": "A-Frame Cottages"
+  },
+  {
+   "t": "p",
+   "x": "01 Unit"
+  },
+  {
+   "t": "p",
+   "x": "The signature architectural icon of Ukroots."
+  },
+  {
+   "t": "h4",
+   "x": "Features"
+  },
+  {
+   "t": "li",
+   "x": "Striking A-frame Himalayan architecture"
+  },
+  {
+   "t": "li",
+   "x": "Floor-to-ceiling glass fronts facing valley"
+  },
+  {
+   "t": "li",
+   "x": "Wooden floors & interiors"
+  },
+  {
+   "t": "li",
+   "x": "Spacious loft for reading & meditation"
+  },
+  {
+   "t": "li",
+   "x": "Private balcony with hammock"
+  },
+  {
+   "t": "li",
+   "x": "Instagram-worthy design"
+  },
+  {
+   "t": "h4",
+   "x": "Perfect For"
+  },
+  {
+   "t": "li",
+   "x": "Photography lovers"
+  },
+  {
+   "t": "li",
+   "x": "Couples on a romantic getaways"
+  },
+  {
+   "t": "li",
+   "x": "Guest seeking unique boutique stays"
+  },
+  {
+   "t": "li",
+   "x": "Digital creators"
+  },
+  {
+   "t": "p",
+   "x": "A-Frame Cottages are the future visual identity of Ukroots, ideal for marketing and branding."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_A-Frame-Cottages.webp"
+  },
+  {
+   "t": "h2",
+   "x": "Room Interior & Design Philosophy"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_Room-Interior.webp"
+  },
+  {
+   "t": "h3",
+   "x": "All Rooms Feature:"
+  },
+  {
+   "t": "li",
+   "x": "Handcrafted wooden interiors"
+  },
+  {
+   "t": "li",
+   "x": "Mud-plaster & clay walls"
+  },
+  {
+   "t": "li",
+   "x": "Stone accents inspired by Himalayan homes"
+  },
+  {
+   "t": "li",
+   "x": "✨Valley-facing balconies"
+  },
+  {
+   "t": "li",
+   "x": "✨Electric/ wooden fireplaces"
+  },
+  {
+   "t": "li",
+   "x": "✨Herbal tea & infusion bars"
+  },
+  {
+   "t": "li",
+   "x": "✨Warm-toned ambient lighting"
+  },
+  {
+   "t": "li",
+   "x": "✨Premium orthopedic bedding"
+  },
+  {
+   "t": "li",
+   "x": "✨Cozy reading corner / workdesk"
+  },
+  {
+   "t": "li",
+   "x": "✨Local Himalayan handicrafts"
+  },
+  {
+   "t": "h3",
+   "x": "Design Aesthetic"
+  },
+  {
+   "t": "p",
+   "x": "Every accommodation at Ukroots reflects a commitment to natural harmony and slow living:"
+  },
+  {
+   "t": "p",
+   "x": "Earth-toned minimalism"
+  },
+  {
+   "t": "p",
+   "x": "Slow, mindful luxury"
+  },
+  {
+   "t": "p",
+   "x": "Nature-connected interiors"
+  },
+  {
+   "t": "p",
+   "x": "Soft, warm, calming ambienc"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_Room-Interior2.webp"
+  },
+  {
+   "t": "h2",
+   "x": "🌿 Wellness-Focused In-Room Amenities"
+  },
+  {
+   "t": "h4",
+   "x": "To support a healing journey from the moment you wake up"
+  },
+  {
+   "t": "h3",
+   "x": "Yoga mat & Meditation cushion"
+  },
+  {
+   "t": "h3",
+   "x": "Herbal Tea Bar with Himalayan herbs"
+  },
+  {
+   "t": "h3",
+   "x": "Mini Library with Curated Library"
+  },
+  {
+   "t": "h3",
+   "x": "Himalayan Salt Lamp"
+  },
+  {
+   "t": "h3",
+   "x": "Aromatherapy Diffuser"
+  },
+  {
+   "t": "h3",
+   "x": "Detox-friendly Water Setup"
+  },
+  {
+   "t": "h3",
+   "x": "Breathable, natural fabrics"
+  },
+  {
+   "t": "h4",
+   "x": "Everything inside your room supports rest, purity, and mindfulness."
+  },
+  {
+   "t": "h4",
+   "x": "Ukroots is not a resort — it is a living ecosystem of wellnesses"
+  },
+  {
+   "t": "h3",
+   "x": "🚶"
+  },
+  {
+   "t": "h4",
+   "x": "Organic Farm Walk"
+  },
+  {
+   "t": "h3",
+   "x": "🌿"
+  },
+  {
+   "t": "h4",
+   "x": "Herbal Garden Trails"
+  },
+  {
+   "t": "h3",
+   "x": "🌲"
+  },
+  {
+   "t": "h4",
+   "x": "Forest Bathing"
+  },
+  {
+   "t": "h4",
+   "x": "🌅"
+  },
+  {
+   "t": "h4",
+   "x": "Outdoor Sunrise & Sunset Decks"
+  },
+  {
+   "t": "h3",
+   "x": "☕"
+  },
+  {
+   "t": "h4",
+   "x": "Open-Air Tea Verandah"
+  },
+  {
+   "t": "h3",
+   "x": "📚"
+  },
+  {
+   "t": "h4",
+   "x": "Boutique Library & Reading Lounge"
+  },
+  {
+   "t": "h3",
+   "x": "🍽️"
+  },
+  {
+   "t": "h4",
+   "x": "Ayurveda Kitchen + Himalayan Cafe"
+  },
+  {
+   "t": "h4",
+   "x": "💆"
+  },
+  {
+   "t": "h4",
+   "x": "Panchakarma Therapy Block"
+  },
+  {
+   "t": "h4",
+   "x": "🧘"
+  },
+  {
+   "t": "h4",
+   "x": "Yoga & Meditation Halls"
+  },
+  {
+   "t": "h3",
+   "x": "🎭"
+  },
+  {
+   "t": "h4",
+   "x": "Himalayan Cultural Evenings"
+  },
+  {
+   "t": "h4",
+   "x": "Every corner of Ukroots invites you to slow down and breathe deeper."
+  },
+  {
+   "t": "h2",
+   "x": "Architectural Style"
+  },
+  {
+   "t": "h3",
+   "x": "Himalayan Heritage Meets Modern Design"
+  },
+  {
+   "t": "p",
+   "x": "Natural Fusion :"
+  },
+  {
+   "t": "p",
+   "x": "• Stone masonry"
+  },
+  {
+   "t": "p",
+   "x": "• Timber framing"
+  },
+  {
+   "t": "p",
+   "x": "• Mud + lime plasters"
+  },
+  {
+   "t": "p",
+   "x": "• Slate roof"
+  },
+  {
+   "t": "p",
+   "x": "• Large glass panels for natural light"
+  },
+  {
+   "t": "p",
+   "x": "• Locally crafted woodwork"
+  },
+  {
+   "t": "p",
+   "x": "• Warm, earthy color palettes"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_-Architectural-Style.webp"
+  },
+  {
+   "t": "h2",
+   "x": "The Atmosphere"
+  },
+  {
+   "t": "h3",
+   "x": "Cozy"
+  },
+  {
+   "t": "h3",
+   "x": "✨ Quiet"
+  },
+  {
+   "t": "h3",
+   "x": "✨ Earthy"
+  },
+  {
+   "t": "h3",
+   "x": "✨Connected to Nature"
+  },
+  {
+   "t": "h4",
+   "x": "The architecture reflects a deep respect for mountains, materials, and sustainability."
+  },
+  {
+   "t": "h2",
+   "x": "🔥 Signature Highlights of Your Stay"
+  },
+  {
+   "t": "h5",
+   "x": "Boutique Himalayan rooms"
+  },
+  {
+   "t": "h5",
+   "x": "Mud-plaster & wooden interiors"
+  },
+  {
+   "t": "h5",
+   "x": "Valley View balconies"
+  },
+  {
+   "t": "h5",
+   "x": "Natural insulation for summer & Winter"
+  },
+  {
+   "t": "h5",
+   "x": "Crackling fireplace evenings"
+  },
+  {
+   "t": "h5",
+   "x": "Herbal tea rituals"
+  },
+  {
+   "t": "h5",
+   "x": "Organic farm-to-table cuisine"
+  },
+  {
+   "t": "h5",
+   "x": "Private spaces designed for silence & reading"
+  },
+  {
+   "t": "h5",
+   "x": "Nature-immersive walks"
+  },
+  {
+   "t": "h4",
+   "x": "Ukroots blends luxury and healing into one seamless experience."
+  },
+  {
+   "t": "h2",
+   "x": "What Makes Ukroots Truly Unique"
+  },
+  {
+   "t": "li",
+   "x": "🌿Healing-oriented boutique luxury experience"
+  },
+  {
+   "t": "li",
+   "x": "🌿Ayurveda-integrated wellness stay"
+  },
+  {
+   "t": "li",
+   "x": "🌿Sustainable, eco-friendly design"
+  },
+  {
+   "t": "li",
+   "x": "🌿Ayurveda, Yoga & Naturopathy under one roof"
+  },
+  {
+   "t": "li",
+   "x": "🌿Permaculture-inspired farm-to-table living"
+  },
+  {
+   "t": "li",
+   "x": "🌿Mountain lifestyle immersion"
+  },
+  {
+   "t": "li",
+   "x": "🌿Private, intimate retreat with only 25 units"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "slug": "gallery",
+ "section": "Media",
+ "category": "Media & Blogs",
+ "title": "Moments at UK Roots",
+ "tagline": "",
+ "heroImage": "/images/pages/istockphoto-1352393880-612x612-2.jpg",
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Moments at UK Roots"
+  },
+  {
+   "t": "p",
+   "x": "A visual journey through nature, comfort, and slow Himalayan living."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/organic-farming-1200-x-797-wallpaper-r1pyz4031ljwd9ej-1.jpg"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/480230791_661540169534637_2947935809757457515_n.jpg"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/468396647_1553261122060651_7296747582557913313_n.jpg"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/196581015_808382783215159_7519011590999616025_n.jpg"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/475252547_649524000736254_8362458584919980402_n.jpg"
+  },
+  {
+   "t": "h2",
+   "x": "Snowfall at UK Roots"
+  },
+  {
+   "t": "p",
+   "x": "Winter at UK Roots is slow, silent, and magical. Snow blankets the cottages, forests whisper under white skies, and every moment feels deeply personal."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/WhatsApp-Image-2025-06-16-at-8.55.28-PM.jpeg"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/WhatsApp-Image-2025-06-16-at-8.55.27-PM.jpeg"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/WhatsApp-Image-2025-06-16-at-8.55.28-PM-1.jpeg"
+  }
+ ]
+}

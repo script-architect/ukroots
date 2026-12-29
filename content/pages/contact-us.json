@@ -1,0 +1,46 @@
+{
+ "slug": "contact-us",
+ "section": "Page",
+ "category": "Ukroots",
+ "title": "Let’s Connect with Nature",
+ "tagline": "Ukroots is your gateway to serene Himalayan escapes. Have questions, booking inquiries, or want to collaborate? We’re here to help.",
+ "heroImage": "/images/hero/hero-himalaya.jpg",
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Reach Out to Us"
+  },
+  {
+   "t": "p",
+   "x": "📍 Address:Ukroots Eco-Resort, Motidhar, Kaflani Near Woodstock School Post Barloganj Mussoorie, Dehradun Uttarakhand, India."
+  },
+  {
+   "t": "p",
+   "x": "📞 Phone:+91- 865-0429-333"
+  },
+  {
+   "t": "p",
+   "x": "📧 Email:Ukrootsbooking@gmail.com"
+  },
+  {
+   "t": "p",
+   "x": "🕒 Timings:8:00 AM – 8:00 PM, Open All Days"
+  },
+  {
+   "t": "p",
+   "x": "“Nature doesn’t hurry, yet everything is accomplished.”"
+  },
+  {
+   "t": "h2",
+   "x": "Send Us a Message"
+  },
+  {
+   "t": "h2",
+   "x": "Find Us on the Map"
+  },
+  {
+   "t": "p",
+   "x": "Ready to experience Himalayan hospitality in its purest form?"
+  }
+ ]
+}

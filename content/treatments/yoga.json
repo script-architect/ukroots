@@ -1,0 +1,806 @@
+{
+ "slug": "yoga",
+ "section": "Treatment",
+ "category": "Yoga",
+ "title": "Yoga at Ukroots",
+ "tagline": "",
+ "heroImage": "/images/home/mountain-yoga.webp",
+ "blocks": [
+  {
+   "t": "h4",
+   "x": "Movement • Breath • Awareness • Transformation"
+  },
+  {
+   "t": "h5",
+   "x": "At Ukroots, Yoga is more than just a physical practice – it's a transformative journey for the body, mind, and spirit. Set in the serene Himalayas, our Yoga therapies blend the ancient wisdom of Himalayan Yoga with modern therapeutic practices designed to restore balance, enhance flexibility, build strength, and bring inner calm."
+  },
+  {
+   "t": "p",
+   "x": "Whether you're a beginner or an experienced practitioner, our varied yoga offerings cater to all levels, ensuring every guest finds a path that suits their needs."
+  },
+  {
+   "t": "h2",
+   "x": "Our Yoga Offerings"
+  },
+  {
+   "t": "h3",
+   "x": "1. Hatha Yoga"
+  },
+  {
+   "t": "h4",
+   "x": "Classical Yoga"
+  },
+  {
+   "t": "p",
+   "x": "Traditional and slow-paced, Hatha Yoga focuses on breath control and alignment of the body's postures. It's the foundation of many modern yoga practices and emphasizes moving into poses with mindfulness and precision."
+  },
+  {
+   "t": "p",
+   "x": "Best for:"
+  },
+  {
+   "t": "p",
+   "x": "Beginners, those dealing with stiffness, stress relief"
+  },
+  {
+   "t": "p",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Flexibility"
+  },
+  {
+   "t": "li",
+   "x": "Improved balance"
+  },
+  {
+   "t": "li",
+   "x": "Calm mind"
+  },
+  {
+   "t": "li",
+   "x": "Improved posture"
+  },
+  {
+   "t": "p",
+   "x": "Hatha Yoga helps you build a strong foundation in yoga, allowing you to ease into more advanced practices. This class is excellent for those looking to relieve tension, improve posture, and experience a calming practice."
+  },
+  {
+   "t": "p",
+   "x": "Duration: 45–60 minute"
+  },
+  {
+   "t": "h3",
+   "x": "2. Ashtanga Yoga"
+  },
+  {
+   "t": "h4",
+   "x": "Dynamic Fl0w"
+  },
+  {
+   "t": "p",
+   "x": "Ashtanga Yoga is a physically demanding practice with a structured sequence of postures (Primary Series) linked by breath. It's designed to build stamina, strength, and focus, offering a more rigorous workout for the body.."
+  },
+  {
+   "t": "p",
+   "x": "Best for:"
+  },
+  {
+   "t": "p",
+   "x": "Strength, weight loss, building stamina"
+  },
+  {
+   "t": "p",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Muscle tone"
+  },
+  {
+   "t": "li",
+   "x": "Discipline"
+  },
+  {
+   "t": "li",
+   "x": "Mental clarity"
+  },
+  {
+   "t": "li",
+   "x": "Detoxification"
+  },
+  {
+   "t": "p",
+   "x": "This practice is great for individuals who want to challenge their bodies and minds, and it's perfect for those who enjoy a consistent, structured routine that builds physical strength and mental endurance."
+  },
+  {
+   "t": "p",
+   "x": "Duration: 60 minute"
+  },
+  {
+   "t": "h3",
+   "x": "3. Vinyasa Flow Yoga"
+  },
+  {
+   "t": "h4",
+   "x": "Vinyasa Flow connects breath with movement in a fluid and dynamic way. This style of yoga offers creative sequences that build heat and energy, improving cardiovascular health while keeping the body moving through a variety of poses."
+  },
+  {
+   "t": "p",
+   "x": "Best for:"
+  },
+  {
+   "t": "p",
+   "x": "Cardio, weight loss, energy boos"
+  },
+  {
+   "t": "p",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Full-body workout"
+  },
+  {
+   "t": "li",
+   "x": "Improved circulation"
+  },
+  {
+   "t": "li",
+   "x": "Enhanced flexibility"
+  },
+  {
+   "t": "p",
+   "x": "Vinyasa Flow is perfect for those who want to stay active and energized while practicing mindfulness. The rhythm of synchronized breathing and movement enhances endurance and calms the mind, making it a highly energizing practice."
+  },
+  {
+   "t": "p",
+   "x": "Duration: 45–60 minute"
+  },
+  {
+   "t": "h3",
+   "x": "4. Restorative Yoga"
+  },
+  {
+   "t": "p",
+   "x": "Restorative Yoga uses props (such as blankets, bolsters, and blocks) to support the body in gentle, passive postures held for longer periods. This practice focuses on deep relaxation and stress relief, allowing the body to rejuvenate at a slower, more mindful pace."
+  },
+  {
+   "t": "p",
+   "x": "Best for:"
+  },
+  {
+   "t": "p",
+   "x": "Anxiety, chronic fatigue, burnout, post-therapy recovery"
+  },
+  {
+   "t": "p",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Nervous system reset"
+  },
+  {
+   "t": "li",
+   "x": "Emotional healing"
+  },
+  {
+   "t": "li",
+   "x": "Deep relaxation"
+  },
+  {
+   "t": "p",
+   "x": "Restorative Yoga is an ideal choice for those looking to unwind, reset, and heal emotionally. It helps release tension from both the body and mind and is especially beneficial for those experiencing stress, anxiety, or physical exhaustion."
+  },
+  {
+   "t": "p",
+   "x": "Duration: 45–60 minute"
+  },
+  {
+   "t": "h3",
+   "x": "5. Yin Yoga"
+  },
+  {
+   "t": "p",
+   "x": "Yin Yoga is a slow-paced practice that focuses on stretching deep tissues like ligaments and fascia. Poses are held for extended periods of time, encouraging long-term flexibility and emotional release."
+  },
+  {
+   "t": "p",
+   "x": "Best for:"
+  },
+  {
+   "t": "p",
+   "x": "Deep flexibility, joint health, emotional release"
+  },
+  {
+   "t": "p",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Enhanced joint mobility"
+  },
+  {
+   "t": "li",
+   "x": "Emotional healing"
+  },
+  {
+   "t": "li",
+   "x": "Mindfulness"
+  },
+  {
+   "t": "h3",
+   "x": "This practice is perfect for those looking to increase flexibility and cultivate inner stillness. It's particularly effective for deepening the flexibility of the hips, thighs, and spine, while also fostering a meditative state."
+  },
+  {
+   "t": "p",
+   "x": "Duration: 45–60 minute"
+  },
+  {
+   "t": "h3",
+   "x": "6. Pranayama"
+  },
+  {
+   "t": "h4",
+   "x": "Breathwork Sessions"
+  },
+  {
+   "t": "p",
+   "x": "Pranayama is the practice of controlling the breath to influence the flow of energy in the body. These powerful breathing techniques help balance the nervous system, detoxify the lungs, and calm the mind."
+  },
+  {
+   "t": "p",
+   "x": "Techniques include:"
+  },
+  {
+   "t": "li",
+   "x": "Anulom–Vilom(Alternate nostril breathing) – Balances the right and left sides of the brain"
+  },
+  {
+   "t": "li",
+   "x": "Bhastrika(Bellows breath) – Boosts energy and revitalizes the body"
+  },
+  {
+   "t": "li",
+   "x": "Kapalbhati(Skull shining breath) – Cleanses the respiratory system"
+  },
+  {
+   "t": "li",
+   "x": "Ujjayi(Victorious breath) – Calms the mind, focuses the attention"
+  },
+  {
+   "t": "li",
+   "x": "Bhramari(Bee breath) – Reduces stress and anxiety"
+  },
+  {
+   "t": "li",
+   "x": "Sheetali / Sheetkari(Cooling breath) – Helps cool the body and calm emotions"
+  },
+  {
+   "t": "p",
+   "x": "Benefits:"
+  },
+  {
+   "t": "p",
+   "x": "Lung health, stress relief, mental clarity, emotional regulation"
+  },
+  {
+   "t": "p",
+   "x": "Pranayama is a powerful tool for stress management, mental focus, and calming the nervous system. It's ideal for anyone who wants to improve mental clarity and manage anxiety or other stress-related issues."
+  },
+  {
+   "t": "p",
+   "x": "Duration: 20–30 minute"
+  },
+  {
+   "t": "h3",
+   "x": "7. Yoga Therapy"
+  },
+  {
+   "t": "h4",
+   "x": "Medical Yoga"
+  },
+  {
+   "t": "p",
+   "x": "Yoga Therapy offers customized yoga practices designed to address specific health conditions. Our certified instructors work with you to tailor the practice to suit your individual needs and health goals."
+  },
+  {
+   "t": "p",
+   "x": "Specialized programs for:"
+  },
+  {
+   "t": "li",
+   "x": "Back pain"
+  },
+  {
+   "t": "li",
+   "x": "Cervical spondylosis"
+  },
+  {
+   "t": "li",
+   "x": "Knee pain / arthritis"
+  },
+  {
+   "t": "li",
+   "x": "PCOD / PCOS"
+  },
+  {
+   "t": "li",
+   "x": "Thyroid imbalance"
+  },
+  {
+   "t": "li",
+   "x": "Diabetes / hypertension"
+  },
+  {
+   "t": "li",
+   "x": "Obesity"
+  },
+  {
+   "t": "li",
+   "x": "Stress & insomnia"
+  },
+  {
+   "t": "p",
+   "x": "Benefits:"
+  },
+  {
+   "t": "p",
+   "x": "Pain relief, improved mobility, stress management"
+  },
+  {
+   "t": "p",
+   "x": "Yoga Therapy is particularly beneficial for those recovering from injuries, managing chronic conditions, or looking for therapeutic yoga practices that cater to their unique health requirements."
+  },
+  {
+   "t": "p",
+   "x": "Duration: 45–60 minute"
+  },
+  {
+   "t": "h3",
+   "x": "8. Detox Yoga"
+  },
+  {
+   "t": "p",
+   "x": "Detox Yoga focuses on cleansing the body and mind through specific kriyas (cleansing techniques) and detoxifying asanas. This practice helps boost digestion, reduce bloating, and enhance overall vitality."
+  },
+  {
+   "t": "p",
+   "x": "Includes:"
+  },
+  {
+   "t": "li",
+   "x": "Agni Sara(Fire cleansing technique) – Stimulates digestion"
+  },
+  {
+   "t": "li",
+   "x": "Nauli(Abdominal churning) – Aids in detoxification"
+  },
+  {
+   "t": "li",
+   "x": "Jala Neti(Nasal cleansing) – Clears sinuses and promotes clarity"
+  },
+  {
+   "t": "li",
+   "x": "Kapalbhati(Breath of fire) – Helps clear toxins and improve lung function"
+  },
+  {
+   "t": "li",
+   "x": "Twisting asanas– Stimulate digestion and metabolic function"
+  },
+  {
+   "t": "p",
+   "x": "Benefits:"
+  },
+  {
+   "t": "p",
+   "x": "Gut detox, bloating relief, metabolism boost"
+  },
+  {
+   "t": "p",
+   "x": "Detox Yoga is ideal for those looking to jumpstart their body's natural cleansing process and feel lighter, more energized, and refreshed."
+  },
+  {
+   "t": "p",
+   "x": "Duration: 45–60 minute"
+  },
+  {
+   "t": "h3",
+   "x": "9. Sunrise Yoga"
+  },
+  {
+   "t": "p",
+   "x": "Practice yoga in the peaceful morning hours as the sun rises over the Himalayan hills. Sunrise Yoga energizes and balances the body, boosts focus, and helps set a calm and positive tone for the rest of the day."
+  },
+  {
+   "t": "p",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Balances hormones"
+  },
+  {
+   "t": "li",
+   "x": "Enhances focus and mental clarity"
+  },
+  {
+   "t": "li",
+   "x": "Promotes deep inner peace"
+  },
+  {
+   "t": "p",
+   "x": "Best for:"
+  },
+  {
+   "t": "p",
+   "x": "Early risers and nature lovers"
+  },
+  {
+   "t": "h3",
+   "x": "Sunrise Yoga connects you to the natural rhythms of the Earth, grounding you and providing a sense of peace and clarity to carry through the day."
+  },
+  {
+   "t": "p",
+   "x": "Duration: 45 minute"
+  },
+  {
+   "t": "h3",
+   "x": "10. Sunset / Winterline Yoga"
+  },
+  {
+   "t": "p",
+   "x": "Experience yoga during Mussoorie's iconic sunset. This evening practice helps you release the day's tension and prepares your body and mind for restful sleep."
+  },
+  {
+   "t": "p",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Mental calm"
+  },
+  {
+   "t": "li",
+   "x": "Emotional balance"
+  },
+  {
+   "t": "li",
+   "x": "Improves sleep"
+  },
+  {
+   "t": "p",
+   "x": "Best for:"
+  },
+  {
+   "t": "p",
+   "x": "End-of-day relaxation"
+  },
+  {
+   "t": "p",
+   "x": "Sunset Yoga is perfect for anyone looking to unwind and reconnect with their breath and body as the sun sets over the mountains, calming the mind and enhancing sleep quality."
+  },
+  {
+   "t": "p",
+   "x": "Duration: 45 minute"
+  },
+  {
+   "t": "h3",
+   "x": "11. Yoga Nidra"
+  },
+  {
+   "t": "h4",
+   "x": "Yogic Sleep"
+  },
+  {
+   "t": "p",
+   "x": "Yoga Nidra is a guided relaxation technique that helps you achieve a deep state of relaxation, often referred to as \"conscious sleep.\" This practice induces a profound state of peace and calm."
+  },
+  {
+   "t": "p",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Stress relief"
+  },
+  {
+   "t": "li",
+   "x": "Improves sleep"
+  },
+  {
+   "t": "li",
+   "x": "Calms the mind deeply"
+  },
+  {
+   "t": "p",
+   "x": "Yoga Nidra is a restorative practice that allows you to relax deeply and recharge your energy, making it an ideal choice for those dealing with stress or insomnia."
+  },
+  {
+   "t": "p",
+   "x": "Duration: 30-45 minute"
+  },
+  {
+   "t": "h3",
+   "x": "12. Chakra Yoga"
+  },
+  {
+   "t": "p",
+   "x": "Chakra Yoga integrates poses with chants and breathwork to activate and balance the seven chakras (energy centers). This practice helps to clear blockages and enhance emotional, mental, and spiritual well-being."
+  },
+  {
+   "t": "p",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Emotional healing"
+  },
+  {
+   "t": "li",
+   "x": "Spiritual clarity"
+  },
+  {
+   "t": "li",
+   "x": "Enhances creativity"
+  },
+  {
+   "t": "h3",
+   "x": "Chakra Yoga brings awareness to your energy centers, promoting emotional healing, better self-awareness, and a sense of spiritual balance."
+  },
+  {
+   "t": "p",
+   "x": "Duration: 45 minute"
+  },
+  {
+   "t": "h3",
+   "x": "13. Power Yoga"
+  },
+  {
+   "t": "p",
+   "x": "A vigorous, fast-paced practice that helps build strength and endurance. Power Yoga is a great workout for toning muscles, improving stamina, and burning calories."
+  },
+  {
+   "t": "p",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Weight loss"
+  },
+  {
+   "t": "li",
+   "x": "Toning"
+  },
+  {
+   "t": "li",
+   "x": "Increased stamina"
+  },
+  {
+   "t": "p",
+   "x": "Power Yoga is perfect for individuals looking for a more physically intense practice that also provides mental focus and discipline."
+  },
+  {
+   "t": "p",
+   "x": "Duration: 45–60 minute"
+  },
+  {
+   "t": "h3",
+   "x": "14. Meditation-Integrated Yoga"
+  },
+  {
+   "t": "p",
+   "x": "Yoga combined with breathwork and mindfulness. This practice enhances mind-body connection through conscious movement, helping you manage stress and achieve deeper focus."
+  },
+  {
+   "t": "p",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Mind-body balance"
+  },
+  {
+   "t": "li",
+   "x": "Stress management"
+  },
+  {
+   "t": "li",
+   "x": "Conscious movement"
+  },
+  {
+   "t": "h3",
+   "x": "This session is ideal for those looking to combine physical activity with mindfulness and meditation to enhance emotional well-being and focus."
+  },
+  {
+   "t": "p",
+   "x": "Duration: 60 minute"
+  },
+  {
+   "t": "h3",
+   "x": "15. Himalayan Outdoor Yoga"
+  },
+  {
+   "t": "h4",
+   "x": "Special Experience"
+  },
+  {
+   "t": "p",
+   "x": "Yoga practiced in the tranquil natural spaces around Ukroots, surrounded by the beauty of the Himalayas. This experience allows you to reconnect with nature, practice grounding, and enjoy the fresh mountain air."
+  },
+  {
+   "t": "p",
+   "x": "Includes:"
+  },
+  {
+   "t": "li",
+   "x": "Tree pose sequences"
+  },
+  {
+   "t": "li",
+   "x": "Forest breathing"
+  },
+  {
+   "t": "li",
+   "x": "Barefoot grounding"
+  },
+  {
+   "t": "li",
+   "x": "Sky-gazing savasana"
+  },
+  {
+   "t": "p",
+   "x": "Benefits:"
+  },
+  {
+   "t": "p",
+   "x": "Deep grounding, nature connection"
+  },
+  {
+   "t": "h3",
+   "x": "Outdoor Yoga offers a unique opportunity to practice in nature's embrace, promoting deep relaxation and connection to the Earth."
+  },
+  {
+   "t": "p",
+   "x": "Duration: 45 minute"
+  },
+  {
+   "t": "h3",
+   "x": "16. Couples Yoga / Partner Yoga"
+  },
+  {
+   "t": "p",
+   "x": "A fun, supportive yoga practice designed for couples, friends, or families. This practice helps build trust, improve flexibility, and enhance emotional connections."
+  },
+  {
+   "t": "p",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Builds trust & bonding"
+  },
+  {
+   "t": "li",
+   "x": "Improves flexibility"
+  },
+  {
+   "t": "li",
+   "x": "Enhances emotional connection"
+  },
+  {
+   "t": "h3",
+   "x": "Couples Yoga offers a wonderful way for partners or groups to deepen their connection while practicing together in a supportive environment"
+  },
+  {
+   "t": "p",
+   "x": "Duration: 60 minute"
+  },
+  {
+   "t": "h2",
+   "x": "Ukroots Signature Yoga Rituals"
+  },
+  {
+   "t": "p",
+   "x": "Explore our carefully curated Yoga Rituals, designed for specific needs and health goals. Each ritual combines various yoga styles, breathwork, and meditation for optimal results."
+  },
+  {
+   "t": "h4",
+   "x": "Himalayan Yoga Journey"
+  },
+  {
+   "t": "p",
+   "x": "A complete journey combining Hatha Yoga, Pranayama, and Meditation in the great outdoors."
+  },
+  {
+   "t": "h4",
+   "x": "Weight Loss Yoga Program"
+  },
+  {
+   "t": "p",
+   "x": "Includes Vinyasa, Power Yoga, Detox Yoga, and a personalized diet plan for sustainable weight loss."
+  },
+  {
+   "t": "h4",
+   "x": "Therapeutic Spine Yoga"
+  },
+  {
+   "t": "p",
+   "x": "Focuses on relieving back pain, stretching, and includes hot therapy for the spine."
+  },
+  {
+   "t": "h4",
+   "x": "Stress Relief Yoga Ritual"
+  },
+  {
+   "t": "p",
+   "x": "A combination of Restorative Yoga, Yoga Nidra, and Breathwork to reset the nervous system."
+  },
+  {
+   "t": "h4",
+   "x": "Women's Hormonal Balance Yoga"
+  },
+  {
+   "t": "p",
+   "x": "Designed specifically for hormonal imbalances like PCOD, thyroid issues, combining asanas, pranayama, and healing practices."
+  },
+  {
+   "t": "h2",
+   "x": "Why Choose Yoga at Ukroots?"
+  },
+  {
+   "t": "h4",
+   "x": "Personalized Experience"
+  },
+  {
+   "t": "p",
+   "x": "We design your yoga practice based on your needs, goals, and current health."
+  },
+  {
+   "t": "h4",
+   "x": "Qualified Instructors"
+  },
+  {
+   "t": "p",
+   "x": "Our experienced and certified instructors guide you through each practice, offering personalized support and adjustments."
+  },
+  {
+   "t": "h4",
+   "x": "Healing Environment"
+  },
+  {
+   "t": "p",
+   "x": "The peaceful, nature-filled atmosphere of Ukroots adds a deep layer of healing to your yoga practice."
+  },
+  {
+   "t": "h4",
+   "x": "Variety of Practices"
+  },
+  {
+   "t": "p",
+   "x": "Whether you want to energize, detox, heal, or relax, our wide range of yoga styles ensures there's something for everyone."
+  },
+  {
+   "t": "h2",
+   "x": "FAQs – Yoga at Ukroots"
+  },
+  {
+   "t": "p",
+   "x": "No. We offer classes for all levels, from beginners to experienced practitioners. Our instructors will guide you at your own pace."
+  },
+  {
+   "t": "p",
+   "x": "Yes, we offer Yoga Therapy and Customised Yoga for conditions like back pain, stress, and hormonal imbalance."
+  },
+  {
+   "t": "p",
+   "x": "Wear comfortable clothing. We provide mats, props, and blankets, but you can bring your own mat."
+  },
+  {
+   "t": "p",
+   "x": "We offer both indoor and outdoor yoga experiences, including Himalayan Outdoor Yoga sessions."
+  }
+ ]
+}

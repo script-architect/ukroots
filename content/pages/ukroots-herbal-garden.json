@@ -1,0 +1,386 @@
+{
+ "slug": "ukroots-herbal-garden",
+ "section": "Organic Farm",
+ "category": "Organic Farm",
+ "title": "Ukroots Herbal Garden",
+ "tagline": "",
+ "heroImage": "/images/pages/ukroots_Landscape-Image.webp",
+ "blocks": [
+  {
+   "t": "h3",
+   "x": "Where Every Leaf Heals, Every Aroma Restores"
+  },
+  {
+   "t": "h2",
+   "x": "A Living Heart of Wellness"
+  },
+  {
+   "t": "h5",
+   "x": "Nestled on the peaceful Himalayan slopes, the Ukroots Herbal Garden is the living heart of our wellness philosophy. Spread across lush green terraces, this botanical sanctuary grows over a hundred Ayurvedic, Himalayan, and medicinal herbs, each nurtured in its natural habitat with pure mountain air, fertile organic soil, and crystalline spring water."
+  },
+  {
+   "t": "h5",
+   "x": "Here, nature is not just around you — it heals you, teaches you, and reconnects you to your roots."
+  },
+  {
+   "t": "h2",
+   "x": "What Makes Our Garden Truly Unique"
+  },
+  {
+   "t": "h5",
+   "x": "Every corner of the garden is thoughtfully designed to preserve purity, encourage biodiversity, and deepen wellness"
+  },
+  {
+   "t": "p",
+   "x": "🌿100+ Medicinal Plants"
+  },
+  {
+   "t": "p",
+   "x": "Ayurvedic & Himalayan herbs cultivated with care"
+  },
+  {
+   "t": "p",
+   "x": "🌿Organic Cultivation"
+  },
+  {
+   "t": "p",
+   "x": "Soil enriched with natural compost, zero chemicals"
+  },
+  {
+   "t": "p",
+   "x": "🌿Pure Spring Water"
+  },
+  {
+   "t": "p",
+   "x": "Irrigation from mountain sources only"
+  },
+  {
+   "t": "p",
+   "x": "🌿Zero Pesticides"
+  },
+  {
+   "t": "p",
+   "x": "Completely chemical-free farming practices"
+  },
+  {
+   "t": "p",
+   "x": "🌿Guided Herbal Walks"
+  },
+  {
+   "t": "p",
+   "x": "Ayurvedic knowledge sessions with experts"
+  },
+  {
+   "t": "p",
+   "x": "🌿Farm-to-Therapy"
+  },
+  {
+   "t": "p",
+   "x": "Herbs used directly in Ukroots treatments"
+  },
+  {
+   "t": "p",
+   "x": "🌿Fresh Ingredients"
+  },
+  {
+   "t": "p",
+   "x": "Teas, detox drinks & potions grown on-site"
+  },
+  {
+   "t": "p",
+   "x": "🌿Eco-Sustainable"
+  },
+  {
+   "t": "p",
+   "x": "Climate-conscious farming techniques"
+  },
+  {
+   "t": "h5",
+   "x": "This is not merely a garden — it's a living classroom, a natural pharmacy, and a peaceful retreat for every guest."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_-Highlights-Collage.webp"
+  },
+  {
+   "t": "h2",
+   "x": "Key Plants in Our Herbal Garden"
+  },
+  {
+   "t": "h5",
+   "x": "Celebrating the rich heritage of Indian Ayurveda and the wild healing power of the Himalayas"
+  },
+  {
+   "t": "h2",
+   "x": "🌱 Ayurvedic Classics"
+  },
+  {
+   "t": "h5",
+   "x": "These herbs form the foundation of our daily therapies and wellness rituals"
+  },
+  {
+   "t": "p",
+   "x": "Each plant is grown with care to preserve its natural potency and therapeutic value."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_Ayurvedic-Plants.webp"
+  },
+  {
+   "t": "h2",
+   "x": "🍃 Culinary & Detox Herbs"
+  },
+  {
+   "t": "h4",
+   "x": "Fresh, aromatic herbs that power our farm-to-table cuisine"
+  },
+  {
+   "t": "h5",
+   "x": "Used in teas, broths, salads, and detox drinks — these herbs add health, aroma, and flavour to every meal."
+  },
+  {
+   "t": "h2",
+   "x": "Experiences Inside the Herbal Garden"
+  },
+  {
+   "t": "p",
+   "x": "At Ukroots, the garden is not just a place to walk — it is a sensory healing experience. Guests can participate in immersive and interactive activities designed to calm the mind and reconnect you with natural healing ."
+  },
+  {
+   "t": "h4",
+   "x": "Farm-to-Plate Salads"
+  },
+  {
+   "t": "p",
+   "x": "Freshly plucked herbal salads from the garden to your plate"
+  },
+  {
+   "t": "h4",
+   "x": "Herbal Tea Tasting"
+  },
+  {
+   "t": "p",
+   "x": "Based on your body type (Dosha) with personalized blends"
+  },
+  {
+   "t": "h4",
+   "x": "Guided Nature Walks"
+  },
+  {
+   "t": "p",
+   "x": "Explore the garden with expert herbalists"
+  },
+  {
+   "t": "h4",
+   "x": "Aromatherapy Experiences"
+  },
+  {
+   "t": "p",
+   "x": "Among live plants for deep sensory healing"
+  },
+  {
+   "t": "h4",
+   "x": "Herb Identification"
+  },
+  {
+   "t": "p",
+   "x": "Healing workshops to learn about medicinal plants"
+  },
+  {
+   "t": "h4",
+   "x": "DIY Herbal Remedies"
+  },
+  {
+   "t": "p",
+   "x": "Home-care learning and natural medicine preparation"
+  },
+  {
+   "t": "h4",
+   "x": "Fresh Leaf Poultice"
+  },
+  {
+   "t": "p",
+   "x": "Lepam preparation using garden herbs"
+  },
+  {
+   "t": "h4",
+   "x": "Morning Sun Therapy"
+  },
+  {
+   "t": "p",
+   "x": "Surrounded by medicinal flora for rejuvenation"
+  },
+  {
+   "t": "p",
+   "x": "Every activity is curated to help you slow down, breathe deeper, and rediscover natural wellness."
+  },
+  {
+   "t": "h2",
+   "x": "🌿 Farm-to-Therapy: From Garden to Healing Room"
+  },
+  {
+   "t": "h5",
+   "x": "One of the most unique aspects of Ukroots is our farm-to-therapy model — the herbs grown here are directly used in our treatments"
+  },
+  {
+   "t": "h4",
+   "x": "Used In:"
+  },
+  {
+   "t": "li",
+   "x": "Panchakarma oils & decoctions"
+  },
+  {
+   "t": "li",
+   "x": "Naturopathy mud packs & healing wraps"
+  },
+  {
+   "t": "li",
+   "x": "Herbal teas & detox juices"
+  },
+  {
+   "t": "li",
+   "x": "Ayurvedic skin treatments"
+  },
+  {
+   "t": "li",
+   "x": "Ayurvedic kitchen for therapeutic diets"
+  },
+  {
+   "t": "li",
+   "x": "Steam, potli & fomentation therapies"
+  },
+  {
+   "t": "h4",
+   "x": "Why Fresh Herbs Matter:"
+  },
+  {
+   "t": "li",
+   "x": "Maximum medicinal strength"
+  },
+  {
+   "t": "li",
+   "x": "Pure aroma and natural essence"
+  },
+  {
+   "t": "li",
+   "x": "Highest possible healing benefits"
+  },
+  {
+   "t": "p",
+   "x": "This is wellness in its purest form."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_Ayurvedic-Plants.webp"
+  },
+  {
+   "t": "h2",
+   "x": "Benefits for Guests"
+  },
+  {
+   "t": "p",
+   "x": "Visitors often express a sense of renewed clarity and lightness after spending time in the garden"
+  },
+  {
+   "t": "p",
+   "x": "Reduced Stress & Anxiety"
+  },
+  {
+   "t": "p",
+   "x": "Improved Breathing Capacity"
+  },
+  {
+   "t": "p",
+   "x": "Better Digestion & Gut Balance"
+  },
+  {
+   "t": "p",
+   "x": "Mental Calmness"
+  },
+  {
+   "t": "p",
+   "x": "Reconnection with Nature"
+  },
+  {
+   "t": "p",
+   "x": "Natural Healing Knowledge"
+  },
+  {
+   "t": "p",
+   "x": "Boosted Energy & Wellness"
+  },
+  {
+   "t": "p",
+   "x": "Just a short walk in the garden can feel like a natural therapy session."
+  },
+  {
+   "t": "h2",
+   "x": "A Sanctuary for Learning, Healing & Research"
+  },
+  {
+   "t": "p",
+   "x": "The Ukroots Herbal Garden is also an important space for education and preservation"
+  },
+  {
+   "t": "h4",
+   "x": "📖 Students of Ayurveda & Botany"
+  },
+  {
+   "t": "p",
+   "x": "A living laboratory for traditional medicine studies"
+  },
+  {
+   "t": "h4",
+   "x": "🏥Hospital & Therapy Support"
+  },
+  {
+   "t": "p",
+   "x": "Programs supporting wellness facilities"
+  },
+  {
+   "t": "h4",
+   "x": "🔬 Herbal Research & Preservation"
+  },
+  {
+   "t": "p",
+   "x": "Protecting rare Himalayan species"
+  },
+  {
+   "t": "h4",
+   "x": "👨‍🌾 Training Local Farmers"
+  },
+  {
+   "t": "p",
+   "x": "Organic cultivation techniques and sustainability"
+  },
+  {
+   "t": "p",
+   "x": "A hub of knowledge where traditional wisdom meets sustainable modern practices."
+  },
+  {
+   "t": "h2",
+   "x": "Ukroots Herbal Garden"
+  },
+  {
+   "t": "h5",
+   "x": "A Place Where Wellness Grows Naturally"
+  },
+  {
+   "t": "h6",
+   "x": "Whether you're exploring Ayurveda, seeking peace, learning about herbs, or simply enjoying nature — the Ukroots Herbal Garden welcomes you with healing energy and Himalayan serenity."
+  },
+  {
+   "t": "h4",
+   "x": "Here, every leaf tells a story."
+  },
+  {
+   "t": "h4",
+   "x": "Every plant carries wisdom."
+  },
+  {
+   "t": "h4",
+   "x": "Every breath feels lighter."
+  }
+ ]
+}

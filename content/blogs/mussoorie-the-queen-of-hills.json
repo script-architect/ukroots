@@ -1,0 +1,118 @@
+{
+ "slug": "mussoorie-the-queen-of-hills",
+ "section": "Blog",
+ "category": "Media & Blogs",
+ "title": "Mussoorie – The Queen of Hills",
+ "tagline": "Perched at 6,500 ft in the Garhwal Himalayas, Mussoorie is a timeless hill station known for misty mornings, British-era charm, scenic treks, shopping streets, and panoramic views of the Doon Valley.",
+ "heroImage": "/images/blogs/Evening_at_Mussoorie.jpg",
+ "blocks": [
+  {
+   "t": "img",
+   "x": "/images/blogs/library-bazar.jpg"
+  },
+  {
+   "t": "h3",
+   "x": "Stroll the Iconic Mall Road"
+  },
+  {
+   "t": "p",
+   "x": "Explore cafes, handicraft shops, old bookstores, and local street food as you walk along Mall Road with views of the Doon Valley below."
+  },
+  {
+   "t": "img",
+   "x": "/images/blogs/Blog-4-5.jpg"
+  },
+  {
+   "t": "h3",
+   "x": "Sunrise from Gun Hill"
+  },
+  {
+   "t": "p",
+   "x": "Take the ropeway or hike up to Gun Hill to witness early morning golden light over snow-capped Himalayan peaks. A truly magical start to your day."
+  },
+  {
+   "t": "img",
+   "x": "/images/blogs/caption.jpg"
+  },
+  {
+   "t": "h3",
+   "x": "Company Garden & Waterfall"
+  },
+  {
+   "t": "p",
+   "x": "Enjoy paddle boating, seasonal flowers, and a mini waterfall — perfect for families and kids looking for a fun-filled nature retreat."
+  },
+  {
+   "t": "img",
+   "x": "/images/blogs/images-2.jpeg"
+  },
+  {
+   "t": "h2",
+   "x": "A Glimpse into History"
+  },
+  {
+   "t": "p",
+   "x": "Mussoorie was founded in 1825 by British Army officers. Known as a summer retreat, its colonial buildings, churches, and institutions still echo the old-world charm."
+  },
+  {
+   "t": "p",
+   "x": "Famous personalities like Ruskin Bond made it their home — you might spot him at Cambridge Book Depot on weekends!"
+  },
+  {
+   "t": "h2",
+   "x": "How to Reach Mussoorie"
+  },
+  {
+   "t": "p",
+   "x": "By Road: Well connected from Dehradun (35 km), Delhi (280 km). Cabs and buses available. By Rail: Dehradun is the nearest railway station. By Air: Jolly Grant Airport is 1.5 hrs away from Mussoorie."
+  },
+  {
+   "t": "img",
+   "x": "/images/blogs/transport.jpg"
+  },
+  {
+   "t": "h2",
+   "x": "Best Time to Visit"
+  },
+  {
+   "t": "p",
+   "x": "March to June: Pleasant weather for sightseeing and trekking. September to November: Post-monsoon beauty and clear skies for sunset views. December to February: Ideal for snow lovers — experience white Mussoorie magic."
+  },
+  {
+   "t": "p",
+   "x": "Plan your next trip to the Queen of Hills with a peaceful stay at Ukroots Eco-Resort near Mussoorie."
+  },
+  {
+   "t": "h2",
+   "x": "Post navigation"
+  },
+  {
+   "t": "h3",
+   "x": "Leave a Reply Cancel reply"
+  },
+  {
+   "t": "p",
+   "x": "Your email address will not be published. Required fields are marked *"
+  },
+  {
+   "t": "p",
+   "x": "Comment *"
+  },
+  {
+   "t": "p",
+   "x": "Name *"
+  },
+  {
+   "t": "p",
+   "x": "Email *"
+  },
+  {
+   "t": "p",
+   "x": "Website"
+  },
+  {
+   "t": "p",
+   "x": "Save my name, email, and website in this browser for the next time I comment."
+  }
+ ]
+}

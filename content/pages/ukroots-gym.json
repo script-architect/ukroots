@@ -1,0 +1,386 @@
+{
+ "slug": "ukroots-gym",
+ "section": "Facilities",
+ "category": "Facilities",
+ "title": "Ukroots Gym — Mountain Fitness Meets Modern Wellness",
+ "tagline": "",
+ "heroImage": "/images/pages/ukroots_overview-with-mountain.webp",
+ "blocks": [
+  {
+   "t": "h6",
+   "x": "Welcome to Ukroots Gym, an exclusive high-altitude fitness destination designed for guests seeking a deeper, more meaningful approach to health. Located inside Ukroots Mussoorie — Ayurveda, Wellness & Luxury Stay, our gym blends fresh Himalayan air, scenic mountain views, modern equipment, and holistic wellness practices to create a one-of-a-kind fitness experience."
+  },
+  {
+   "t": "h4",
+   "x": "Whether you're here for a rejuvenating wellness retreat, a luxury vacation, a corporate stay, or a long-term health program, our gym ensures you stay fit, focused, and energized throughout your journey."
+  },
+  {
+   "t": "h2",
+   "x": "Fitness With a Himalayan Advantage"
+  },
+  {
+   "t": "p",
+   "x": "Training at altitude naturally pushes your body in the best possible way. The Himalayan environment enhances your fitness by:"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_high-altitude.webp"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_Mountain-view.webp"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_mountain-backdrop.webp"
+  },
+  {
+   "t": "h4",
+   "x": "Enhancing heart and lung capacity"
+  },
+  {
+   "t": "h4",
+   "x": "Increasing oxygen efficiency"
+  },
+  {
+   "t": "h4",
+   "x": "Boosting metabolic performance"
+  },
+  {
+   "t": "h4",
+   "x": "Supporting mental clarity and emotional balance"
+  },
+  {
+   "t": "h4",
+   "x": "Improving stamina and endurance"
+  },
+  {
+   "t": "h4",
+   "x": "At Ukroots, your workout becomes more than exercise — it becomes a mindful, refreshing experience surrounded by mountains, deodar forests, birdsong, and cool mountain breeze."
+  },
+  {
+   "t": "h4",
+   "x": "It is fitness, redefined by nature."
+  },
+  {
+   "t": "h2",
+   "x": "State-of-the-Art Fitness Facility"
+  },
+  {
+   "t": "p",
+   "x": "Our boutique gym is thoughtfully designed with premium equipment, clean interiors, positive energy, and dedicated zones for every style of training."
+  },
+  {
+   "t": "h3",
+   "x": "Cardio Zone"
+  },
+  {
+   "t": "p",
+   "x": "Built to support calorie burn, stamina building, and weight management, featuring:"
+  },
+  {
+   "t": "li",
+   "x": "Treadmills"
+  },
+  {
+   "t": "li",
+   "x": "Cross trainers"
+  },
+  {
+   "t": "li",
+   "x": "Spin bikes"
+  },
+  {
+   "t": "li",
+   "x": "Rowing machine"
+  },
+  {
+   "t": "p",
+   "x": "Each machine is placed to capture natural light and scenic views, turning your cardio session into a soothing experience."
+  },
+  {
+   "t": "h3",
+   "x": "Strength Training Zone"
+  },
+  {
+   "t": "p",
+   "x": "Perfect for building muscle, improving strength, and enhancing body composition:"
+  },
+  {
+   "t": "li",
+   "x": "Multi-gym machine"
+  },
+  {
+   "t": "li",
+   "x": "Dumbbells (1–30 kg)"
+  },
+  {
+   "t": "li",
+   "x": "Bench press setup"
+  },
+  {
+   "t": "li",
+   "x": "Squat rack"
+  },
+  {
+   "t": "li",
+   "x": "Kettlebells"
+  },
+  {
+   "t": "li",
+   "x": "Weighted plates"
+  },
+  {
+   "t": "p",
+   "x": "This area is ideal for beginners and advanced lifters alike"
+  },
+  {
+   "t": "h3",
+   "x": "🤸 Functional Fitness Zone"
+  },
+  {
+   "t": "p",
+   "x": "For agility, balance, movement training, and fat-burning workouts:"
+  },
+  {
+   "t": "li",
+   "x": "Yoga mats"
+  },
+  {
+   "t": "li",
+   "x": "Battle ropes"
+  },
+  {
+   "t": "li",
+   "x": "Resistance bands"
+  },
+  {
+   "t": "li",
+   "x": "Stability balls"
+  },
+  {
+   "t": "li",
+   "x": "TRX suspension system"
+  },
+  {
+   "t": "p",
+   "x": "From HIIT to mobility routines — this space keeps your body active and dynamic."
+  },
+  {
+   "t": "p",
+   "x": "Recovery & Stretching Area"
+  },
+  {
+   "t": "p",
+   "x": "After a powerful workout, recovery is essential. Our dedicated zone includes:"
+  },
+  {
+   "t": "li",
+   "x": "Foam rollers"
+  },
+  {
+   "t": "li",
+   "x": "Stretching benches"
+  },
+  {
+   "t": "li",
+   "x": "Hydration station"
+  },
+  {
+   "t": "li",
+   "x": "Mindfulness-friendly lighting"
+  },
+  {
+   "t": "p",
+   "x": "This is where your body cools down, resets, and rejuvenates."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_Cardio-Zone.webp"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_Functional-Fitness-Zone.webp"
+  },
+  {
+   "t": "h2",
+   "x": "✨ Why Train at Ukroots Gym?"
+  },
+  {
+   "t": "h3",
+   "x": "✔ Inspiring Mountain View Workout"
+  },
+  {
+   "t": "p",
+   "x": "Large glass windows, clean design, and natural lighting create an environment that motivates you to move with joy."
+  },
+  {
+   "t": "h3",
+   "x": "✔ Fresh, Pure Mountain Air"
+  },
+  {
+   "t": "p",
+   "x": "High-altitude oxygen helps detox the lungs, improves breathing, and enhances overall endurance."
+  },
+  {
+   "t": "h3",
+   "x": "✔ Expert Wellness Guidance"
+  },
+  {
+   "t": "p",
+   "x": "Our team includes certified trainers, Ayurveda practitioners, and wellness consultants who guide you through personalized routines."
+  },
+  {
+   "t": "h3",
+   "x": "✔ Holistic Health Integration"
+  },
+  {
+   "t": "p",
+   "x": "Your fitness routine can be beautifully paired with:"
+  },
+  {
+   "t": "li",
+   "x": "Daily Yoga sessions"
+  },
+  {
+   "t": "li",
+   "x": "Meditation and Breathwork"
+  },
+  {
+   "t": "li",
+   "x": "Ayurveda Panchakarma therapies"
+  },
+  {
+   "t": "li",
+   "x": "Sauna & steam bath"
+  },
+  {
+   "t": "li",
+   "x": "Organic satvik meals"
+  },
+  {
+   "t": "p",
+   "x": "This combination accelerates healing and improves long-term wellbeing."
+  },
+  {
+   "t": "h3",
+   "x": "✔ Suitable for Every Fitness Level"
+  },
+  {
+   "t": "p",
+   "x": "Whether you're a beginner, recovering from health issues, an athlete, or a wellness seeker — Ukroots Gym adapts to your pace."
+  },
+  {
+   "t": "h2",
+   "x": "Perfect for Retreats, Long Stays & Wellness Programs"
+  },
+  {
+   "t": "p",
+   "x": "Our gym supports a wide range of personalized wellness journeys:"
+  },
+  {
+   "t": "li",
+   "x": "Weight loss & weight management programs"
+  },
+  {
+   "t": "li",
+   "x": "Detoxification & Panchakarma healing"
+  },
+  {
+   "t": "li",
+   "x": "Corporate wellness packages"
+  },
+  {
+   "t": "li",
+   "x": "Stress relief & mental wellness programs"
+  },
+  {
+   "t": "li",
+   "x": "Post-therapy strengthening"
+  },
+  {
+   "t": "li",
+   "x": "Muscle building and stamina enhancement"
+  },
+  {
+   "t": "h5",
+   "x": "Here, fitness works hand-in-hand with ancient healing sciences."
+  },
+  {
+   "t": "h2",
+   "x": "A Gym That Feels Like a Retreat"
+  },
+  {
+   "t": "p",
+   "x": "Warm wooden interiors, scenic surroundings, spacious layout, and a calm ambience make your gym session feel relaxing rather than exhausting."
+  },
+  {
+   "t": "h2",
+   "x": "Every corner of the Ukroots Gym is crafted to nurture:"
+  },
+  {
+   "t": "h4",
+   "x": "Focus"
+  },
+  {
+   "t": "h4",
+   "x": "Consistency"
+  },
+  {
+   "t": "h4",
+   "x": "Motivation"
+  },
+  {
+   "t": "h4",
+   "x": "Serenity"
+  },
+  {
+   "t": "h5",
+   "x": "It's not just a gym — it's a sanctuary for your body and mind."
+  },
+  {
+   "t": "h2",
+   "x": "Gym Location Inside Ukroots Wellness Campus"
+  },
+  {
+   "t": "p",
+   "x": "Conveniently located for all guests:"
+  },
+  {
+   "t": "li",
+   "x": "Next to the wellness lounge"
+  },
+  {
+   "t": "li",
+   "x": "Close to yoga & meditation deck"
+  },
+  {
+   "t": "li",
+   "x": "Easy access from luxury cottages and rooms"
+  },
+  {
+   "t": "h3",
+   "x": "Just step out of your room and step into a world of fitness."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroot_mountainview.webp"
+  },
+  {
+   "t": "h2",
+   "x": "Train. Heal. Transform."
+  },
+  {
+   "t": "h5",
+   "x": "When you train at Ukroots Gym, you're not just improving your body — you're uplifting your entire lifestyle."
+  },
+  {
+   "t": "h5",
+   "x": "Experience fitness at its purest, surrounded by nature, powered by wellness, and elevated by Himalayan energy."
+  },
+  {
+   "t": "h4",
+   "x": "Ukroots Gym — Where Fitness Meets Himalayan Serenity."
+  }
+ ]
+}

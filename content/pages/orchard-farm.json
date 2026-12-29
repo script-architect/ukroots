@@ -1,0 +1,382 @@
+{
+ "slug": "orchard-farm",
+ "section": "Organic Farm",
+ "category": "Organic Farm",
+ "title": "Ukroots Orchard Farm",
+ "tagline": "",
+ "heroImage": "/images/pages/ukroots_Organic-farming-practices-at-the-orchard.webp",
+ "blocks": [
+  {
+   "t": "h5",
+   "x": "Where Nature Grows, Heals, and Nourishes You"
+  },
+  {
+   "t": "h5",
+   "x": "Welcome to the Orchard Farm at Ukroots Ayurveda & Wellness Retreat, a serene green sanctuary spread across fertile Himalayan foothills. Here, every tree, fruit, herb, and leaf is grown with love, traditional wisdom, and complete ecological harmony."
+  },
+  {
+   "t": "h5",
+   "x": "Our orchard is not just a farm — it is a living classroom of nature, a wellness garden, and a sustainable food ecosystem that supports our retreat's holistic lifestyle."
+  },
+  {
+   "t": "h2",
+   "x": "What Makes Ukroots Orchard Farm Special?"
+  },
+  {
+   "t": "p",
+   "x": "At Ukroots, we believe that natural food is natural medicine."
+  },
+  {
+   "t": "p",
+   "x": "Our Orchard Farm is designed to bring this philosophy to life through:"
+  },
+  {
+   "t": "li",
+   "x": "★Organic, chemical-free farming"
+  },
+  {
+   "t": "li",
+   "x": "★Native Himalayan trees & fruits"
+  },
+  {
+   "t": "li",
+   "x": "★Seasonal citrus orchards"
+  },
+  {
+   "t": "li",
+   "x": "★Herbal & medicinal plantation"
+  },
+  {
+   "t": "li",
+   "x": "★Beekeeping & natural pollination"
+  },
+  {
+   "t": "li",
+   "x": "★Biodiversity-friendly farming practices"
+  },
+  {
+   "t": "p",
+   "x": "Every fruit served at Ukroots has a story — of clean soil, pure air, mountain water, and mindful cultivation."
+  },
+  {
+   "t": "h2",
+   "x": "What We Grow in Our Orchard"
+  },
+  {
+   "t": "p",
+   "x": "Our orchard is home to a lush variety of seasonal and perennial plantations:"
+  },
+  {
+   "t": "h4",
+   "x": "Himalayan Fruits"
+  },
+  {
+   "t": "li",
+   "x": "✤Apples"
+  },
+  {
+   "t": "li",
+   "x": "✤Plums"
+  },
+  {
+   "t": "li",
+   "x": "✤Apricots"
+  },
+  {
+   "t": "li",
+   "x": "✤Pears"
+  },
+  {
+   "t": "li",
+   "x": "✤Mulberries"
+  },
+  {
+   "t": "h4",
+   "x": "Citrus & Vitamin-Rich Fruits"
+  },
+  {
+   "t": "li",
+   "x": "✤Lemons"
+  },
+  {
+   "t": "li",
+   "x": "✤Oranges"
+  },
+  {
+   "t": "li",
+   "x": "✤Malta"
+  },
+  {
+   "t": "li",
+   "x": "✤Sweet lime"
+  },
+  {
+   "t": "h4",
+   "x": "Native & Tropical Fruits"
+  },
+  {
+   "t": "li",
+   "x": "✤Guava"
+  },
+  {
+   "t": "li",
+   "x": "✤Papaya"
+  },
+  {
+   "t": "li",
+   "x": "✤Banana"
+  },
+  {
+   "t": "li",
+   "x": "✤Pomegranate"
+  },
+  {
+   "t": "p",
+   "x": "Every plant is nurtured naturally, following Ayurvedic and permaculture principles."
+  },
+  {
+   "t": "h2",
+   "x": "Herbal & Ayurvedic Plantation"
+  },
+  {
+   "t": "p",
+   "x": "And located next to the orchard is our wellness botanical zone, where we grow medicinal herbs used in:"
+  },
+  {
+   "t": "li",
+   "x": "✤Herbal teas"
+  },
+  {
+   "t": "li",
+   "x": "✤Ayurvedic meals"
+  },
+  {
+   "t": "li",
+   "x": "✤Detox therapies"
+  },
+  {
+   "t": "li",
+   "x": "✤Spa treatments"
+  },
+  {
+   "t": "h4",
+   "x": "You'll find plants like:"
+  },
+  {
+   "t": "p",
+   "x": "Tulsi, Brahmi, Lemongrass, Giloy, Aloe Vera, Ashwagandha, Moringa, Mint, and more."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_herbal.webp"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_medincal-plants.webp"
+  },
+  {
+   "t": "h2",
+   "x": "Experience Life at the Orchard"
+  },
+  {
+   "t": "p",
+   "x": "Guests at Ukroots enjoy a refreshing set of nature activities built around the orchard:"
+  },
+  {
+   "t": "h4",
+   "x": "1. Orchard Walk & Guided Tour"
+  },
+  {
+   "t": "p",
+   "x": "Learn how we grow organically, how soil is revived naturally, and how fruits are cultivated without chemicals."
+  },
+  {
+   "t": "h4",
+   "x": "2. Farm-to-Table Harvest Experience"
+  },
+  {
+   "t": "p",
+   "x": "Pick your own seasonal fruits, taste freshly plucked produce, and see what goes into your meals."
+  },
+  {
+   "t": "h4",
+   "x": "3. Herbal Tea Tasting Under the Trees"
+  },
+  {
+   "t": "p",
+   "x": "Relax in the orchard shade while sipping teas made from herbs grown right beside you."
+  },
+  {
+   "t": "h4",
+   "x": "4. Nature Photography Spots"
+  },
+  {
+   "t": "p",
+   "x": "The orchard offers stunning sunrise views, birdlife activity, and lush green canopies perfect for photography."
+  },
+  {
+   "t": "h4",
+   "x": "5. Eco-Education for Kids & Adults"
+  },
+  {
+   "t": "p",
+   "x": "Understand composting, water harvesting, permaculture, and seed-saving techniques."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_orchard-activities.webp"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_farm-overview.webp"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_Permaculturer-farm.webp"
+  },
+  {
+   "t": "h2",
+   "x": "Farm-to-Fork: Food That Heals"
+  },
+  {
+   "t": "p",
+   "x": "Everything grown in our orchard directly supports Ukroots' healthy cuisine:"
+  },
+  {
+   "t": "li",
+   "x": "🍀Fresh juices"
+  },
+  {
+   "t": "li",
+   "x": "🍀Fruit salads"
+  },
+  {
+   "t": "li",
+   "x": "🍀Ayurvedic meals"
+  },
+  {
+   "t": "li",
+   "x": "🍀Detox meals"
+  },
+  {
+   "t": "li",
+   "x": "🍀Herbal teas"
+  },
+  {
+   "t": "li",
+   "x": "🍀Breakfast accompaniments"
+  },
+  {
+   "t": "p",
+   "x": "This creates a closed-loop food system — grown on our farm, served fresh to our guests, and composted back to nature."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_Farm-to-table-cuisine.webp"
+  },
+  {
+   "t": "h2",
+   "x": "Sustainability at Our Core"
+  },
+  {
+   "t": "p",
+   "x": "Our Orchard Farm follows environmentally responsible farming:"
+  },
+  {
+   "t": "li",
+   "x": "🟆Zero chemical fertilizers"
+  },
+  {
+   "t": "li",
+   "x": "🟆Natural compost & cow-based manure"
+  },
+  {
+   "t": "li",
+   "x": "🟆Rainwater harvesting"
+  },
+  {
+   "t": "li",
+   "x": "🟆Mulching & soil conservation"
+  },
+  {
+   "t": "li",
+   "x": "🟆Native species preservation"
+  },
+  {
+   "t": "li",
+   "x": "🟆Pollinator-friendly flowering belts"
+  },
+  {
+   "t": "p",
+   "x": "We don't just grow food —we restore the land and support local ecosystems."
+  },
+  {
+   "t": "h2",
+   "x": "Wellness Meets Agriculture"
+  },
+  {
+   "t": "p",
+   "x": "The orchard is also a peaceful extension of our retreat:"
+  },
+  {
+   "t": "li",
+   "x": "Morning meditation corners"
+  },
+  {
+   "t": "li",
+   "x": "Nature journaling spaces"
+  },
+  {
+   "t": "li",
+   "x": "Hammock relaxation zones"
+  },
+  {
+   "t": "li",
+   "x": "Rustic wooden seating"
+  },
+  {
+   "t": "li",
+   "x": "Open-air reading spaces"
+  },
+  {
+   "t": "h5",
+   "x": "Here, nature itself becomes therapy."
+  },
+  {
+   "t": "h2",
+   "x": "Why Our Orchard Matters to Ukroots Guests"
+  },
+  {
+   "t": "p",
+   "x": "The Orchard Farm enhances your retreat experience by offering:"
+  },
+  {
+   "t": "li",
+   "x": "✤Pure organic fruits"
+  },
+  {
+   "t": "li",
+   "x": "✤Zero-kilometer food"
+  },
+  {
+   "t": "li",
+   "x": "✤Fresh mountain produce"
+  },
+  {
+   "t": "li",
+   "x": "✤A cleaner body & mind"
+  },
+  {
+   "t": "li",
+   "x": "✤A deeper connection with nature"
+  },
+  {
+   "t": "li",
+   "x": "✤Sustainable tourism practices"
+  },
+  {
+   "t": "p",
+   "x": "It completes our vision of holistic Himalayan wellness."
+  }
+ ]
+}

@@ -1,0 +1,394 @@
+{
+ "slug": "permaculture-farm",
+ "section": "Organic Farm",
+ "category": "Organic Farm",
+ "title": "Ukroots Permaculture Farm",
+ "tagline": "Where the Land Heals, the Soil Lives, and Nature Grows in Balance",
+ "heroImage": "/images/pages/ukroots_Panoramic-view.webp",
+ "blocks": [
+  {
+   "t": "h5",
+   "x": "At Ukroots Ayurveda & Wellness Retreat, permaculture is not just a farming technique — it is a philosophy of living in harmony with the land. Our Permaculture Farm is designed as a self-sustaining ecosystem where every plant, insect, bird, and element of nature plays a meaningful role."
+  },
+  {
+   "t": "h5",
+   "x": "Here, the Himalayan landscape becomes a teacher, the soil becomes medicine, and the farm becomes a living model of ecological wellness."
+  },
+  {
+   "t": "h2",
+   "x": "What Is Permaculture at Ukroots?"
+  },
+  {
+   "t": "p",
+   "x": "Permaculture is the art of creating natural, regenerative, and closed-loop ecosystems. It allows land to grow food while restoring biodiversity, preserving water, and nurturing soil health."
+  },
+  {
+   "t": "p",
+   "x": "At Ukroots, our permaculture practices are built around:"
+  },
+  {
+   "t": "li",
+   "x": "🍀Earth care"
+  },
+  {
+   "t": "li",
+   "x": "🍀People care"
+  },
+  {
+   "t": "li",
+   "x": "🍀Fair share (returning surplus to nature)"
+  },
+  {
+   "t": "li",
+   "x": "🍀Regeneration of soil, water & biodiversity"
+  },
+  {
+   "t": "p",
+   "x": "This ensures that our retreat grows food in a way that supports the environment rather than consuming it."
+  },
+  {
+   "t": "h2",
+   "x": "How Ukroots Implements Permaculture"
+  },
+  {
+   "t": "p",
+   "x": "We adapt permaculture principles to the Himalayan terrain using:"
+  },
+  {
+   "t": "h3",
+   "x": "Multi-Layer Food Forest Design"
+  },
+  {
+   "t": "p",
+   "x": "Our landscape includes:"
+  },
+  {
+   "t": "li",
+   "x": "🌻Fruit trees (upper canopy)"
+  },
+  {
+   "t": "li",
+   "x": "🌻Shrubs & herbs (middle layer)"
+  },
+  {
+   "t": "li",
+   "x": "🌻Groundcover plants (lower layer)"
+  },
+  {
+   "t": "li",
+   "x": "🌻Creepers & vines"
+  },
+  {
+   "t": "li",
+   "x": "🌻Root vegetables"
+  },
+  {
+   "t": "p",
+   "x": "These layers mimic the natural forest, creating a self-sustaining \"food forest\"."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_Multi-layer-food.webp"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_Greywater.webp"
+  },
+  {
+   "t": "h3",
+   "x": "2. Rainwater Harvesting & Water Conservation"
+  },
+  {
+   "t": "p",
+   "x": "To protect valuable mountain water, Ukroots follows:"
+  },
+  {
+   "t": "li",
+   "x": "💧Contour trenches"
+  },
+  {
+   "t": "li",
+   "x": "💧Swales"
+  },
+  {
+   "t": "li",
+   "x": "💧Natural ponds"
+  },
+  {
+   "t": "li",
+   "x": "💧Mulching for moisture retention"
+  },
+  {
+   "t": "p",
+   "x": "Every drop of water stays on the land longer — feeding the roots, soil, and ecosystems."
+  },
+  {
+   "t": "h3",
+   "x": "3. Organic & Chemical-Free Growing"
+  },
+  {
+   "t": "p",
+   "x": "We use:"
+  },
+  {
+   "t": "li",
+   "x": "🍀Natural composts"
+  },
+  {
+   "t": "li",
+   "x": "🍀Panchgavya"
+  },
+  {
+   "t": "li",
+   "x": "🍀Leaf mulch"
+  },
+  {
+   "t": "li",
+   "x": "🍀Vermicompost"
+  },
+  {
+   "t": "li",
+   "x": "🍀Bio-enzymes"
+  },
+  {
+   "t": "li",
+   "x": "🍀Cow dung–based fertilizers"
+  },
+  {
+   "t": "p",
+   "x": "This keeps the soil alive, healthy, and nutrient-rich."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_-organic-farming-practices.webp"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_Bees.webp"
+  },
+  {
+   "t": "h3",
+   "x": "4. Pollinator-Friendly Spaces"
+  },
+  {
+   "t": "p",
+   "x": "We encourage biodiversity through:"
+  },
+  {
+   "t": "li",
+   "x": "🌺Flowering belts"
+  },
+  {
+   "t": "li",
+   "x": "🌺Beekeeping"
+  },
+  {
+   "t": "li",
+   "x": "🌺Native plant corridors"
+  },
+  {
+   "t": "p",
+   "x": "Bees, butterflies, and birds thrive here — supporting natural pollination."
+  },
+  {
+   "t": "h3",
+   "x": "5. Waste-to-Resource Systems"
+  },
+  {
+   "t": "p",
+   "x": "Everything returns to the earth:"
+  },
+  {
+   "t": "li",
+   "x": "♻Food waste → compost"
+  },
+  {
+   "t": "li",
+   "x": "♻Dry leaves → mulch"
+  },
+  {
+   "t": "li",
+   "x": "♻Greywater → garden irrigation"
+  },
+  {
+   "t": "li",
+   "x": "♻Pruned branches → soil cover"
+  },
+  {
+   "t": "p",
+   "x": "Nothing is wasted.Everything is regenerated."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_Food-waste.webp"
+  },
+  {
+   "t": "h2",
+   "x": "What We Grow in Our Permaculture Zones"
+  },
+  {
+   "t": "h5",
+   "x": "Our farm is divided into naturally functioning ecosystems:"
+  },
+  {
+   "t": "h4",
+   "x": "Fruit Trees"
+  },
+  {
+   "t": "p",
+   "x": "Mango, guava, apple, pear, plum, pomegranate, citrus, figs, Peach."
+  },
+  {
+   "t": "h4",
+   "x": "Medicinal & Ayurvedic Herbs"
+  },
+  {
+   "t": "p",
+   "x": "Tulsi, aloe vera, brahmi, ashwagandha, lemongrass, moringa, giloy, neem."
+  },
+  {
+   "t": "h4",
+   "x": "Vegetables Grown Sustainably"
+  },
+  {
+   "t": "p",
+   "x": "Seasonal gourds, greens, root vegetables, beans, tomatoes, pumpkin."
+  },
+  {
+   "t": "h4",
+   "x": "Edible Flowers & Aromatics"
+  },
+  {
+   "t": "p",
+   "x": "Marigold, hibiscus, chamomile, lavender, rosemary, mint."
+  },
+  {
+   "t": "h5",
+   "x": "Everything is grown with zero chemicals, zero pesticides, and maximum harmony with nature."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_Harvest-of-fruit.webp"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_vegetables.webp"
+  },
+  {
+   "t": "h2",
+   "x": "Experiences at the Ukroots Permaculture Farm"
+  },
+  {
+   "t": "p",
+   "x": "Guests can immerse themselves in the healing rhythm of the land:"
+  },
+  {
+   "t": "li",
+   "x": "🔆Guided Permaculture Farm Tour: Understand eco-friendly farming methods, soil restoration, composting, and natural systems."
+  },
+  {
+   "t": "li",
+   "x": "🔆Seed-to-Plate Experience: Pick fresh vegetables and fruits that go directly into our Ayurvedic kitchens."
+  },
+  {
+   "t": "li",
+   "x": "🔆Nature Meditation Corners: Quiet spaces under trees designed for mindfulness, journaling, and grounding practices."
+  },
+  {
+   "t": "li",
+   "x": "🔆Nature & Landscape Photography: Capture food forests, butterflies, textures of soil, and vibrant Himalayan growth."
+  },
+  {
+   "t": "li",
+   "x": "🔆Learn Sustainable LivingExplore composting, mulching, companion planting, and eco-habit practices to apply at home."
+  },
+  {
+   "t": "h2",
+   "x": "Farm-to-Fork Wellness at Ukroots"
+  },
+  {
+   "t": "p",
+   "x": "The food we grow is prepared fresh in our kitchen:"
+  },
+  {
+   "t": "li",
+   "x": "✿Herbal infusions"
+  },
+  {
+   "t": "li",
+   "x": "✿Detox meals"
+  },
+  {
+   "t": "li",
+   "x": "✿Seasonal salads"
+  },
+  {
+   "t": "li",
+   "x": "✿Ayurvedic thalis"
+  },
+  {
+   "t": "li",
+   "x": "✿Fruit bowls"
+  },
+  {
+   "t": "li",
+   "x": "✿Natural drinks"
+  },
+  {
+   "t": "p",
+   "x": "This creates a 100% traceable food cycle — grown, harvested, cooked, and served within Ukroots."
+  },
+  {
+   "t": "p",
+   "x": "Your body receives food that is pure, clean, and full of prana (life energy)."
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_freshfood-from-farm.webp"
+  },
+  {
+   "t": "img",
+   "x": "/images/pages/ukroots_Fresh-farm.webp"
+  },
+  {
+   "t": "h2",
+   "x": "Why Permaculture Matters to Ukroots"
+  },
+  {
+   "t": "p",
+   "x": "Permaculture strengthens our identity as a Himalayan wellness destination by:"
+  },
+  {
+   "t": "li",
+   "x": "🌻Supporting sustainability"
+  },
+  {
+   "t": "li",
+   "x": "🌻Providing toxin-free foods"
+  },
+  {
+   "t": "li",
+   "x": "🌻Restoring soil fertility"
+  },
+  {
+   "t": "li",
+   "x": "🌻Increasing biodiversity"
+  },
+  {
+   "t": "li",
+   "x": "🌻Conserving water"
+  },
+  {
+   "t": "li",
+   "x": "🌻Reducing carbon footprint"
+  },
+  {
+   "t": "li",
+   "x": "🌻Enhancing guest wellness"
+  },
+  {
+   "t": "p",
+   "x": "This makes Ukroots a truly eco-conscious retreat — not just in concept, but in daily practice."
+  }
+ ]
+}

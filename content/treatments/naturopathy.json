@@ -1,0 +1,766 @@
+{
+ "slug": "naturopathy",
+ "section": "Treatment",
+ "category": "Naturopathy",
+ "title": "Naturopathy at Ukroots",
+ "tagline": "Heal with Nature • Restore with Elements • Rejuvenate with Balance",
+ "heroImage": "/images/treatment/ukroots_walk-1.webp",
+ "blocks": [
+  {
+   "t": "p",
+   "x": "At Ukroots Ayurveda & Wellness Centre, Naturopathy is not just a therapy —it is a return to nature’s original intelligence.Set in the pure Himalayan environment near Mussoorie, our Naturopathyapproach activates the body's natural self-healing power."
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/ukroots_anti.webp"
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/ukroots_Hydrotherapy-Session.webp"
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/ukroots_Nature-Walk.webp"
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/ukroots_Steam-Bath.webp"
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/ukroots_detor.webp"
+  },
+  {
+   "t": "h2",
+   "x": "Our Naturopathy Philosophy"
+  },
+  {
+   "t": "p",
+   "x": "Naturopathy at Ukroots is gentle, holistic, drugless, and deeply rejuvenating — ideal for those wanting detox, pain relief, emotional balance, disease-prevention, weight management, and long-term wellness."
+  },
+  {
+   "t": "h3",
+   "x": "The Five Elements"
+  },
+  {
+   "t": "h3",
+   "x": "Pure Himalayan herbs"
+  },
+  {
+   "t": "h3",
+   "x": "Scientific detox systems"
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/UKROOTS_Hydrotheraphy-Mud-therapy.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Hydrotheraphy & Mud therapy"
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/UKROOTS_Breathwork-diet-correction-emotional-healing.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Breathwork, diet correction & emotional healing"
+  },
+  {
+   "t": "h2",
+   "x": "Naturopathy Therapies"
+  },
+  {
+   "t": "p",
+   "x": "Scientific detox systems using water, mud, heat, and nature's healing elements."
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/Ukroots_hydrotherapy.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Hydrotherapy (Water- Based Healing)"
+  },
+  {
+   "t": "h3",
+   "x": "Water is a natural healer — it restores the body’s rhythm, stimulates circulation, and flushes accumulated toxins."
+  },
+  {
+   "t": "h3",
+   "x": "Therapies Offered:"
+  },
+  {
+   "t": "li",
+   "x": "Hydro Jacuzzi Therapy – muscle relaxation & deep detox"
+  },
+  {
+   "t": "li",
+   "x": "Hot & Cold Contrast Bath – boosts circulation & lymphatic flow"
+  },
+  {
+   "t": "li",
+   "x": "Steam Bath / Herbal Steam – opens pores & removes toxins"
+  },
+  {
+   "t": "li",
+   "x": "Sauna Therapy – metabolic boost & sweating detox"
+  },
+  {
+   "t": "li",
+   "x": "Hip Bath (Hot / Cold / Neutral) – hormonal balance & digestion boost"
+  },
+  {
+   "t": "li",
+   "x": "Spinal Spray / Spinal Bath – nervous system relaxation"
+  },
+  {
+   "t": "li",
+   "x": "Arm & Foot Bath – local detox & improved blood flow"
+  },
+  {
+   "t": "li",
+   "x": "Jet Bath Therapy – hydro-pressure massage"
+  },
+  {
+   "t": "li",
+   "x": "Colon Hydrotherapy (Advanced Detox) – deep colon cleansing"
+  },
+  {
+   "t": "li",
+   "x": "Wet Pack / Cold Pack – inflammation reduction"
+  },
+  {
+   "t": "li",
+   "x": "Ice Massage – local pain management"
+  },
+  {
+   "t": "h3",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Improves digestion"
+  },
+  {
+   "t": "li",
+   "x": "Relieves pain & inflammation"
+  },
+  {
+   "t": "li",
+   "x": "Promotes circulation"
+  },
+  {
+   "t": "li",
+   "x": "Reduces stress"
+  },
+  {
+   "t": "li",
+   "x": "Supports detox"
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/ukroots_mud-therapy.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Mud Therapy (Full Body & Local Packs)"
+  },
+  {
+   "t": "p",
+   "x": "Made from mineral-rich Himalayan mud, this therapy provides cooling, detoxification, and powerful anti-inflammatory benefits."
+  },
+  {
+   "t": "h3",
+   "x": "Therapies Offered:"
+  },
+  {
+   "t": "li",
+   "x": "Full Body Mud Pack – complete cooling & detox"
+  },
+  {
+   "t": "li",
+   "x": "Facial Mud Pack – acne control & natural glow"
+  },
+  {
+   "t": "li",
+   "x": "Eye Mud Pack – stress relief, insomnia, eye fatigue"
+  },
+  {
+   "t": "li",
+   "x": "Abdominal Mud Pack – digestion, acidity, constipation"
+  },
+  {
+   "t": "li",
+   "x": "Joint Mud Packs – joint pain, swelling, arthritis"
+  },
+  {
+   "t": "li",
+   "x": "Reduces inflammation"
+  },
+  {
+   "t": "li",
+   "x": "Enhances digestion"
+  },
+  {
+   "t": "li",
+   "x": "Improves skin glow"
+  },
+  {
+   "t": "li",
+   "x": "Cools the body & mind"
+  },
+  {
+   "t": "li",
+   "x": "Relieves joint pain"
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/Ukroots_heatcold.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Heat & Cold Therapies"
+  },
+  {
+   "t": "p",
+   "x": "Balancing Vata, easing pain, and enhancing circulation through temperature-based therapies."
+  },
+  {
+   "t": "h3",
+   "x": "Therapies Offered:"
+  },
+  {
+   "t": "li",
+   "x": "Hot fomentation"
+  },
+  {
+   "t": "li",
+   "x": "Steam fomentation"
+  },
+  {
+   "t": "li",
+   "x": "Infrared heat therapy"
+  },
+  {
+   "t": "li",
+   "x": "Cryotherapy (cold therapy)"
+  },
+  {
+   "t": "li",
+   "x": "Ice compress"
+  },
+  {
+   "t": "li",
+   "x": "Hot stone therapy"
+  },
+  {
+   "t": "h3",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Pain relief"
+  },
+  {
+   "t": "li",
+   "x": "Improved mobility"
+  },
+  {
+   "t": "li",
+   "x": "Reduced stiffness"
+  },
+  {
+   "t": "li",
+   "x": "Relaxation of muscles"
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/ukroots_Womens-Physiotherapy.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Manipulative & Physiotherapy Treatment"
+  },
+  {
+   "t": "p",
+   "x": "Drugless pain management meets structural correction."
+  },
+  {
+   "t": "h3",
+   "x": "Therapies Offered:"
+  },
+  {
+   "t": "li",
+   "x": "Manual manipulation"
+  },
+  {
+   "t": "li",
+   "x": "Myodetox therapy"
+  },
+  {
+   "t": "li",
+   "x": "Chiropractic-inspired alignment (if available)"
+  },
+  {
+   "t": "li",
+   "x": "Dry Cupping / Wet Cupping"
+  },
+  {
+   "t": "li",
+   "x": "Acupressure therapy"
+  },
+  {
+   "t": "li",
+   "x": "Trigger-point therapy"
+  },
+  {
+   "t": "li",
+   "x": "Electrotherapy (TENS, IFT, ultrasound)"
+  },
+  {
+   "t": "li",
+   "x": "Orthopedic physiotherapy"
+  },
+  {
+   "t": "h3",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Improves posture"
+  },
+  {
+   "t": "li",
+   "x": "Relieves chronic pain"
+  },
+  {
+   "t": "li",
+   "x": "Corrects muscular imbalance"
+  },
+  {
+   "t": "li",
+   "x": "Enhances mobility"
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/ukroots_Chromotherapy.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Chromotherapy (Color Healing)"
+  },
+  {
+   "t": "p",
+   "x": "Color frequencies influence emotions, energy flow & chakras."
+  },
+  {
+   "t": "h3",
+   "x": "Color Therapy Systems:"
+  },
+  {
+   "t": "li",
+   "x": "Red – energy, circulation, motivation"
+  },
+  {
+   "t": "li",
+   "x": "Blue – cooling, calmness, relaxation"
+  },
+  {
+   "t": "li",
+   "x": "Green – emotional balance & harmony"
+  },
+  {
+   "t": "li",
+   "x": "Yellow – digestion, vitality, mental clarity"
+  },
+  {
+   "t": "h3",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Mood balance"
+  },
+  {
+   "t": "li",
+   "x": "Stress reduction"
+  },
+  {
+   "t": "li",
+   "x": "Chakra alignment"
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/ukroots_himalayanherbs.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Herbal & Nature-Based Therapies"
+  },
+  {
+   "t": "p",
+   "x": "Ancient Himalayan remedies for internal cleansing & rejuvenation."
+  },
+  {
+   "t": "h3",
+   "x": "Therapies Offered:"
+  },
+  {
+   "t": "li",
+   "x": "Herbal compress therapy"
+  },
+  {
+   "t": "li",
+   "x": "Herbal decoction bath"
+  },
+  {
+   "t": "li",
+   "x": "Salt water detox"
+  },
+  {
+   "t": "li",
+   "x": "Himalayan herbal steam"
+  },
+  {
+   "t": "li",
+   "x": "Aroma healing with essential oils"
+  },
+  {
+   "t": "li",
+   "x": "Strengthens immunity"
+  },
+  {
+   "t": "li",
+   "x": "Improves sleep"
+  },
+  {
+   "t": "li",
+   "x": "Clears toxins"
+  },
+  {
+   "t": "li",
+   "x": "Enhances skin & hair health"
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/ukroots_Mind-Body-Healing-Therapies.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Mind-Body Healing Therapies"
+  },
+  {
+   "t": "p",
+   "x": "The core of naturopathy — emotional balance & mental purity."
+  },
+  {
+   "t": "h3",
+   "x": "Therapies Offered:"
+  },
+  {
+   "t": "li",
+   "x": "Breathwork therapy"
+  },
+  {
+   "t": "li",
+   "x": "Guided relaxation"
+  },
+  {
+   "t": "li",
+   "x": "Yoga Nidra"
+  },
+  {
+   "t": "li",
+   "x": "Nature walk meditation"
+  },
+  {
+   "t": "li",
+   "x": "Sound therapy with Tibetan bowls"
+  },
+  {
+   "t": "li",
+   "x": "Forest bathing (Himalayan Shinrin-Yoku)"
+  },
+  {
+   "t": "h3",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Deep relaxation"
+  },
+  {
+   "t": "li",
+   "x": "Stress relief"
+  },
+  {
+   "t": "li",
+   "x": "Better sleep"
+  },
+  {
+   "t": "li",
+   "x": "Emotional detox"
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/ukroots_Beauty-Skin-Naturopathy.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Beauty & Skin Naturopathy"
+  },
+  {
+   "t": "p",
+   "x": "Chemical-free, nature-powered beauty therapies."
+  },
+  {
+   "t": "h3",
+   "x": "Therapies Offered:"
+  },
+  {
+   "t": "li",
+   "x": "Herbal face packs"
+  },
+  {
+   "t": "li",
+   "x": "Mud glow facial"
+  },
+  {
+   "t": "li",
+   "x": "Aloe vera healing"
+  },
+  {
+   "t": "li",
+   "x": "Herbal hair spa"
+  },
+  {
+   "t": "li",
+   "x": "Fruit facial"
+  },
+  {
+   "t": "li",
+   "x": "Detox bath therapy"
+  },
+  {
+   "t": "h3",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Natural glow"
+  },
+  {
+   "t": "li",
+   "x": "Improved skin texture"
+  },
+  {
+   "t": "li",
+   "x": "Reduced acne"
+  },
+  {
+   "t": "li",
+   "x": "Healthier scalp & hair"
+  },
+  {
+   "t": "img",
+   "x": "/images/treatment/ukroots_Naturopathy-Diet-Detox-Programs.webp"
+  },
+  {
+   "t": "h3",
+   "x": "Naturopathy Diet & Detox Programs"
+  },
+  {
+   "t": "p",
+   "x": "Healing begins with natural food, guided by the timeless intelligence of nature.Our naturopathy diet plans are scientifically designed to detoxify the body, improve metabolism, stabilize hormones, and promote long-term wellness."
+  },
+  {
+   "t": "h3",
+   "x": "Therapies Offered:"
+  },
+  {
+   "t": "li",
+   "x": "Sattvic diet plan"
+  },
+  {
+   "t": "li",
+   "x": "Raw food therapy"
+  },
+  {
+   "t": "li",
+   "x": "Fruit fasting"
+  },
+  {
+   "t": "li",
+   "x": "Juice detox program"
+  },
+  {
+   "t": "li",
+   "x": "Intermittent fasting plan"
+  },
+  {
+   "t": "li",
+   "x": "Doctor-guided water fasting"
+  },
+  {
+   "t": "li",
+   "x": "Gut healing diet"
+  },
+  {
+   "t": "li",
+   "x": "Obesity management diet"
+  },
+  {
+   "t": "li",
+   "x": "Diabetes reversal diet"
+  },
+  {
+   "t": "h3",
+   "x": "Benefits:"
+  },
+  {
+   "t": "li",
+   "x": "Better digestion"
+  },
+  {
+   "t": "li",
+   "x": "Weight loss"
+  },
+  {
+   "t": "li",
+   "x": "Balanced hormones"
+  },
+  {
+   "t": "li",
+   "x": "Stabilized blood sugar"
+  },
+  {
+   "t": "li",
+   "x": "Improved energy"
+  },
+  {
+   "t": "h2",
+   "x": "UKROOTS Signature Naturopathy Rituals"
+  },
+  {
+   "t": "p",
+   "x": "Curated therapy combinations for specific wellness goals."
+  },
+  {
+   "t": "h4",
+   "x": "Himalayan Detox Ritual"
+  },
+  {
+   "t": "p",
+   "x": "Mud therapy + Hydro bath + Herbal steam."
+  },
+  {
+   "t": "h3",
+   "x": "Stress Relief Package"
+  },
+  {
+   "t": "p",
+   "x": "Spinal bath + Aroma healing + Yoga bath"
+  },
+  {
+   "t": "h4",
+   "x": "Pain Management Protocol"
+  },
+  {
+   "t": "p",
+   "x": "Cupping + Heat therapy + Physiotherapy"
+  },
+  {
+   "t": "h4",
+   "x": "Weight Loss & Inch Loss Program"
+  },
+  {
+   "t": "p",
+   "x": "Udvartanam + Diet plan + Hydro bath"
+  },
+  {
+   "t": "h4",
+   "x": "Skin Glow Ritual"
+  },
+  {
+   "t": "p",
+   "x": "Mud facial + Herbal steam + Detox water"
+  },
+  {
+   "t": "h4",
+   "x": "Hypertension Management Protocol"
+  },
+  {
+   "t": "p",
+   "x": "Breath therapy + Hydro bath + Nature walk meditation"
+  },
+  {
+   "t": "h4",
+   "x": "Diabetes Reversal Protocol"
+  },
+  {
+   "t": "p",
+   "x": "Naturopathy diet + Hydrotherapy + Yoga therapy"
+  },
+  {
+   "t": "h2",
+   "x": "Why Choose Naturopathy at Ukroots?"
+  },
+  {
+   "t": "p",
+   "x": "Himalayan purity enhances natural healing"
+  },
+  {
+   "t": "p",
+   "x": "No side effects — 100% natural, drugless therapies"
+  },
+  {
+   "t": "p",
+   "x": "Integrated approach with Ayurveda, Yoga & Physiotherapy"
+  },
+  {
+   "t": "p",
+   "x": "Custom-designed detox & diet plans"
+  },
+  {
+   "t": "p",
+   "x": "Ideal for chronic conditions, lifestyle diseases & stress"
+  },
+  {
+   "t": "p",
+   "x": "Tranquil nature environment supports deep healing"
+  },
+  {
+   "t": "p",
+   "x": "Naturopathy at Ukroots is about resetting your system, not just managing symptoms."
+  },
+  {
+   "t": "h2",
+   "x": "Frequently Asked Questions"
+  },
+  {
+   "t": "p",
+   "x": "Everything you need to know about our Naturopathy programs"
+  },
+  {
+   "t": "faq",
+   "q": "Is naturopathy safe for all ages?",
+   "a": "Yes, therapies are customized for kids, adults, and seniors."
+  },
+  {
+   "t": "faq",
+   "q": "Can naturopathy help with diabetes, thyroid, or PCOD?",
+   "a": "Absolutely — our diet + hydro + yoga protocols support hormonal and metabolic balance"
+  },
+  {
+   "t": "faq",
+   "q": "Are naturopathy therapies painful?",
+   "a": "No, naturopathy is gentle, natural, and non-invasive."
+  },
+  {
+   "t": "faq",
+   "q": "How many days do I need for noticeable results?",
+   "a": "3 days for relaxation, 7–14 days for detox, 21–28 days for deep healing"
+  }
+ ]
+}
