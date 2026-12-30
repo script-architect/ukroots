@@ -9,6 +9,8 @@ const EXTRA = {
   "/treatment/yoga": "/images/treatment/ukroots_-Himalayan-Outdoor-Yoga.webp",
   "/meditation": "/images/home/everyday-ayurveda.webp",
   "/blog": "/images/blogs/Evening_at_Mussoorie.jpg",
+  "/a-frame": "/images/pages/ukroots_A-Frame-Cottages.webp",
+  "/ukroots-winterline": "/images/home/winterline-valley.webp",
   "/villa": "/images/home/luxury-stay.jpg",
   "/facilities": "/images/pages/ukroots_Indoor-Pool-with-Temperature-Control.webp",
   "/organic-farm": "/images/pages/ukroots_Harvest-of-fruit.webp",

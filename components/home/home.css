@@ -76,17 +76,7 @@
 .ask__call { display: inline-flex; align-items: center; gap: 9px; min-height: 48px; font-weight: 500; }
 
 /* ---------- dusk and fire ---------- */
-.dusk { color: #fff; background: #2b2c44; position: relative; }
-.dusk__stage { position: relative; height: 100svh; min-height: 600px; overflow: hidden; }
-.dusk__sky, .dusk__sky b, .dusk__sky u { position: absolute; inset: 0; }
-.dusk__sky { background: linear-gradient(#25263d 0%, #4c426a 28%, #a7616a 48%, #dd8a58 57%, #efc07c 62%, #7a5f74 63.4%, #4c4a66 80%); }
-.dusk__sky b { background: linear-gradient(#f3cf9f, #f4b878 45%, #e98d57 75%); opacity: 0; }
-.dusk__sky s { position: absolute; left: 68%; top: 60%; width: clamp(90px, 11vw, 170px); aspect-ratio: 1; border-radius: 50%; background: #ffe2a6; opacity: 0; }
-.dusk__sky u { bottom: 52%; background-image: radial-gradient(1.6px 1.6px at 12% 22%, #fff, transparent), radial-gradient(1.2px 1.2px at 27% 62%, #fff, transparent), radial-gradient(1.8px 1.8px at 38% 16%, #ffe9c4, transparent), radial-gradient(1.1px 1.1px at 52% 44%, #fff, transparent), radial-gradient(1.5px 1.5px at 66% 20%, #fff, transparent), radial-gradient(1.2px 1.2px at 78% 58%, #fff, transparent), radial-gradient(1.8px 1.8px at 91% 30%, #ffe9c4, transparent); background-size: 330px 210px; }
-.dusk__sky i { position: absolute; inset: 62.4% 0 auto; height: 3px; background: linear-gradient(90deg, transparent, #ffe6b0 12%, #fff6dc 50%, #ffe6b0 88%, transparent); box-shadow: 0 0 34px 8px rgba(255, 214, 140, .55); }
-.dusk__text { position: relative; z-index: 2; max-width: 860px; margin: 0 auto; padding: clamp(100px, 17svh, 170px) 24px 0; text-align: center; }
-.dusk__text h2, .fire h2 { color: #fff; } .dusk__text p { max-width: 36em; margin: 22px auto 28px; font-size: 1.14rem; }
-.dusk__hills { position: absolute; inset: auto 0 -1px; width: 100%; height: 38%; } .dusk .r1 { fill: #57496a; } .dusk .r2 { fill: #39364f; } .dusk .r3 { fill: var(--bg-dark); }
+.dusk { background: #f3cf9f; position: relative; } .fire h2 { color: #fff; }
 .fire { position: relative; background: var(--bg-dark); color: #e9e7df; padding: clamp(60px, 7vw, 110px) 0 clamp(110px, 14vw, 210px); }
 .fire__in { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(36px, 7vw, 110px); align-items: center; }
 .fire p { font-size: 1.14rem; margin: 24px 0 30px; max-width: 32em; }
@@ -141,7 +131,7 @@
 }
 @media (max-width: 860px) {
     .open { --hill: 44svh; }
-    .hills svg:not(.hills__home) { width: 230%; } .dusk__hills { width: 230%; left: 0; right: auto; } .day__hills { width: 640%; height: 22%; }
+    .hills svg:not(.hills__home) { width: 230%; } .day__hills { width: 640%; height: 22%; }
     .open__word { font-size: 20.4vw; top: 38svh; }
     /* the line of text sits right under the name; the buttons keep their place at the bottom */
     .open__foot { top: 0; justify-content: flex-end; pointer-events: none; } .open__foot > div { pointer-events: auto; }
@@ -185,7 +175,7 @@
     .room__pic img, .hour__pic img { transition: transform 1.4s var(--ease); } .room__pic:hover img, .hour__pic:hover img { transform: scale(1.04); }
 
     @supports (animation-timeline: view()) and (animation-range: contain 0% contain 100%) {
-        .home :is(.open__win, .open__say *, .open__copy, .room__pic, .room__text > *, .dusk__stage *, .fan__pic, .tale__pic, .areamap .pin, .fire__pic > div, .cta) { animation-timing-function: linear; animation-fill-mode: both; animation-duration: auto; }
+        .home :is(.open__win, .open__say *, .open__copy, .room__pic, .room__text > *, .dusk__stage, .dusk__stage .wstage__text > *, .fan__pic, .tale__pic, .areamap .pin, .fire__pic > div, .cta) { animation-timing-function: linear; animation-fill-mode: both; animation-duration: auto; }
 
         /* 1. the view closes back into an arched window */
         .open { height: 230svh; view-timeline: --open; view-timeline-inset: 0px; }
@@ -222,15 +212,10 @@
         }
 
         /* 4. dusk */
-        .dusk { height: 260svh; view-timeline: --dusk; view-timeline-inset: 0px; }
-        .dusk__stage { position: sticky; top: 0; }
-        .dusk__stage * { animation-timeline: --dusk; }
-        .dusk__sky b { animation-name: fade-out; animation-range: contain 0% contain 45%; }
-        .dusk__sky s { animation-name: sunset; animation-range: contain 0% contain 42%; }
-        .dusk__sky i { animation-name: draw; animation-range: contain 38% contain 66%; }
-        .dusk__sky u { animation-name: fade-in; animation-range: contain 55% contain 85%; }
-        .dusk__text > * { animation-name: lift; animation-range: contain 34% contain 50%; } .dusk__text > :nth-child(2) { animation-range: contain 42% contain 58%; } .dusk__text > :nth-child(3) { animation-range: contain 50% contain 66%; }
-        .dusk .r1, .dusk .r2 { animation-name: ridge-up; animation-range: entry 0% contain 60%; --lift: 90px; } .dusk .r2 { --lift: 50px; }
+        .dusk { height: 150svh; view-timeline: --dusk; view-timeline-inset: 0px; }
+        .dusk .dusk__stage { position: sticky; top: 0; animation-name: evening; animation-timeline: --dusk; animation-range: entry 25% contain 8%; }
+        .dusk__stage .wstage__text > * { animation-name: lift; animation-timeline: --dusk; animation-range: entry 55% entry 90%; } .dusk__stage .wstage__text > :nth-child(2) { animation-range: entry 62% entry 97%; } .dusk__stage .wstage__text > :nth-child(3) { animation-range: entry 69% contain 6%; }
+        @media (max-height: 540px) { .dusk { height: auto; } .dusk .dusk__stage { position: relative; } }
         .fire__pic > div { animation-name: arch-grow; animation-timeline: view(0px); animation-range: entry 10% cover 45%; }
 
         /* 5. pictures open like windows */
@@ -259,23 +244,6 @@
     .day__stops [aria-current] { flex: 0 0 auto; padding: 0 4px; } .day__stops [aria-current] span { width: auto; height: auto; padding: 5px 13px; font-size: 14px; font-weight: 600; line-height: 1.4; color: #fff; background: var(--bg-dark); animation: pop .4s var(--ease); }
     .day .hour__time { display: none; }
 }
-/* phones: dusk moves fast. The words arrive with the section, and the valley lights come on below */
-@media (max-width: 860px) {
-    .dusk__stage::after { content: ""; position: absolute; z-index: 1; inset: 74% 0 9%; pointer-events: none; background-image: radial-gradient(1.7px 1.7px at 14% 30%, #ffd38a, transparent), radial-gradient(1.3px 1.3px at 29% 64%, #ffe9c4, transparent), radial-gradient(2px 2px at 41% 40%, #ffb45e, transparent), radial-gradient(1.4px 1.4px at 57% 76%, #ffd38a, transparent), radial-gradient(1.8px 1.8px at 71% 34%, #ffe9c4, transparent), radial-gradient(1.3px 1.3px at 86% 60%, #ffb45e, transparent), radial-gradient(1.5px 1.5px at 94% 22%, #ffd38a, transparent); background-size: 118px 62px; mask-image: radial-gradient(ellipse at 50% 60%, #000 30%, transparent 72%); }
-}
-@media (max-width: 860px) and (prefers-reduced-motion: no-preference) {
-    .dusk__stage::after { animation: lamp 2.4s ease-in-out infinite alternate; }
-    @supports (animation-timeline: view()) and (animation-range: contain 0% contain 100%) {
-        .dusk { height: 145svh; }
-        .dusk__stage::before { content: ""; position: absolute; z-index: 1; inset: 0 0 auto; height: 15svh; background: linear-gradient(#f3cf9f, transparent); animation: fade-out linear both; animation-timeline: --dusk; animation-range: entry 80% contain 25%; }
-        .dusk__sky b { animation-range: entry 15% entry 75%; }
-        .dusk__sky s { animation-range: entry 20% contain 25%; }
-        .dusk__sky i { animation-range: entry 60% contain 25%; }
-        .dusk__sky u { animation-range: entry 80% contain 50%; }
-        .dusk__text > * { animation-range: entry 35% entry 70%; } .dusk__text > :nth-child(2) { animation-range: entry 45% entry 82%; } .dusk__text > :nth-child(3) { animation-range: entry 55% entry 95%; }
-        .dusk .r1, .dusk .r2 { animation-range: entry 0% contain 20%; }
-    }
-}
 /* phones: the arch closes above the words instead of beside them */
 @media (max-width: 860px) and (prefers-reduced-motion: no-preference) {
     @supports (animation-timeline: view()) and (animation-range: contain 0% contain 100%) {
@@ -289,6 +257,7 @@
 @keyframes arch-open { from { clip-path: inset(24% 36% 0 36% round 40vw 40vw 0 0); } to { clip-path: inset(0 0 0 0 round 0 0 0 0); } }
 @keyframes arch-close { from { clip-path: inset(0 0 0 0 round 0 0 0 0); } to { clip-path: inset(16% 6% 0 58% round 22vw 22vw 0 0); } }
 @keyframes arch-close-sm { from { clip-path: inset(0 0 0 0 round 0 0 0 0); } to { clip-path: inset(84px 17% 56% 17% round 40vw 40vw 0 0); } }
+@keyframes evening { from { clip-path: inset(7% 9% 0 9% round 42vw 42vw 0 0); } to { clip-path: inset(0 0 0 0 round 0 0 0 0); } }
 @keyframes glow { from { transform: translateX(-24%); opacity: .7; } to { transform: translateX(24%) translateY(5%); } }
 @keyframes pic-up { to { transform: translateY(-19%); } }
 @keyframes arch-grow { from { clip-path: inset(45% 30% 0 30% round 400px 400px 0 0); } to { clip-path: inset(0 0 0 0 round 400px 400px 0 0); } }
@@ -312,8 +281,4 @@
 @keyframes sky { 0% { background-color: #f8d5bd; } 25% { background-color: #faf4e8; } 60% { background-color: #f7eed8; } 100% { background-color: #f3cf9f; } }
 @keyframes sun-x { 0% { transform: translateX(52cqi); } 45% { transform: translateX(34cqi); } 100% { transform: translateX(68cqi); } }
 @keyframes sun-y { 0% { transform: translateY(58svh); background: #f3a06c; } 25% { transform: translateY(20svh); } 50% { transform: translateY(6svh); background: #f9d98f; } 75% { transform: translateY(16svh); } 100% { transform: translateY(44svh); background: #ffe2a6; } }
-@keyframes sunset { from { opacity: 1; transform: translateY(-16svh); } 80% { opacity: 1; } to { opacity: 0; transform: translateY(26svh); } }
-@keyframes fade-out { from { opacity: 1; } to { opacity: 0; } }
-@keyframes fade-in { from { opacity: 0; } }
-@keyframes draw { from { transform: scaleX(0); } }
 @keyframes spark { 0% { opacity: 0; transform: none; } 12% { opacity: 1; } 100% { opacity: 0; transform: translate(26px, -330px) scale(.3); } }

@@ -192,9 +192,6 @@
 .st--intro { padding-bottom: 0; }
 .st--intro .say__lead { max-width: 30em; font-size: clamp(1.5rem, 2.6vw, 2.2rem); margin: 0; }
 .fit--flip .fit__pic { order: 2; border-radius: 300px 0 0 300px; margin-left: 0; margin-right: max(-24px, calc((var(--container) - 100vw) / 2 - 24px)); }
-.winterline--hero { min-height: min(820px, 90vh); }
-.winterline--hero .crumbs { margin-bottom: 26px; }
-.winterline--hero h1 { color: #fff; font-size: clamp(2.6rem, 6.4vw, 5.4rem); }
 
 /* columns */
 .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 40px clamp(28px, 4vw, 60px); }
@@ -376,3 +373,6 @@
     .bars i b { font-size: 1.1rem; } .tabs fieldset { gap: 0 22px; } .tabs label span { font-size: 1.1rem; }
 }
 @media (prefers-reduced-motion: reduce) { .st *, .thero *, .shero * { animation: none !important; } .art-out { display: none; } }
+
+/* winterline page */
+.wstage.wstage--page { height: min(860px, 92svh); } .wstage--page .crumbs { justify-content: center; margin-bottom: 14px; }

@@ -16,6 +16,7 @@ import { INTERNAL, LAYOUTS } from "@/data/storyLayouts";
 import BodyMap from "./BodyMap";
 import { AreaMap, Flow, ForestLayers, Loop, Months, Units, WinterlineDiagram } from "./Diagrams";
 import { Columns, keep, Head, Icon, IconList, More, Mosaic, PhotoRow, Rows, Section, Statement, Tabs, Tiles, Trail } from "./Blocks";
+import WinterFilm from "@/components/WinterFilm";
 
 const HUBS = {
   Facilities: { label: "Facilities", href: "/facilities" }, "Organic Farm": { label: "Organic Farm", href: "/organic-farm" }, Accommodation: { label: "Accommodation", href: "/accommodations" },
@@ -60,13 +61,9 @@ function TrioHero({ trail, title, tag, pics, name }) {
 
 function WinterHero({ trail, title, tag }) {
   return (
-    <section className="winterline winterline--hero">
-      <div className="winterline__sky" aria-hidden="true"><i /></div>
-      <div className="winterline__text"><Crumbs trail={trail} /><h1 className="h-display">{title}</h1><p>{tag}</p><a className="btn btn--light" target="_blank" rel="noopener noreferrer" href={waLink("Hello Ukroots! I'd like to visit during the winterline season.")}><WhatsApp /> Plan a winterline evening</a></div>
-      <svg viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
-        <path className="r1" d="M0 170 120 120l90 34 160-84 130 72 100-30 150 60 140-92 130 66 120-40 130 52 170-46v210H0Z" /><path className="r2" d="M0 220 150 170l130 40 150-72 170 70 120-34 160 48 150-70 140 58 130-30 140 24v116H0Z" /><path className="r3" d="M0 270 180 226l150 34 190-52 160 48 170-30 170 38 180-50 240 44v62H0Z" />
-      </svg>
-    </section>
+    <WinterFilm className="wstage--page" first>
+      <Crumbs trail={trail} /><h1 className="h-display">{title}</h1><p>{tag}</p><a className="btn btn--light" target="_blank" rel="noopener noreferrer" href={waLink("Hello Ukroots! I'd like to visit during the winterline season.")}><WhatsApp /> Plan a winterline evening</a>
+    </WinterFilm>
   );
 }
 
@@ -147,7 +144,7 @@ export default function StoryView({ page }) {
   const intro = sections.find((s) => !s.heading);
   const main = sections.filter((s) => s.heading && !(L.skip && L.skip.test(s.heading)));
   const all = sections.flatMap((s) => [...s.media, ...s.items.map((i) => i.image).filter(Boolean)]);
-  const pics = [...new Set([page.heroImage, ...all])].slice(0, 3);
+  const pics = [...new Set([L.image || page.heroImage, ...all])].slice(0, 3);
   const hero = L.hero || "trio";
   const find = (map, h) => Object.entries(map || {}).find(([k]) => h.toLowerCase().includes(k))?.[1];
   const faqs = buildFaqs(page, []);

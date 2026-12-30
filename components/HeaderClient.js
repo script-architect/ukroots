@@ -113,7 +113,7 @@ export default function HeaderClient({ info, items }) {
                         <div className="nook__row">
                           {item.subItems.map((s, k) => (
                             <Link key={s.label} href={s.href} prefetch={false} onClick={done} style={{ "--i": k }} aria-current={path === s.href ? "page" : undefined}>
-                              <span className="nook__pic">{warm && s.photo && <Image src={s.photo} alt="" fill sizes="200px" />}</span>
+                              <span className={`nook__pic${s.href === "/a-frame" ? " nook__pic--a" : ""}`}>{warm && s.photo && <Image src={s.photo} alt="" fill sizes="200px" />}</span>
                               <b>{s.label}</b>
                             </Link>
                           ))}

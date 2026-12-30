@@ -33,12 +33,42 @@ export const PHOTOS = {
   "kanatal-a-hidden-jewel-in-uttarakhands-highlands": P + "kantal.webp",
 };
 
-// These files are named after paid stock libraries, so they are not shown until a licence is confirmed.
+// Photos shown in place of the ones named in the content files; null leaves the picture out.
+// The first group is named after paid stock libraries, so it is not shown until a licence is confirmed.
 export const SWAPS = {
-  "/images/blogs/istockphoto-1294027366-612x612-1.jpg": "/images/blogs/tehri.jpg",
-  "/images/blogs/istockphoto-1419315583-612x612-2.jpg": "/images/blogs/tehri-lake-5291629.webp",
+  "/images/blogs/istockphoto-1294027366-612x612-1.jpg": null,
+  "/images/blogs/istockphoto-1419315583-612x612-2.jpg": "/images/blogs/1f66d9c2-92dd-4377-9378-e514fe56163b-1.jpg",
   "/images/pages/istockphoto-1419315583-612x612-1.jpg": "/images/blogs/pexels-denitsa-kireva-2915302-14594595-1-scaled.jpg",
   "/images/pages/istockphoto-1352393880-612x612-2.jpg": "/images/home/winterline.webp",
   "/images/pages/360_F_237766368_bMxIYvs7cP1EYMRXZJAGHh49NtiqftM7.jpg": "/images/blogs/Evening_at_Mussoorie.jpg",
   "/images/pages/m9qxw4at6mmzjm4dgbsr7pg48ym7_1573730546_shutterstock_1212421465.jpg.avif": "/images/pages/kantal.webp",
+  // Larger copy, or a larger photo of the same subject
+  "/images/treatment/ukroots_Sunset-Winterline-Yoga.webp": S + "sunset-yoga-silhouette.webp",
+  "/images/treatment/ukroots_Sunrise-Sunset-Meditation.webp": S + "mountain-sunrise-meditation.webp",
+  "/images/treatment/ukroots_wintersunset.webp": P + "ukroots_-Phenomenon-at-Sunset.webp",
+  "/images/treatment/ukroots_Yoga-Nidra.webp": T + "ukroots_Multisensory-Healing-Experience-e1764401222228.webp",
+  "/images/treatment/ukroots_gentlerestore.webp": T + "ukroots_balanced_approach.webp",
+  "/images/treatment/ukroots_Himalayan-Yoga-Journey-rf6aoaosbqdp5ontt3dk5pvxc5oayz1dha6hv1vhqg.webp": "/images/home/mountain-yoga.webp",
+  "/images/pages/ukroots_Mountain-view.webp": P + "ukroot_mountainview.webp",
+  "/images/pages/ukroots_bgwinterline.webp": "/images/home/winterline.webp",
+  "/images/pages/ukroots_farm-overview.webp": P + "ukroots_Permaculturer-farm.webp",
+  "/images/pages/tehridam.webp": "/images/blogs/pexels-denitsa-kireva-2915302-14594595-1-scaled.jpg",
+  "/images/pages/ukroots_-Villa-Exterior-with-Himalayan-Backdrop-rfoyf7bmtyyfk5n2madhj8vx6z7gani0zk1t6lmz60.webp": P + "ukroots_-Villa-Exterior-with-Himalayan-Backdrop.webp",
+  "/images/pages/ukroots_Valley-View-Deck-at-Sunset-rfoyf89h0szpvrlpgss43qndsd2ticlrbopanvlkzs.webp": P + "ukroots_Sunset-from-Viewing-Deck.webp",
+  "/images/pages/ukroots_Valley-View-Deck-at-Sunset-rfoyf89i8nrasvr0dlmlf5qq8xm599upb91pruacgk.webp": P + "ukroots_Sunset-from-Viewing-Deck.webp",
+  "/images/pages/ukroots_Interior-Living-Space-rfoyf5fygavuwxpsx9k8e9d007gpv9akbaqu81prig.webp": "/images/home/eco-cottages.webp",
+  "/images/blogs/5e6f6b7a29072-Tehri-Lake-Festival-Package-Tour-1-1.webp": "/images/blogs/tehri.jpg",
+  "/images/blogs/332110.jpg": P + "475252547_649524000736254_8362458584919980402_n.jpg",
+  "/images/blogs/newtehri3.jpg": null,
+  "/images/blogs/images-1.jpeg": P + "kanatal-jangalsafari.jpg",
+  // These showed something other than what the text beside them describes
+  "/images/pages/photo-1542314831-068cd1dbfeeb": "/images/accommodation/village-cottages.jpg",
+  "/images/pages/photo-1571896349842-33c89424de2d": "/images/accommodation/wellness-eco-cottages.webp",
+  "/images/pages/photo-1566073771259-6a8506099945": "/images/accommodation/retreat-stays.webp",
+  "/images/pages/buddhatemple.webp": "/images/blogs/FRI-dehradun.webp",
+  "/images/pages/ukroots_surkunda.webp": P + "ukroots_-Architectural-Style.webp",
+  // These carry another company's watermark
+  "/images/blogs/maxresdefault.jpg": null,
+  "/images/blogs/tehri-lake-5291629.webp": null,
+  "/images/blogs/1701162.jpg": null,
 };
