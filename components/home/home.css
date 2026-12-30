@@ -212,9 +212,14 @@
         }
 
         /* 4. dusk */
-        .dusk { height: 150svh; view-timeline: --dusk; view-timeline-inset: 0px; }
-        .dusk .dusk__stage { position: sticky; top: 0; animation-name: evening; animation-timeline: --dusk; animation-range: entry 25% contain 8%; }
-        .dusk__stage .wstage__text > * { animation-name: lift; animation-timeline: --dusk; animation-range: entry 55% entry 90%; } .dusk__stage .wstage__text > :nth-child(2) { animation-range: entry 62% entry 97%; } .dusk__stage .wstage__text > :nth-child(3) { animation-range: entry 69% contain 6%; }
+        .dusk { height: 220svh; view-timeline: --dusk; view-timeline-inset: 0px; }
+        .dusk .dusk__stage { position: sticky; top: 0; animation-name: evening; animation-timeline: --dusk; animation-range: entry 25% contain 6%; }
+        /* walking out between the pines: they part, the line spreads across the sky, the valley lights up, then the words */
+        .dusk .wf { animation: closer linear both; animation-timeline: --dusk; animation-range: entry 60% contain 100%; }
+        .dusk .wpine { animation: sway 6s ease-in-out infinite alternate, part linear both; animation-timeline: auto, --dusk; animation-range: normal, contain 0% contain 62%; }
+        .dusk .wf i { animation: breathe 5s ease-in-out infinite alternate, spread linear both; animation-timeline: auto, --dusk; animation-range: normal, contain 4% contain 55%; }
+        .dusk .wlights b { animation: twinkle calc(2.6s + var(--n) * .23s) ease-in-out infinite alternate, lit linear both; animation-timeline: auto, --dusk; animation-range: normal, contain calc(18% + var(--n) * 4%) contain calc(24% + var(--n) * 4%); }
+        .dusk__stage .wstage__text > * { animation-name: lift; animation-timeline: --dusk; animation-range: contain 26% contain 48%; } .dusk__stage .wstage__text > :nth-child(2) { animation-range: contain 34% contain 56%; } .dusk__stage .wstage__text > :nth-child(3) { animation-range: contain 42% contain 62%; }
         @media (max-height: 540px) { .dusk { height: auto; } .dusk .dusk__stage { position: relative; } }
         .fire__pic > div { animation-name: arch-grow; animation-timeline: view(0px); animation-range: entry 10% cover 45%; }
 
