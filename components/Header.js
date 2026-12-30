@@ -1,5 +1,5 @@
 import { siteInfo, navigationItems } from "@/data/siteLayoutData";
-import { SITE } from "@/lib/site";
+import { SITE, waLink } from "@/lib/site";
 import { getPage } from "@/lib/content";
 import HeaderClient from "./HeaderClient";
 import "./header.css";
@@ -26,5 +26,5 @@ export default function Header() {
     columns: n.columns?.map((c) => ({ ...c, photo: photo(c.href) })),
     subItems: n.subItems?.map((s) => ({ ...s, photo: photo(s.href) })),
   }));
-  return <HeaderClient info={{ ...siteInfo, phone: SITE.phone, address: siteInfo.locationText }} items={items} />;
+  return <HeaderClient info={{ ...siteInfo, phone: SITE.phone, address: siteInfo.locationText, chatHref: waLink("Hello Ukroots! I'd like to plan a stay.") }} items={items} />;
 }

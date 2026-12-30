@@ -17,7 +17,7 @@ export default function Day({ day }) {
           <header className="day__intro"><h2>{day.title}</h2><p>{day.lead}</p><span className="day__hint"><ArrowDown size={18} /> {day.hint}</span></header>
           {day.hours.map((h, i) => (
             <article className={`hour hour--${i + 1}`} key={h.time}>
-              <div className="hour__pic"><Pic src={h.image} alt={h.alt} sizes="(max-width: 860px) 84vw, 44vw" /></div>
+              <div className="hour__pic"><Pic src={h.image} alt={h.alt} sizes="(max-width: 860px) 160vw, 44vw" /></div>
               <div className="hour__text">
                 <span className="hour__time">{h.time}</span>
                 <h3>{h.title}</h3>

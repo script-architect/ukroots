@@ -1,62 +1,42 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import { clamp, ease, follow } from "@/lib/follow";
 
-const PHONE = "(max-width: 860px) and (min-height: 560px) and (prefers-reduced-motion: no-preference)";
+const PHONE = "(max-width: 860px) and (min-height: 440px) and (prefers-reduced-motion: no-preference)";
 
 /**
- * Phones: scrolling down carries the day along, one card at a time. The movement itself is CSS;
- * this adds the row of stops (tap to jump), sideways swipes, and the movement for browsers
- * without scroll-driven animations.
+ * Phones: one window on the day. It stays still while scrolling changes the view in it, each photo rising
+ * over the last, and the words below change with it. Also draws the row of stops (tap to jump).
  */
 export default function DayRide({ stops }) {
   const ref = useRef(null);
   const [at, setAt] = useState(0);
   const last = stops.length - 1;
 
-  const where = () => {
-    const day = ref.current.closest(".day");
-    const top = day.getBoundingClientRect().top;
-    const run = day.offsetHeight - innerHeight;
-    return { top, run, pos: Math.min(1, Math.max(0, -top / run)) * last };
-  };
   const go = (i) => {
-    const { top, run } = where();
-    scrollTo({ top: scrollY + top + (run * Math.min(last, Math.max(0, i))) / last, behavior: "smooth" });
+    const day = ref.current.closest(".day");
+    scrollTo({ top: scrollY + day.getBoundingClientRect().top + ((day.offsetHeight - innerHeight) * i) / last, behavior: "smooth" });
   };
 
   useEffect(() => {
     const phone = matchMedia(PHONE);
-    const stage = ref.current.parentElement;
-    const strip = stage.querySelector(".day__strip");
-    const manual = !CSS.supports("(animation-timeline: view()) and (animation-range: contain 0% contain 100%)");
-    const onScroll = () => {
-      if (!phone.matches) { if (manual) strip.style.transform = ""; return; }
-      const { pos } = where();
+    const day = ref.current.closest(".day");
+    const cards = [...day.querySelector(".day__strip").children];
+    const stop = follow(day, () => {
+      if (!phone.matches) { cards.forEach((c) => { c.removeAttribute("style"); c.removeAttribute("data-on"); }); return; }
+      const pos = clamp(-day.getBoundingClientRect().top / (day.offsetHeight - innerHeight)) * last;
       setAt(Math.round(pos));
-      if (!manual) return;
-      const k = Math.floor(pos);
-      const slide = k + Math.min(1, Math.max(0, (pos - k - 0.27) / 0.46));
-      strip.style.transform = `translateX(calc(var(--step) * ${-slide}))`;
-    };
-    let from = null;
-    const down = (e) => { from = [e.touches[0].clientX, e.touches[0].clientY]; };
-    const up = (e) => {
-      if (!from || !phone.matches) return;
-      const dx = e.changedTouches[0].clientX - from[0];
-      const dy = e.changedTouches[0].clientY - from[1];
-      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.8) go(Math.round(where().pos) + (dx < 0 ? 1 : -1));
-    };
-    onScroll();
-    addEventListener("scroll", onScroll, { passive: true });
-    addEventListener("resize", onScroll);
-    stage.addEventListener("touchstart", down, { passive: true });
-    stage.addEventListener("touchend", up, { passive: true });
-    return () => {
-      removeEventListener("scroll", onScroll);
-      removeEventListener("resize", onScroll);
-      stage.removeEventListener("touchstart", down);
-      stage.removeEventListener("touchend", up);
-    };
+      cards.forEach((card, i) => {
+        // each stop is held for a while, then the next view rises
+        card.style.setProperty("--rise", i ? ease(clamp((pos - i + 0.72) / 0.5)).toFixed(3) : 1);
+        card.style.setProperty("--words", Math.min(i ? clamp((pos - i + 0.45) / 0.22) : 1, i < last ? clamp((i + 0.5 - pos) / 0.22) : 1).toFixed(3));
+        card.toggleAttribute("data-on", Math.round(pos) === i);
+      });
+    });
+    // reaching a hidden card with the keyboard brings it into view
+    const focus = (e) => { const i = cards.findIndex((c) => c.contains(e.target)); if (phone.matches && i >= 0 && !cards[i].hasAttribute("data-on")) go(i); };
+    day.addEventListener("focusin", focus);
+    return () => { stop(); day.removeEventListener("focusin", focus); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 

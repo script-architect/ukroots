@@ -1,17 +1,26 @@
 import Link from "next/link";
-import Pic from "@/components/Pic";
+import { getImageProps } from "next/image";
 import HeroVideo from "@/components/HeroVideo";
 import Hills from "./Hills";
+import Mist from "./Mist";
+
+const photo = (src, width, height) => getImageProps({ src, alt: "", width, height, sizes: "100vw", quality: 60, loading: "eager", fetchPriority: "high" }).props;
 
 /** First screen: the view opens from an arched window, then closes back into one as you scroll. */
 export default function Opening({ hero, stay }) {
+  const wide = photo(hero.bgImage, 2400, 1600);
+  const tall = photo(hero.bgImageTall, 1000, 1600);
   return (
     <section className="open">
       <div className="open__stage">
         <div className="open__win">
           <div className="open__pic">
-            <Pic src={hero.bgImage} alt="" sizes="100vw" preload fetchPriority="high" quality={60} />
+            <picture>
+              <source media="(orientation: portrait)" srcSet={tall.srcSet} sizes="100vw" />
+              <img {...wide} alt="" className="open__still" />
+            </picture>
             <HeroVideo src={hero.videos} />
+            <Mist />
           </div>
           <h1 className="open__word">
             <span className="sr-only">Ukroots, an eco-boutique Himalayan wellness retreat in Mussoorie</span>

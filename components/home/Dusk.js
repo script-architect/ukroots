@@ -2,18 +2,20 @@ import Link from "next/link";
 import Pic from "@/components/Pic";
 import Ridge from "@/components/Ridge";
 import WinterFilm from "@/components/WinterFilm";
+import Evening, { EveningSky } from "./Evening";
+import "./evening.css";
 
 /** Evening: the sun goes down, the winterline glows, the fire is lit. */
 export default function Dusk({ fire }) {
   return (
     <>
-      <section className="dusk">
-        <WinterFilm className="dusk__stage">
+      <Evening>
+        <WinterFilm sky={<EveningSky />}>
           <h2>Then the winterline appears</h2>
           <p>From October to January, just after sunset, a second horizon glows above the Doon Valley. It is seen from only a few places in the world, and Ukroots is one of them.</p>
           <Link href="/ukroots-winterline" className="btn btn--light">See when to visit</Link>
         </WinterFilm>
-      </section>
+      </Evening>
       <section className="fire">
         <div className="container fire__in">
           <div className="fire__pic">

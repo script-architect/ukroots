@@ -7,8 +7,8 @@ import "./winterfilm.css";
 // where the valley lights come on, in % of the picture
 const LIGHTS = [[31, 63], [58, 65], [45, 61], [70, 62], [38, 67], [64, 69], [23, 66], [52, 63.5], [78, 66], [48, 69.5], [34, 60.5], [67, 65.5]];
 
-/** The winterline glowing over the valley lights, with `children` over the dark hills below it. */
-export default function WinterFilm({ children, className = "", first = false }) {
+/** The winterline glowing over the valley lights, with `children` over the dark hills below it and `sky` in front of the film. */
+export default function WinterFilm({ children, sky, className = "", first = false }) {
   const [src, setSrc] = useState(null);
   const [on, setOn] = useState(false);
   const [paused, setPaused] = useState(false);
@@ -72,6 +72,7 @@ export default function WinterFilm({ children, className = "", first = false }) 
         <div className="wmist" aria-hidden="true" />
         <div className="wlights" aria-hidden="true">{LIGHTS.map(([x, y], n) => <b key={n} style={{ left: `${x}%`, top: `${y}%`, "--n": n }} />)}</div>
       </div>
+      {sky}
       <div className="wpine" aria-hidden="true" /><div className="wpine wpine--r" aria-hidden="true" />
       <div className="wstage__text">{children}</div>
       {on && <button type="button" className="hero__toggle" onClick={toggle} aria-label={paused ? "Play the winterline film" : "Pause the winterline film"}>{paused ? <Play size={16} /> : <Pause size={16} />}</button>}

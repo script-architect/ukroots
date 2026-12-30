@@ -330,10 +330,10 @@
     .footer__grid > :first-child { grid-column: 1 / -1; max-width: 440px; }
 }
 @media (max-width: 1239px) {
-    /* room for the fixed bottom bar */
-    .footer { padding-bottom: 66px; }
-    .wa-float { bottom: 82px; right: 16px; width: 54px; height: 54px; }
-    .launch { left: 16px; bottom: 82px; width: min(320px, calc(100vw - 104px)); z-index: 46; }
+    /* room for the floating bottom bar, which has its own WhatsApp button */
+    .footer { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+    .wa-float { display: none; }
+    .launch { left: 16px; right: 16px; bottom: calc(104px + env(safe-area-inset-bottom)); width: auto; max-width: 400px; z-index: 46; }
 }
 @media (max-width: 700px) {
     .page-hero { min-height: 0; }
@@ -347,5 +347,5 @@
 }
 
 /* page not found: kept here because Next.js sends this page along with every other one */
-.lost { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; min-height: 70vh; padding: 50px 0; } .lost h1 { font-size: clamp(2.8rem, 6vw, 5rem); } .lost__pic { position: relative; height: 520px; overflow: hidden; border-radius: 300px 300px 0 0; } .lost .cta__btns { justify-content: flex-start; }
+.lost { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; min-height: 70vh; padding-block: 50px; } .lost h1 { font-size: clamp(2.8rem, 6vw, 5rem); } .lost__pic { position: relative; height: 520px; overflow: hidden; border-radius: 300px 300px 0 0; } .lost .cta__btns { justify-content: flex-start; }
 @media (max-width: 960px) { .lost { grid-template-columns: 1fr; } .lost__pic { height: 300px; } }

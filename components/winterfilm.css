@@ -43,8 +43,8 @@
 @keyframes twinkle { to { scale: .45; } }
 @keyframes sway { from { rotate: -.5deg; } to { rotate: .5deg; } }
 @keyframes part { from { transform: translateX(var(--from)) scale(1); } }
-@keyframes closer { from { transform: scale(1.03); } to { transform: scale(1.13); } }
+
 /* starts large, so the first photo stays the largest thing painted; phones keep still for the same reason */
 @keyframes settle { from { transform: scale(1.14); } }
 @keyframes lit { from { opacity: 0; } }
-@keyframes spread { from { transform: scale(.4, .14); } }
+

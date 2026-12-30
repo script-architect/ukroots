@@ -17,7 +17,7 @@ export default function Stays({ luxury, stays }) {
       <div className="stays__deck">
         {stays.map((s) => (
           <article className="room" key={s.title}>
-            <div className="room__pic"><Pic src={s.image} alt={`${s.alt} at Ukroots, Mussoorie`} sizes="(max-width: 860px) 100vw, 60vw" /></div>
+            <div className="room__pic"><Pic src={s.image} alt={`${s.alt} at Ukroots, Mussoorie`} sizes="(max-width: 860px) 150vw, 60vw" /></div>
             <div className="room__text">
               <h3>{s.title}</h3>
               <p>{s.description}.</p>

@@ -1,0 +1,61 @@
+/* ---------- all of Ukroots at a glance: a wall of windows, one screen high ---------- */
+.glance { padding: clamp(64px, 9svh, 96px) 0 clamp(70px, 10svh, 100px); background: var(--bg-dark); color: #e9e7df; overflow: clip; }
+.glance__head { max-width: var(--container); margin: 0 auto clamp(18px, 3.4svh, 34px); padding: 0 24px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 40px; }
+.glance__head h2 { color: #fff; font-size: clamp(2rem, 4.6svh + .4rem, 3.6rem); } .glance__head p { margin: 0; line-height: 1.5; }
+.glance__wall { position: relative; max-width: var(--container); margin: 0 auto; padding: 0 16px; display: grid; gap: 10px; grid: repeat(6, clamp(86px, 11.2svh, 118px)) / 1fr 1fr; grid-template-areas: "a a" "b c" "b d" "e d" "e f" "g h"; }
+.tile { position: relative; overflow: hidden; border-radius: 22px; background: #3a4738; color: #fff; box-shadow: 0 14px 30px -16px rgba(0, 0, 0, .8); transition: scale .25s var(--ease); }
+.tile:nth-child(1) { grid-area: a; } .tile:nth-child(2) { grid-area: b; } .tile:nth-child(3) { grid-area: c; } .tile:nth-child(4) { grid-area: d; } .tile:nth-child(5) { grid-area: e; } .tile:nth-child(6) { grid-area: f; } .tile:nth-child(7) { grid-area: g; } .tile:nth-child(8) { grid-area: h; }
+/* the farm and the healing photos sit in arched windows, like the rest of the site */
+.tile:is(:nth-child(2), :nth-child(4)) { border-radius: 300px 300px 22px 22px; }
+.tile::after { content: ""; position: absolute; inset: 40% 0 0; background: linear-gradient(transparent, rgba(20, 25, 18, .82)); }
+.glance .tile h3 { color: #fff; position: absolute; z-index: 1; left: 14px; bottom: 11px; margin: 0; font-size: clamp(1.02rem, 2.1svh, 1.5rem); line-height: 1.1; white-space: nowrap; }
+.tile svg { position: absolute; z-index: 1; right: 14px; bottom: 13px; transition: transform .3s var(--ease); }
+/* on phones every window has its own shape */
+@media (max-width: 699px), (max-aspect-ratio: 1/1) {
+    .glance { background: radial-gradient(130% 46% at 100% 0, #6b4634, transparent 70%), radial-gradient(120% 50% at 0 100%, #3c4a38, transparent 70%), var(--bg-dark); }
+    .glance__wall { grid-template-rows: clamp(120px, 17svh, 190px) repeat(5, clamp(84px, 11svh, 116px)); }
+    .tile { border-radius: 26px; } .tile:nth-child(1) { border-radius: 26px 26px 26px 100px; } .tile:nth-child(1) h3 { left: 64px; }
+    .tile:nth-child(3) { border-radius: 26px 80px 26px 26px; } .tile:nth-child(5) { border-radius: 300px 300px 26px 26px; } .tile:nth-child(6) { border-radius: 26px 26px 80px 26px; } .tile:nth-child(6) svg { right: 32px; }
+    .tile:nth-child(7) { border-radius: 26px 26px 26px 80px; } .tile:nth-child(7) h3 { left: 28px; } .tile:nth-child(8) { border-radius: 26px 80px 26px 26px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+    /* light passes over the windows one after another */
+    .tile::before { content: ""; position: absolute; z-index: 1; inset: 0; background: linear-gradient(105deg, transparent 38%, rgba(255, 226, 170, .42) 50%, transparent 62%); transform: translateX(-110%); animation: gleam 9s ease-in-out infinite; }
+    .tile:nth-child(2)::before { animation-delay: .5s; } .tile:nth-child(3)::before { animation-delay: 1s; } .tile:nth-child(4)::before { animation-delay: 1.5s; } .tile:nth-child(5)::before { animation-delay: 2s; } .tile:nth-child(6)::before { animation-delay: 2.5s; } .tile:nth-child(7)::before { animation-delay: 3s; } .tile:nth-child(8)::before { animation-delay: 3.5s; }
+    /* the view behind each window shifts as you pass it */
+    @supports (animation-timeline: view()) { .tile img { animation: pass linear both; animation-timeline: view(); } }
+}
+@keyframes gleam { 0%, 4% { transform: translateX(-110%); } 18%, 100% { transform: translateX(110%); } }
+@keyframes pass { from { transform: translateY(-7%) scale(1.16); } to { transform: translateY(7%) scale(1.16); } }
+.tile img { transition: scale .9s var(--ease); } .tile:hover img { scale: 1.06; } .tile:hover svg { transform: translate(3px, -3px); } .tile:active { scale: .96; }
+@media (min-width: 700px) and (min-aspect-ratio: 1/1) { .glance__wall { padding: 0 24px; gap: 14px; grid: repeat(3, clamp(120px, 23svh, 270px)) / repeat(4, 1fr); grid-template-areas: "a a b c" "e f b d" "e g h d"; } .glance .tile h3 { left: 20px; bottom: 16px; } .tile svg { right: 18px; bottom: 18px; } }
+
+/* ---------- healing: a pile of cards ---------- */
+.heal { padding: clamp(70px, 9vw, 130px) 0 0; overflow-x: clip; }
+.deck { --tab: clamp(30px, 5.6svh, 56px); --top: 74px; --low: 0px; --view: calc(100svh - var(--top) - var(--low)); }
+.card { position: sticky; top: calc(var(--top) + var(--i) * var(--tab)); height: calc(var(--view) - var(--i) * var(--tab)); }
+.deck__hold { height: 34svh; }
+.card__in { --paper: #e6e9de; position: relative; height: 100%; display: flex; flex-direction: column; overflow: hidden; border-radius: 26px 26px 0 0; background: var(--paper); transform-origin: 50% 0; will-change: transform; box-shadow: 0 -16px 36px -20px rgba(32, 39, 31, .6); }
+.card:nth-child(2) .card__in { --paper: #dfe5e6; } .card:nth-child(3) .card__in { --paper: #f0e4d2; } .card:nth-child(4) .card__in { --paper: #f8dcc6; } .card:nth-child(5) .card__in { --paper: #f3cf9f; } .card:nth-child(6) .card__in { --paper: #efc07c; }
+.card__in > h3 { flex: none; display: flex; align-items: center; justify-content: space-between; height: var(--tab); margin: 0; padding: 0 24px; font-size: clamp(1.05rem, 3svh, 1.7rem); line-height: 1; }
+/* cards lower in the pile sit in the shade of those above */
+.card__shade { position: absolute; inset: 0; background: #20271f; opacity: 0; will-change: opacity; pointer-events: none; }
+.card__pic { position: relative; flex: 1; min-height: 0; overflow: hidden; border-radius: 26px 26px 0 0; }
+.card__pic img { transition: scale 1.2s var(--ease); } .card__in:hover .card__pic img { scale: 1.04; }
+.card__text { position: absolute; inset: auto 0 0; padding: 90px 24px calc(100px + env(safe-area-inset-bottom)); color: #fff; background: linear-gradient(transparent, rgba(20, 25, 18, .82) 62%); }
+.card__text p { margin: 0 0 14px; font-size: clamp(1.05rem, 2.7svh, 1.4rem); line-height: 1.35; text-wrap: balance; }
+.card__text .btn { --face: #fff; --on: var(--ink); --fill: #efc07c; --on-hover: var(--ink); padding: 11px 20px; font-size: 15px; }
+.card__in.card__in--ask { --paper: var(--bg-dark); justify-content: center; } .card__in--ask .card__pic { order: -1; border-radius: 0 0 50vw 50vw; }
+.card .ask { flex: none; padding: 26px 24px calc(104px + env(safe-area-inset-bottom)); } .card .ask .btn { margin-right: 22px; }
+.card .ask h3 { height: auto; padding: 0; font-size: clamp(1.5rem, 5svh, 3.4rem); line-height: 1.1; } .card .ask p { margin: clamp(6px, 1.6svh, 14px) 0 clamp(10px, 2.4svh, 24px); max-width: 32em; line-height: 1.45; }
+@media (min-width: 861px) {
+    .card { padding: 0 24px; } .card__in { max-width: var(--container); margin: 0 auto; border-radius: 30px 30px 0 0; }
+    .card__in > h3 { padding: 0 40px; }
+    .card__pic { width: 62%; align-self: flex-end; border-radius: 50svh 0 0 0; }
+    .card__text { inset: var(--tab) 62% 0 0; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 0 24px 6svh 40px; color: var(--ink); background: none; }
+    .card__text p { font-family: var(--serif); font-size: clamp(1.4rem, 2.5vw, 2.6rem); line-height: 1.16; margin-bottom: clamp(14px, 3svh, 30px); } .card__text .btn { --face: var(--bg-dark); --on: #fff; }
+    .card .ask { width: 44%; padding: 0 0 0 40px; } .card__in--ask .card__pic { display: block; position: absolute; top: 0; right: 0; width: 52%; height: 100%; border-radius: 50svh 0 0 0; }
+}
+@media (min-width: 1240px) { .deck { --low: 20px; } .card__in { border-radius: 30px; } .card__pic { border-radius: 50svh 0 0 0; } }
+/* very low screens (a phone held sideways): cards cover each other fully */
+@media (max-height: 439px) { .deck { --tab: 0px; } .card__in > h3 { display: none; } .card .ask h3 { display: block; } .card__pic, .card__in { border-radius: 20px 20px 0 0; } .card__text { padding-bottom: 84px; } .card .ask .ask__call, .card__in--ask .card__pic { display: none; } }

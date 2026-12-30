@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { ChevronDown, Info, Mail, MapPin, Menu, Phone, PhoneCall, X } from "lucide-react";
+import { ChevronDown, House, Leaf, Mail, MapPin, Menu, Phone, PhoneCall, X } from "lucide-react";
 import { WhatsApp } from "./BrandIcons";
 
 /** The little mountain that draws itself under a link. */
@@ -62,6 +62,10 @@ export default function HeaderClient({ info, items }) {
   const active = items.find((i) => i.label === open);
   const shot = preview || active?.photo;
 
+  const spot = ["/", "/about-us", "", "/contact-us"].indexOf(path); // where the light in the phone bar rests
+  const tab = (href, Icon, label) => (
+    <Link href={href} aria-current={path === href ? "page" : undefined}><Icon size={21} strokeWidth={1.8} />{label}</Link>
+  );
   const book = (className) => (
     <a href={info.bookNowHref} target="_blank" rel="noopener noreferrer" className={className} onClick={done}>
       <WhatsApp size={17} /> {info.bookNowLabel}
@@ -156,11 +160,13 @@ export default function HeaderClient({ info, items }) {
         </div>
       </header>
 
-      <nav className="thumbs" aria-label="Quick links">
-        <Link href="/" aria-label="Ukroots home"><Image src={info.whiteLogoPath} alt="" width={96} height={96} /></Link>
-        <Link href="/about-us" aria-current={path === "/about-us" ? "page" : undefined}><Info size={20} />About</Link>
-        <Link href="/contact-us" aria-current={path === "/contact-us" ? "page" : undefined}><PhoneCall size={20} />Contact</Link>
-        <button type="button" popoverTarget="menu" onClick={() => { if (!("popover" in HTMLElement.prototype)) setDrawer(true); }}><Menu size={20} />Menu</button>
+      {/* phones and tablets: a floating bar, with WhatsApp in the middle */}
+      <nav className="dock" aria-label="Quick links" style={{ "--at": spot }} data-lit={spot < 0 ? undefined : spot}>
+        {tab("/", House, "Home")}
+        {tab("/about-us", Leaf, "About")}
+        <a href={info.chatHref} target="_blank" rel="noopener noreferrer" className="dock__chat" aria-label="Chat with Ukroots on WhatsApp"><WhatsApp size={27} /></a>
+        {tab("/contact-us", PhoneCall, "Contact")}
+        <button type="button" popoverTarget="menu" onClick={() => { if (!("popover" in HTMLElement.prototype)) setDrawer(true); }}><Menu size={21} strokeWidth={1.8} />Menu</button>
       </nav>
 
       {/* a native popover: it opens without waiting for JavaScript, and handles Escape and focus itself */}

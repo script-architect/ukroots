@@ -3,7 +3,7 @@ import { WhatsApp } from "@/components/BrandIcons";
 import { SITE, waLink } from "@/lib/site";
 
 /** The invitation that closes a section on phones and tablets. */
-export default function AskCard({ title, text, button, message, className }) {
+export default function AskCard({ title, text, button, message, className = "" }) {
   return (
     <div className={`ask ${className}`}>
       <h3>{title}</h3>

@@ -1,12 +1,14 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import "./home/home.css";
+import "./home/pile.css";
 import Pic from "./Pic";
 import LaunchCard from "./LaunchCard";
 import FeelingFinder from "./FeelingFinder";
 import CtaBand from "./CtaBand";
 import Faqs from "./Faqs";
 import Opening from "./home/Opening";
+import Glance from "./home/Glance";
 import Stays from "./home/Stays";
 import Day from "./home/Day";
 import Dusk from "./home/Dusk";
@@ -19,6 +21,7 @@ export default function HomeView({ content: c }) {
   return (
     <div className="home">
       <Opening hero={c.hero} stay={c.luxuryStay} />
+      <Glance {...c.glance} />
       <Stays luxury={c.luxuryStay} stays={c.accommodations.stays} />
       <Day day={c.day} />
       <Dusk fire={c.fire} />

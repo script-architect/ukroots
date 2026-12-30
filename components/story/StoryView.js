@@ -36,7 +36,7 @@ export function FullHero({ image, video, trail, title, tag, facts = [], about, c
   return (
     <section className="shero">
       <div className="shero__bg"><Pic src={image} alt="" sizes="100vw" preload fetchPriority="high" quality={60} /></div>
-      {video && <HeroVideo src={`/videos/loops/${video}.mp4`} />}
+      {video && <HeroVideo src={video} />}
       <div className="container shero__in">
         <Crumbs trail={trail} />
         <h1>{keep(title)}</h1>
